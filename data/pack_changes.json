@@ -1,1 +1,55 @@
-[]
+[
+  {
+    "added": [
+      "assets/hypixel_skyblock/items/item/events/scorpius/flyer/bolt_red.json",
+      "assets/hypixel_skyblock/items/item/events/scorpius/flyer/bolt_silver.json",
+      "assets/hypixel_skyblock/items/item/events/scorpius/flyer/guilty_flyer.json",
+      "assets/hypixel_skyblock/items/item/events/scorpius/flyer/innocent_flyer.json",
+      "assets/hypixel_skyblock/items/item/events/scorpius/flyer/trial_banner.json",
+      "assets/hypixel_skyblock/models/item/events/scorpius/flyer/bolt_red.json",
+      "assets/hypixel_skyblock/models/item/events/scorpius/flyer/bolt_silver.json",
+      "assets/hypixel_skyblock/models/item/events/scorpius/flyer/guilty_flyer.json",
+      "assets/hypixel_skyblock/models/item/events/scorpius/flyer/innocent_flyer.json",
+      "assets/hypixel_skyblock/models/item/events/scorpius/flyer/trial_banner.json",
+      "assets/hypixel_skyblock/textures/gui/emblems/guilty_emblem.png",
+      "assets/hypixel_skyblock/textures/gui/emblems/innocent_emblem.png",
+      "assets/hypixel_skyblock/textures/gui/emblems/vote_emblem.png",
+      "assets/hypixel_skyblock/textures/item/events/scorpius/flyer/bolts.png",
+      "assets/hypixel_skyblock/textures/item/events/scorpius/flyer/scorpius_guilty.png",
+      "assets/hypixel_skyblock/textures/item/events/scorpius/flyer/scorpius_innocent.png",
+      "assets/hypixel_skyblock/textures/item/events/scorpius/flyer/trial_banner.png"
+    ],
+    "deploy_id": "9a70b2bd-a2d8-45ac-a5d0-bb54d3b191ce",
+    "modified": [
+      {
+        "hunks": [
+          {
+            "lines": [
+              {
+                "kind": "del",
+                "text": "{\"providers\":[{\"type\":\"bitmap\",\"file\":\"hypixel_skyblock:gui/stats.png\",\"ascent\":7,\"height\":7,\"chars\":[\"\",\"\",\"\",\"\",\"\",\"\\u0000\"]},{\"type\":\"bitmap\",\"file\":\"hypixel_skyblock:gui/skills.png\",\"ascent\":7,\"height\":7,\"chars\":[\"\",\"\",\"\"]},{\"type\":\"bitmap\",\"file\":\"hypixel_skyblock:gui/icons.png\",\"ascent\":7,\"height\":7,\"chars\":[\"\",\"✔✖\",\"\\u0000\\u0000\\u0000\"]},{\"type\":\"bitmap\",\"file\":\"hypixel_skyblock:gui/mobs.png\",\"ascent\":7,\"height\":7,\"chars\":[\"\",\"\",\"\",\"\",\"\\u0000\\u0000\\u0000\\u0000\\u0000\"]},{\"type\":\"bitmap\",\"file\":\"hypixel_skyblock:gui/icons/staff.png\",\"ascent\":7,\"height\":7,\"chars\":[\"ዞ\"]},{\"type\":\"bitmap\",\"file\":\"hypixel_skyblock:gui/weather.png\",\"ascent\":7,\"height\":7,\"chars\":[\"\",\"\",\"\",\"\\u0000\\u0000\"]}]}"
+              },
+              {
+                "kind": "add",
+                "text": "{\"providers\":[{\"type\":\"bitmap\",\"file\":\"hypixel_skyblock:gui/stats.png\",\"ascent\":7,\"height\":7,\"chars\":[\"\",\"\",\"\",\"\",\"\",\"\\u0000\"]},{\"type\":\"bitmap\",\"file\":\"hypixel_skyblock:gui/skills.png\",\"ascent\":7,\"height\":7,\"chars\":[\"\",\"\",\"\"]},{\"type\":\"bitmap\",\"file\":\"hypixel_skyblock:gui/icons.png\",\"ascent\":7,\"height\":7,\"chars\":[\"\",\"✔✖\",\"\\u0000\\u0000\\u0000\"]},{\"type\":\"bitmap\",\"file\":\"hypixel_skyblock:gui/mobs.png\",\"ascent\":7,\"height\":7,\"chars\":[\"\",\"\",\"\",\"\",\"\\u0000\\u0000\\u0000\\u0000\\u0000\"]},{\"type\":\"bitmap\",\"file\":\"hypixel_skyblock:gui/icons/staff.png\",\"ascent\":7,\"height\":7,\"chars\":[\"ዞ\"]},{\"type\":\"bitmap\",\"file\":\"hypixel_skyblock:gui/weather.png\",\"ascent\":7,\"height\":7,\"chars\":[\"\",\"\",\"\",\"\\u0000\\u0000\"]},{\"type\":\"bitmap\",\"file\":\"hypixel_skyblock:gui/emblems/guilty_emblem.png\",\"ascent\":8,\"height\":9,\"chars\":[\"\"],\"keys\":[[\"guilty\"]]},{\"type\":\"bitmap\",\"file\":\"hypixel_skyblock:gui/emblems/innocent_emblem.png\",\"ascent\":8,\"height\":9,\"chars\":[\"\"],\"keys\":[[\"innocent\"]]},{\"type\":\"bitmap\",\"file\":\"hypixel_skyblock:gui/emblems/vote_emblem.png\",\"ascent\":8,\"height\":9,\"chars\":[\"\"],\"keys\":[[\"vote\"]]}]}"
+              }
+            ],
+            "new_start": 1,
+            "old_start": 1
+          }
+        ],
+        "kind": "text",
+        "new_hash": "198c5bd9345419ca",
+        "old_hash": "df5c46e28d51e363",
+        "path": "assets/minecraft/font/default.json"
+      }
+    ],
+    "note": null,
+    "pack_format": 97,
+    "pack_hash": "0d096b1ad9ca9700a7cf7c90ec43f55b9617d517",
+    "pack_id": "SkyBlock",
+    "removed": [],
+    "time": "2026-12-01 07:29:06",
+    "total_files": 4735
+  }
+]

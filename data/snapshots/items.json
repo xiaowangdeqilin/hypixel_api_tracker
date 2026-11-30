@@ -1,7 +1,7 @@
 {
-  "checksum": "b93b36324b8695ed6b19b3c32513c73d0383c98c4a1733eab0c20473b03a0f06",
+  "checksum": "4ed87b42e9f9f0155324ad20b8522fd6d2d086c7bfd1fdf8e10bf95b98d66bda",
   "endpoint": "items",
-  "fetched_at": "2026-11-30 19:42:42",
+  "fetched_at": "2026-12-01 07:29:05",
   "payload": {
     "items": [
       {
@@ -14657,6 +14657,18 @@
         },
         "tier": "SPECIAL",
         "unstackable": true
+      },
+      {
+        "category": "MEMENTO",
+        "description": "%%dark_gray%%%%italic%%A poster that was stuck up by the Fishing Outpost. The paper is crinkled from the sea spray.",
+        "id": "HUB_FISHING_CHALLENGE_FLYER",
+        "item_specific": {
+          "memorable_event_key": "bits_and_baits"
+        },
+        "material": "MAP",
+        "museum": true,
+        "name": "Hub Fishing Challenge Flyer",
+        "tier": "SPECIAL"
       },
       {
         "category": "MEMENTO",
@@ -148006,6 +148018,6 @@
   },
   "status_code": 200,
   "summary": {
-    "item_count": 5691
+    "item_count": 5692
   }
 }

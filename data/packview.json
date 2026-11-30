@@ -1159,6 +1159,36 @@
       "type": "text"
     },
     {
+      "hash": "dcd0caacb1b3488a",
+      "path": "assets/hypixel_skyblock/items/item/events/scorpius/flyer/bolt_red.json",
+      "size": 89,
+      "type": "text"
+    },
+    {
+      "hash": "5ad96c4fcc128ceb",
+      "path": "assets/hypixel_skyblock/items/item/events/scorpius/flyer/bolt_silver.json",
+      "size": 92,
+      "type": "text"
+    },
+    {
+      "hash": "09d0f0b958510fc4",
+      "path": "assets/hypixel_skyblock/items/item/events/scorpius/flyer/guilty_flyer.json",
+      "size": 93,
+      "type": "text"
+    },
+    {
+      "hash": "9ae33001a2c85378",
+      "path": "assets/hypixel_skyblock/items/item/events/scorpius/flyer/innocent_flyer.json",
+      "size": 95,
+      "type": "text"
+    },
+    {
+      "hash": "62d17e0f2a33f95c",
+      "path": "assets/hypixel_skyblock/items/item/events/scorpius/flyer/trial_banner.json",
+      "size": 93,
+      "type": "text"
+    },
+    {
       "hash": "d20d0d782251e1a4",
       "path": "assets/hypixel_skyblock/items/item/fishing/angler/angler_belt.json",
       "size": 85,
@@ -9733,6 +9763,36 @@
       "type": "text"
     },
     {
+      "hash": "90499756f194cf9a",
+      "path": "assets/hypixel_skyblock/models/item/events/scorpius/flyer/bolt_red.json",
+      "size": 432,
+      "type": "text"
+    },
+    {
+      "hash": "f8128c4020506679",
+      "path": "assets/hypixel_skyblock/models/item/events/scorpius/flyer/bolt_silver.json",
+      "size": 432,
+      "type": "text"
+    },
+    {
+      "hash": "854675123dfdc9b2",
+      "path": "assets/hypixel_skyblock/models/item/events/scorpius/flyer/guilty_flyer.json",
+      "size": 969,
+      "type": "text"
+    },
+    {
+      "hash": "41f480e0fae986bd",
+      "path": "assets/hypixel_skyblock/models/item/events/scorpius/flyer/innocent_flyer.json",
+      "size": 2511,
+      "type": "text"
+    },
+    {
+      "hash": "f2d61f79f82d40b4",
+      "path": "assets/hypixel_skyblock/models/item/events/scorpius/flyer/trial_banner.json",
+      "size": 1748,
+      "type": "text"
+    },
+    {
       "hash": "e7d88bc0174e5bf1",
       "path": "assets/hypixel_skyblock/models/item/fishing/angler/angler_belt.json",
       "size": 100,
@@ -18151,6 +18211,33 @@
       "type": "binary"
     },
     {
+      "file": "11b6d0426a191c6a.png",
+      "h": 16,
+      "hash": "11b6d0426a191c6a",
+      "path": "assets/hypixel_skyblock/textures/gui/emblems/guilty_emblem.png",
+      "size": 336,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "55b24a34b56b9808.png",
+      "h": 16,
+      "hash": "55b24a34b56b9808",
+      "path": "assets/hypixel_skyblock/textures/gui/emblems/innocent_emblem.png",
+      "size": 331,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "4c1a47c1440d7e51.png",
+      "h": 16,
+      "hash": "4c1a47c1440d7e51",
+      "path": "assets/hypixel_skyblock/textures/gui/emblems/vote_emblem.png",
+      "size": 402,
+      "type": "image",
+      "w": 16
+    },
+    {
       "file": "1d780bdf85d9d202.png",
       "h": 21,
       "hash": "1d780bdf85d9d202",
@@ -20318,6 +20405,42 @@
       "size": 390,
       "type": "image",
       "w": 16
+    },
+    {
+      "file": "ce63d143ea9fb1f9.png",
+      "h": 16,
+      "hash": "ce63d143ea9fb1f9",
+      "path": "assets/hypixel_skyblock/textures/item/events/scorpius/flyer/bolts.png",
+      "size": 171,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "5a2d31fab2680858.png",
+      "h": 128,
+      "hash": "5a2d31fab2680858",
+      "path": "assets/hypixel_skyblock/textures/item/events/scorpius/flyer/scorpius_guilty.png",
+      "size": 16766,
+      "type": "image",
+      "w": 128
+    },
+    {
+      "file": "3171b22de16902b2.png",
+      "h": 128,
+      "hash": "3171b22de16902b2",
+      "path": "assets/hypixel_skyblock/textures/item/events/scorpius/flyer/scorpius_innocent.png",
+      "size": 12793,
+      "type": "image",
+      "w": 128
+    },
+    {
+      "file": "1905cd679b2ac481.png",
+      "h": 128,
+      "hash": "1905cd679b2ac481",
+      "path": "assets/hypixel_skyblock/textures/item/events/scorpius/flyer/trial_banner.png",
+      "size": 2623,
+      "type": "image",
+      "w": 128
     },
     {
       "file": "ce172b7649f34bd9.png",
@@ -33034,9 +33157,9 @@
       "w": 1560
     },
     {
-      "hash": "df5c46e28d51e363",
+      "hash": "198c5bd9345419ca",
       "path": "assets/minecraft/font/default.json",
-      "size": 1031,
+      "size": 1427,
       "type": "text"
     },
     {
@@ -33208,6 +33331,6 @@
       "w": 64
     }
   ],
-  "generated_at": "2026-11-30 17:07:23",
-  "pack_hash": "d6713050c8f95c355714d9d62ff91f8f6d6790fc"
+  "generated_at": "2026-12-01 07:29:06",
+  "pack_hash": "0d096b1ad9ca9700a7cf7c90ec43f55b9617d517"
 }

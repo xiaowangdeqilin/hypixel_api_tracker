@@ -1,28 +1,28 @@
 {
-  "checksum": "ebfce26af310b54b1cc025e941ad89c98636a1a69923e44eea767716d69ee9d4",
+  "checksum": "f1ff537bb204f8372fd61e1b50f761523daa61e8202afe4771a6f5886c27c54e",
   "endpoint": "packs",
-  "fetched_at": "2026-11-30 19:42:42",
+  "fetched_at": "2026-12-01 07:29:05",
   "payload": {
     "packs": [
       {
-        "deployId": "cbc47fbe-5c43-4257-ba87-94c37a400f6f",
+        "deployId": "9a70b2bd-a2d8-45ac-a5d0-bb54d3b191ce",
         "id": "SkyBlock",
-        "lastUpdated": 1794924884372,
+        "lastUpdated": 1796079712228,
         "versions": [
           {
-            "hash": "d6713050c8f95c355714d9d62ff91f8f6d6790fc",
+            "hash": "0d096b1ad9ca9700a7cf7c90ec43f55b9617d517",
             "packFormat": 97,
-            "url": "https://resourcepacks.hypixel.net/SkyBlock/cbc47fbe-5c43-4257-ba87-94c37a400f6f/97.zip"
+            "url": "https://resourcepacks.hypixel.net/SkyBlock/9a70b2bd-a2d8-45ac-a5d0-bb54d3b191ce/97.zip"
           },
           {
-            "hash": "4e46ee63ed732375b78603c87a2e14bf8b05878f",
+            "hash": "384e6af65c9a7a57fd82caee9023f31b18ca1817",
             "packFormat": 84,
-            "url": "https://resourcepacks.hypixel.net/SkyBlock/cbc47fbe-5c43-4257-ba87-94c37a400f6f/84.zip"
+            "url": "https://resourcepacks.hypixel.net/SkyBlock/9a70b2bd-a2d8-45ac-a5d0-bb54d3b191ce/84.zip"
           },
           {
-            "hash": "4278398a9e3e1bfc6daaba071b74c8fa5dd0455a",
+            "hash": "b156f117d1d11e9cd2cea55ea8f27d45cc16a883",
             "packFormat": 88,
-            "url": "https://resourcepacks.hypixel.net/SkyBlock/cbc47fbe-5c43-4257-ba87-94c37a400f6f/88.zip"
+            "url": "https://resourcepacks.hypixel.net/SkyBlock/9a70b2bd-a2d8-45ac-a5d0-bb54d3b191ce/88.zip"
           }
         ]
       }
@@ -30,7 +30,7 @@
   },
   "status_code": 200,
   "summary": {
-    "deploy_id": "cbc47fbe-5c43-4257-ba87-94c37a400f6f",
+    "deploy_id": "9a70b2bd-a2d8-45ac-a5d0-bb54d3b191ce",
     "pack_count": 1,
     "pack_format_count": 3,
     "selected_pack_format": 97
