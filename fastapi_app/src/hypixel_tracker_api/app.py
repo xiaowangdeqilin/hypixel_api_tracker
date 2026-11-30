@@ -23,7 +23,14 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse, Response
 from fastapi.templating import Jinja2Templates
 
-from .config import APP_NAME, APP_VERSION, RELEASES_PAGE, REPO_URL, Settings
+from .config import (
+    APP_NAME,
+    APP_VERSION,
+    GLYPHS_CSS_URL,
+    RELEASES_PAGE,
+    REPO_URL,
+    Settings,
+)
 from .crashes import CrashReporter
 from .data_source import DataStore, DataUnavailable, HttpJsonClient
 from .i18n import LocaleStore
@@ -230,6 +237,9 @@ def create_app(
             "changes_total": total_changes(payload),
             "data_error": data_error,
             "time_basis": "Asia/Shanghai",
+            # 材质包 glyphs.css：data.json 含装饰符号时才引用（Pages 站点绝对路径）。
+            # CSS 未加载时变更符号回退到文本 +/-/→，不影响离线/便携包使用。
+            "glyph_css_url": GLYPHS_CSS_URL if payload.get("pack_glyphs") else None,
         }
         response = TEMPLATES.TemplateResponse(request, "index.html", context)
         response.status_code = status_code

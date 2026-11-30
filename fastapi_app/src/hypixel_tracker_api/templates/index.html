@@ -129,7 +129,11 @@
     .field { flex: 1 1 160px; }
     .field select { width: 100%; }
   }
+  /* 变更符号的材质包 glyph（glyphs.css 加载后用 sprite 替换文本符号） */
+  .sign.mc-sign-add, .sign.mc-sign-del, .sign.mc-sign-mod { display: inline-block; }
 </style>
+{# 材质包装饰符号：从 Pages 加载 glyphs.css（含 diff 符号 sprite 类），无则不加载 #}
+{% if glyph_css_url %}<link rel="stylesheet" href="{{ glyph_css_url }}">{% endif %}
 </head>
 <body>
 <header>
@@ -254,11 +258,11 @@
             </td>
             <td class="diff">
               {% if row.type == "modified" %}
-              <span class="del">− {{ row.old }}</span><span class="arrow">→</span><span class="add">+ {{ row.new }}</span>
+              <span class="del"><span class="sign mc-sign mc-sign-del">−</span> {{ row.old }}</span><span class="arrow"><span class="sign mc-sign mc-sign-mod">→</span></span><span class="add"><span class="sign mc-sign mc-sign-add">+</span> {{ row.new }}</span>
               {% elif row.type == "removed" %}
-              <span class="del">− {{ row.old }}</span>
+              <span class="del"><span class="sign mc-sign mc-sign-del">−</span> {{ row.old }}</span>
               {% else %}
-              <span class="add">+ {{ row.new }}</span>
+              <span class="add"><span class="sign mc-sign mc-sign-add">+</span> {{ row.new }}</span>
               {% endif %}
             </td>
           </tr>

@@ -48,6 +48,30 @@ fn localize_text(text: Option<&str>) -> String {
 }
 
 
+/// 变更符号 span：优先显示材质包 glyph（构建期在 glyphs.css 注入 `.mc-sign-*`），
+/// 资源包无对应符号时回退到纯文本符号（+ / - / ~ / →）。
+///
+/// `.mc-sign` 默认不带样式即显示文本；glyphs.css 加载后会用 `font-size:0`
+/// 隐藏文本、改用深色底 + sprite 图标，因此无需在渲染期知道 sprite 索引。
+fn change_sign_html(sign: &str) -> String {
+    let kind = match sign {
+        "+" => "add",
+        "-" | "−" => "del",
+        "~" => "mod",
+        "→" => "arrow",
+        _ => "",
+    };
+    if kind.is_empty() {
+        // 上下文行用空格占位，保持等宽对齐
+        return format!("<span class=\"sign\">{sign}</span>", sign = escape_html(sign));
+    }
+    format!(
+        "<span class=\"sign mc-sign mc-sign-{kind}\">{sign}</span>",
+        kind = kind,
+        sign = escape_html(sign)
+    )
+}
+
 /// 单条 diff 展示行（含可选的「查看完整值」折叠）。
 fn diff_line_html(preview: &Value, full: &Value, css: &str, sign: &str) -> String {
     let preview_text = preview.as_str().unwrap_or("-");
@@ -62,7 +86,8 @@ fn diff_line_html(preview: &Value, full: &Value, css: &str, sign: &str) -> Strin
         }
     }
     format!(
-        "<div class=\"diff-line {css}\"><span class=\"sign\">{sign}</span><div class=\"diff-code\"><code>{text}</code>{details}</div></div>"
+        "<div class=\"diff-line {css}\">{sign_html}<div class=\"diff-code\"><code>{text}</code>{details}</div></div>",
+        sign_html = change_sign_html(sign),
     )
 }
 
@@ -122,8 +147,9 @@ pub fn render_hunks(hunks: &[crate::textdiff::Hunk], show_header: bool) -> Strin
             };
             let _ = write!(
                 rows,
-                "<div class=\"diff-line {css}\"><span class=\"sign\">{sign}</span><div class=\"diff-code\"><code>{}</code></div></div>",
-                escape_html(&line.text)
+                "<div class=\"diff-line {css}\">{sign_html}<div class=\"diff-code\"><code>{}</code></div></div>",
+                escape_html(&line.text),
+                sign_html = change_sign_html(sign),
             );
         }
         if let Some(truncated) = hunk.truncated {
@@ -202,7 +228,8 @@ pub fn render_change_blocks(changes: &[Map<String, Value>]) -> String {
                 let new_text = change.get("new").and_then(|v| v.as_str()).unwrap_or("-");
                 let text = escape_html(&format!("{} → {}", old_text, new_text));
                 lines.push_str(&format!(
-                    "<div class=\"diff-line diff-mod\"><span class=\"sign\">~</span><div class=\"diff-code\"><code>{text}</code></div></div>"
+                    "<div class=\"diff-line diff-mod\">{sign_html}<div class=\"diff-code\"><code>{text}</code></div></div>",
+                    sign_html = change_sign_html("~"),
                 ));
             }
         }
@@ -804,8 +831,9 @@ fn pack_paths_details(label: &str, files: &[Value], css: &str, sign: &str) -> St
         .iter()
         .map(|path| {
             format!(
-                "<div class=\"diff-line {css}\"><span class=\"sign\">{sign}</span><div class=\"diff-code\"><code>{}</code></div></div>",
-                escape_html(path.as_str().unwrap_or("-"))
+                "<div class=\"diff-line {css}\">{sign_html}<div class=\"diff-code\"><code>{}</code></div></div>",
+                escape_html(path.as_str().unwrap_or("-")),
+                sign_html = change_sign_html(sign),
             )
         })
         .collect();
@@ -853,10 +881,12 @@ fn pack_modified_details(modified: &[Value]) -> String {
             )
         } else {
             format!(
-                "<div class=\"diff-line diff-del\"><span class=\"sign\">-</span><div class=\"diff-code\"><code>哈希 {}</code></div></div>\
-                 <div class=\"diff-line diff-add\"><span class=\"sign\">+</span><div class=\"diff-code\"><code>哈希 {}</code></div></div>",
+                "<div class=\"diff-line diff-del\">{del_sign}<div class=\"diff-code\"><code>哈希 {}</code></div></div>\
+                 <div class=\"diff-line diff-add\">{add_sign}<div class=\"diff-code\"><code>哈希 {}</code></div></div>",
                 escape_html(if old_hash.is_empty() { "-" } else { &old_hash }),
-                escape_html(if new_hash.is_empty() { "-" } else { &new_hash })
+                escape_html(if new_hash.is_empty() { "-" } else { &new_hash }),
+                del_sign = change_sign_html("-"),
+                add_sign = change_sign_html("+"),
             )
         };
         parts.push(format!("<div class=\"pack-mod\">{head}{body}</div>"));

@@ -741,3 +741,36 @@ fn glyph_panel_renders_grid_and_class() {
         &[], &[], &serde_json::json!({}),
     );
 }
+
+#[test]
+fn change_blocks_use_pack_glyph_sign_classes() {
+    use hypixel_tracker::render_site::render_change_blocks;
+    use serde_json::Map;
+
+    let make = |typ: &str, old: &str, new: &str| -> Map<String, serde_json::Value> {
+        let mut m = Map::new();
+        m.insert("endpoint".into(), serde_json::json!("skills"));
+        m.insert("path".into(), serde_json::json!("skills.X"));
+        m.insert("type".into(), serde_json::json!(typ));
+        m.insert("time".into(), serde_json::json!("2026-11-30 16:00:00"));
+        m.insert("old".into(), serde_json::json!(old));
+        m.insert("new".into(), serde_json::json!(new));
+        m.insert("old_full".into(), serde_json::json!(old));
+        m.insert("new_full".into(), serde_json::json!(new));
+        m
+    };
+    let changes = vec![
+        make("modified", "a", "b"),
+        make("added", "", "x"),
+        make("removed", "y", ""),
+    ];
+    let html = render_change_blocks(&changes);
+
+    // 增删符号带材质包 glyph 语义类
+    assert!(html.contains("mc-sign-add"), "新增符号应带 add 语义类");
+    assert!(html.contains("mc-sign-del"), "删除符号应带 del 语义类");
+    assert!(html.contains("mc-sign"), "修改块的 diff 行应带符号语义类");
+    // 文本回退：符号 span 内仍含原符号字符（glyphs.css 未加载时可见）
+    assert!(html.contains("mc-sign-add\">+<"), "add span 内应保留 + 文本回退");
+    assert!(html.contains("mc-sign-del\">-<"), "del span 内应保留 - 文本回退");
+}

@@ -719,6 +719,47 @@ fn deploy_pack_glyphs(site_dir: &std::path::Path, data_dir: &std::path::Path) ->
     if out_sprites.is_empty() {
         return json!([]);
     }
+
+    // 变更符号语义类：把材质包里的十字 / 叉号 / 右箭头映射成
+    // `.mc-sign-add` / `.mc-sign-del` / `.mc-sign-mod`，供 diff 的 + / - / ~ 使用。
+    // 图标白色像素需深色底才可见，故统一给 9×9 深色圆角块并将 sprite 居中定位。
+    // 资源包缺少某个符号时不生成对应类，渲染层自然回退到文本符号。
+    let sign_targets: [(&str, &str); 3] = [
+        ("e029", "add"), // 十字（stats.png）→ 新增
+        ("2716", "del"), // 叉号（icons.png）→ 删除
+        ("e061", "mod"), // 右箭头（icons.png）→ 修改
+    ];
+    let box_px = 9.0f64;
+    for (code, name) in sign_targets {
+        'outer: for sprite in &out_sprites {
+            let file = sprite.get("file").and_then(|v| v.as_str()).unwrap_or("");
+            let prefix = file.rsplit_once('.').map(|(s, _)| s).unwrap_or(file);
+            let cell_w = sprite.get("cell_w").and_then(|v| v.as_f64()).unwrap_or(7.0);
+            let cell_h = sprite.get("cell_h").and_then(|v| v.as_u64()).unwrap_or(7) as f64;
+            let Some(classes) = sprite.get("glyph_classes").and_then(|v| v.as_array()) else {
+                continue;
+            };
+            for g in classes {
+                if g.get("code").and_then(|v| v.as_str()) != Some(code) {
+                    continue;
+                }
+                let row = g.get("row").and_then(|v| v.as_u64()).unwrap_or(0) as f64;
+                let col = g.get("col").and_then(|v| v.as_u64()).unwrap_or(0) as f64;
+                // background-position：格子左上角 + 居中偏移
+                let bx = -(col * cell_w) + (box_px - cell_w) / 2.0;
+                let by = -(row * cell_h) + (box_px - cell_h) / 2.0;
+                css.push_str(&format!(
+                    ".mc-sign.mc-sign-{name}{{font-size:0;line-height:0;width:9px;height:9px;flex:0 0 9px;border-radius:2px;vertical-align:middle;background:#1e1e2e url('glyphs/{prefix}.png') no-repeat {bx}px {by}px;}}\n",
+                    name = name,
+                    prefix = prefix,
+                    bx = fmt_px(bx),
+                    by = fmt_px(by),
+                ));
+                break 'outer;
+            }
+        }
+    }
+
     let _ = std::fs::write(site_dir.join("assets").join("glyphs.css"), css);
     json!({ "sprites": out_sprites })
 }

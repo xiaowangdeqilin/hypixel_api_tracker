@@ -287,7 +287,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} changes in total, showing the latest {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "This project is read-only: the page and the API only read published data from GitHub Pages.",
       "发布页": "Releases",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript is disabled: times are shown as raw Beijing time values."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript is disabled: times are shown as raw Beijing time values.",
+      "资源包装饰符号": "Resource pack decorative symbols",
+      "包内字体": "Fonts in the pack",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Icons from the resource pack's bitmap font (SkyBlock uses it to draw symbols for attributes, skills, mobs, weather, etc.). Each icon corresponds to a character code point and can be viewed on hover; the page uses CSS sprites to faithfully reproduce the original image pixels."
     },
     "zh-TW": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API 變更監控台",
@@ -468,7 +471,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "共 {total} 筆變更，顯示最近 {shown} 筆",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "本專案為唯讀：頁面與 API 均從 GitHub Pages 讀取已發布的資料。",
       "发布页": "發布頁",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript 已關閉：時間顯示為北京時間原值。"
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript 已關閉：時間顯示為北京時間原值。",
+      "资源包装饰符号": "資源包裝飾符號",
+      "包内字体": "包內字體",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "來自資源包 bitmap 字型的圖示（SkyBlock 用它繪製屬性、技能、怪物、天氣等符號）。每個圖示對應一個字元碼位，滑鼠懸停即可查看；頁面使用 CSS sprite 精確還原原影像素。"
     },
     "ja": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API 変更モニター",
@@ -649,7 +655,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "全 {total} 件の変更、最新 {shown} 件を表示",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "このプロジェクトは読み取り専用です：ページも API も GitHub Pages の公開データを読み込みます。",
       "发布页": "リリースページ",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript が無効です：時刻は北京時間の生値で表示されます。"
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript が無効です：時刻は北京時間の生値で表示されます。",
+      "资源包装饰符号": "リソースパックの装飾シンボル",
+      "包内字体": "パック内のフォント",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "リソースパックのビットマップフォント由来のアイコン（SkyBlock はこれでステータス、スキル、モンスター、天気などのシンボルを描画します）。各アイコンは1つの文字コードポイントに対応し、ホバーで確認できます。ページは CSS スプライトで元画像のピクセルを正確に再現します。"
     },
     "ko": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API 변경 모니터",
@@ -830,7 +839,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "총 {total}건의 변경, 최근 {shown}건 표시",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "이 프로젝트는 읽기 전용입니다: 페이지와 API 모두 GitHub Pages에서 공개된 데이터를 읽습니다.",
       "发布页": "릴리스 페이지",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript가 꺼져 있습니다: 시간이 베이징 시간 원본 값으로 표시됩니다."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript가 꺼져 있습니다: 시간이 베이징 시간 원본 값으로 표시됩니다.",
+      "资源包装饰符号": "리소스 팩 장식 기호",
+      "包内字体": "팩 안의 글꼴",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "리소스 팩의 비트맵 글꼴에서 가져온 아이콘(SkyBlock은 이것으로 능력치, 스킬, 몬스터, 날씨 등의 기호를 그립니다). 각 아이콘은 하나의 문자 코드 포인트에 대응하며 마우스를 올리면 볼 수 있습니다. 페이지는 CSS 스프라이트로 원본 이미지의 픽셀을 정확히 재현합니다."
     },
     "vi": {
       "Hypixel SkyBlock API 变更监控台": "Trình giám sát thay đổi Hypixel SkyBlock API",
@@ -1011,7 +1023,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Tổng cộng {total} thay đổi, đang hiển thị {shown} thay đổi gần nhất",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Dự án này chỉ đọc: cả trang và API đều đọc dữ liệu đã phát hành từ GitHub Pages.",
       "发布页": "Trang phát hành",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript đã tắt: thời gian hiển thị theo giá trị gốc của giờ Bắc Kinh."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript đã tắt: thời gian hiển thị theo giá trị gốc của giờ Bắc Kinh.",
+      "资源包装饰符号": "Biểu tượng trang trí từ gói tài nguyên",
+      "包内字体": "Phông chữ trong gói",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Biểu tượng từ phông chữ bitmap trong gói tài nguyên (SkyBlock dùng nó để vẽ các biểu tượng thuộc tính, kỹ năng, quái vật, thời tiết, v.v.). Mỗi biểu tượng tương ứng với một điểm mã ký tự và có thể xem khi di chuột qua; trang dùng CSS sprite để tái tạo chính xác các pixel của hình ảnh gốc."
     },
     "th": {
       "Hypixel SkyBlock API 变更监控台": "มอนิเตอร์การเปลี่ยนแปลง Hypixel SkyBlock API",
@@ -1192,7 +1207,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "ทั้งหมด {total} รายการเปลี่ยนแปลง แสดง {shown} รายการล่าสุด",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "โครงการนี้อ่านได้อย่างเดียว ทั้งหน้าเว็บและ API ต่างอ่านข้อมูลที่เผยแพร่แล้วจาก GitHub Pages",
       "发布页": "หน้าเผยแพร่",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ถูกปิดอยู่: เวลาจะแสดงเป็นค่าเดิมของเวลาปักกิ่ง"
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ถูกปิดอยู่: เวลาจะแสดงเป็นค่าเดิมของเวลาปักกิ่ง",
+      "资源包装饰符号": "สัญลักษณ์ตกแต่งจากแพ็กทรัพยากร",
+      "包内字体": "ฟอนต์ภายในแพ็ก",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ไอคอนจากฟอนต์ bitmap ในแพ็กทรัพยากร (SkyBlock ใช้มันในการวาดสัญลักษณ์ของคุณลักษณะ ทักษะ สัตว์ประหลาด สภาพอากาศ ฯลฯ) แต่ละไอคอนสอดคล้องกับจุดรหัสอักขระตัวหนึ่งและดูได้เมื่อวางเมาส์เหนือ หน้าเว็บใช้ CSS sprite เพื่อสร้างพิกเซลของภาพต้นฉบับขึ้นมาใหม่ได้อย่างแม่นยำ"
     },
     "id": {
       "Hypixel SkyBlock API 变更监控台": "Monitor Perubahan Hypixel SkyBlock API",
@@ -1373,7 +1391,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Total {total} perubahan, menampilkan {shown} terbaru",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Proyek ini hanya-baca: halaman dan API sama-sama membaca data terbit dari GitHub Pages.",
       "发布页": "Halaman rilis",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript dinonaktifkan: waktu ditampilkan sebagai nilai mentah waktu Beijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript dinonaktifkan: waktu ditampilkan sebagai nilai mentah waktu Beijing.",
+      "资源包装饰符号": "Simbol dekoratif dari paket resource",
+      "包内字体": "Font di dalam paket",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikon dari font bitmap paket resource (SkyBlock menggunakannya untuk menggambar simbol atribut, keterampilan, monster, cuaca, dll). Setiap ikon sesuai dengan satu titik kode karakter dan dapat dilihat saat di-hover; halaman menggunakan CSS sprite untuk mereproduksi piksel gambar asli dengan tepat."
     },
     "ms": {
       "Hypixel SkyBlock API 变更监控台": "Monitor Perubahan Hypixel SkyBlock API",
@@ -1554,7 +1575,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Jumlah {total} perubahan, memaparkan {shown} terkini",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Projek ini baca sahaja: halaman dan API kedua-duanya membaca data yang diterbitkan daripada GitHub Pages.",
       "发布页": "Halaman pelepasan",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript dimatikan: masa dipaparkan sebagai nilai asal waktu Beijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript dimatikan: masa dipaparkan sebagai nilai asal waktu Beijing.",
+      "资源包装饰符号": "Simbol hiasan daripada pek sumber",
+      "包内字体": "Font dalam pek",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikon daripada font bitmap pek sumber (SkyBlock menggunakannya untuk melukis simbol atribut, kemahiran, raksasa, cuaca, dll). Setiap ikon sepadan dengan satu titik kod aksara dan boleh dilihat semasa hover; halaman menggunakan CSS sprite untuk menghasilkan semula piksel imej asal dengan tepat."
     },
     "fil": {
       "Hypixel SkyBlock API 变更监控台": "Monitor ng mga Pagbabago ng Hypixel SkyBlock API",
@@ -1735,7 +1759,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} pagbabago sa kabuuan, ipinapakita ang pinakabagong {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Read-only ang proyektong ito: ang pahina at ang API ay parehong nagbabasa ng nai-publish na data mula sa GitHub Pages.",
       "发布页": "Pahina ng release",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "Naka-off ang JavaScript: ang mga oras ay ipinapakita bilang hilaw na halaga ng oras ng Beijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "Naka-off ang JavaScript: ang mga oras ay ipinapakita bilang hilaw na halaga ng oras ng Beijing.",
+      "资源包装饰符号": "Mga dekoratibong simbolo mula sa resource pack",
+      "包内字体": "Mga font sa loob ng pack",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Mga icon mula sa bitmap font ng resource pack (ginagamit ito ng SkyBlock upang iguhitan ang mga simbolo ng mga katangian, kasanayan, halimaw, panahon, atbp.). Bawat icon ay tumutugma sa isang character code point at makikita sa pag-hover; ginagamit ng pahina ang CSS sprite upang tumpak na muling gawin ang mga pixel ng orihinal na imahe."
     },
     "hi": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API परिवर्तन मॉनिटर",
@@ -1916,7 +1943,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "कुल {total} परिवर्तन, नवीनतम {shown} दिखाए जा रहे हैं",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "यह प्रोजेक्ट केवल-पढ़ने के लिए है: पेज और API दोनों GitHub Pages से प्रकाशित डेटा पढ़ते हैं।",
       "发布页": "रिलीज़ पेज",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript बंद है: समय बीजिंग समय के मूल मानों के रूप में दिखाए जाते हैं।"
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript बंद है: समय बीजिंग समय के मूल मानों के रूप में दिखाए जाते हैं।",
+      "资源包装饰符号": "संसाधन पैक के सजावटी प्रतीक",
+      "包内字体": "पैक के भीतर फ़ॉन्ट",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "संसाधन पैक के bitmap फ़ॉन्ट से आए आइकन (SkyBlock इसका उपयोग विशेषताओं, कौशल, राक्षस, मौसम आदि के प्रतीक बनाने के लिए करता है)। प्रत्येक आइकन एक अक्षर कोड बिंदु से मेल खाता है और होवर पर देखा जा सकता है; पृष्ठ मूल छवि के पिक्सेल को सटीक रूप से फिर से बनाने के लिए CSS sprite का उपयोग करता है।"
     },
     "bn": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API পরিবর্তন মনিটর",
@@ -2097,7 +2127,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "মোট {total}টি পরিবর্তন, সর্বশেষ {shown}টি দেখানো হচ্ছে",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "এই প্রকল্পটি শুধু-পড়ার: পেজ ও API দুটোই GitHub Pages থেকে প্রকাশিত ডেটা পড়ে।",
       "发布页": "রিলিজ পেজ",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript বন্ধ আছে: সময় বেইজিং সময়ের মূল মান হিসেবে দেখানো হচ্ছে।"
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript বন্ধ আছে: সময় বেইজিং সময়ের মূল মান হিসেবে দেখানো হচ্ছে।",
+      "资源包装饰符号": "রিসোর্স প্যাকের আলংকারিক চিহ্ন",
+      "包内字体": "প্যাকের মধ্যের ফন্ট",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "রিসোর্স প্যাকের bitmap ফন্ট থেকে আসা আইকন (SkyBlock এটি দিয়ে বৈশিষ্ট্য, দক্ষতা, দানব, আবহাওয়া ইত্যাদির চিহ্ন আঁকে)। প্রতিটি আইকন একটি অক্ষর কোড পয়েন্টের সাথে মিলে যায়, হোভার করে দেখা যায়; পৃষ্ঠাটি CSS sprite ব্যবহার করে মূল ছবির পিক্সেলগুলো নিখুঁতভাবে পুনরায় তৈরি করে।"
     },
     "ur": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API تبدیلات مانیٹر",
@@ -2278,7 +2311,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "کل {total} تبدیلیاں، تازہ ترین {shown} دکھائی جا رہی ہیں",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "یہ منصوبہ صرف پڑھنے کے لیے ہے: صفحہ اور API دونوں GitHub Pages سے شائع شدہ ڈیٹا پڑھتے ہیں۔",
       "发布页": "ریلیز صفحہ",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript بند ہے: وقت بیجنگ وقت کی اصل قدر میں دکھایا جاتا ہے۔"
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript بند ہے: وقت بیجنگ وقت کی اصل قدر میں دکھایا جاتا ہے۔",
+      "资源包装饰符号": "ریسورس پیک سے آئیں سجاوٹی علامتیں",
+      "包内字体": "پیک کے اندر فونٹس",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ریسورس پیک کے بٹ میپ فونٹ کے آئیکن (اسکائی بلاک اسے خصوصیات، مہارتوں، راکشسوں، موسم وغیرہ کے نشان بنانے کے لیے استعمال کرتا ہے)۔ ہر آئیکن ایک حرفی کوڈ پوائنٹ سے مطابقت رکھتا ہے اور ہاور پر دیکھا جا سکتا ہے؛ صفحہ اصل تصویر کے پکسلز کو درست طور پر دوبارہ بنانے کے لیے CSS sprite استعمال کرتا ہے۔"
     },
     "ar": {
       "Hypixel SkyBlock API 变更监控台": "مراقب تغييرات Hypixel SkyBlock API",
@@ -2459,7 +2495,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "إجمالي {total} تغييرًا، تُعرض أحدث {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "هذا المشروع للقراءة فقط: تقرأ الصفحة وواجهة API البيانات المنشورة من GitHub Pages.",
       "发布页": "صفحة الإصدارات",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "تم تعطيل JavaScript: تُعرض الأوقات كقيم خام بتوقيت بكين."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "تم تعطيل JavaScript: تُعرض الأوقات كقيم خام بتوقيت بكين.",
+      "资源包装饰符号": "رموز زخرفية من حزمة الموارد",
+      "包内字体": "الخطوط داخل الحزمة",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "أيقونات من خط البتات (bitmap) في حزمة الموارد (تستخدمها SkyBlock لرسم رموز السمات والمهارات والوحوش والطقس وما إلى ذلك). كل أيقونة تقابل نقطة شفرة حرفية، ويمكن مشاهدتها عند التحويم؛ تستخدم الصفحة تقنية CSS sprite لاستعادة بكسلات الصورة الأصلية بدقة."
     },
     "he": {
       "Hypixel SkyBlock API 变更监控台": "מוניטור שינויים Hypixel SkyBlock API",
@@ -2640,7 +2679,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "סך הכול {total} שינויים, מוצגים {shown} האחרונים",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "הפרויקט הזה לקריאה בלבד: גם העמוד וגם ה-API קוראים נתונים שפורסמו ב-GitHub Pages.",
       "发布页": "עמוד מהדורות",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript מושבת: הזמנים מוצגים כערכים גולמיים בשעון בייג׳ין."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript מושבת: הזמנים מוצגים כערכים גולמיים בשעון בייג׳ין.",
+      "资源包装饰符号": "סמלים דקורטיביים מחבילת המשאבים",
+      "包内字体": "גופנים בתוך החבילה",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "אייקונים מגופן הביטמפ בחבילת המשאבים (SkyBlock משתמש בו כדי לצייר סמלים של תכונות, כישורים, מפלצות, מזג אוויר וכו'). כל אייקון מתאים לנקודת קוד של תו וניתן לצפייה בריחוף; הדף משתמש ב-CSS sprite כדי לשחזר במדויק את הפיקסלים של התמונה המקורית."
     },
     "fa": {
       "Hypixel SkyBlock API 变更监控台": "پایش تغییرات Hypixel SkyBlock API",
@@ -2821,7 +2863,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "در مجموع {total} تغییر، {shown} مورد آخر نمایش داده می‌شود",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "این پروژه فقط‌خواندنی است: هم صفحه و هم API داده‌های منتشرشده را از GitHub Pages می‌خوانند.",
       "发布页": "صفحه انتشار",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript غیرفعال است: زمان‌ها به‌صورت مقدار خام وقت پکن نمایش داده می‌شوند."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript غیرفعال است: زمان‌ها به‌صورت مقدار خام وقت پکن نمایش داده می‌شوند.",
+      "资源包装饰符号": "نمادهای تزئینی از بسته منابع",
+      "包内字体": "فونت‌های داخل بسته",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "آیکونهایی از فونت بیت مپ بسته منابع (اسکای بلاک از آن برای ترسیم نمادهای ویژگیها، مهارتها، هیولاها، آب و هوا و غیره استفاده میکند). هر آیکون متناظر با یک نقطه کد کاراکتر است و با نگه داشتن ماوس قابل مشاهده است؛ صفحه از CSS sprite برای بازتولید دقیق پیکسلهای تصویر اصلی استفاده میکند."
     },
     "tr": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API Değişiklik İzleyicisi",
@@ -3002,7 +3047,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Toplam {total} değişiklik, son {shown} tanesi gösteriliyor",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Bu proje salt okunurdur: hem sayfa hem API yayımlanmış verileri GitHub Pages üzerinden okur.",
       "发布页": "Sürüm sayfası",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript kapalı: saat, Pekin saatinin özgün değeriyle gösteriliyor."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript kapalı: saat, Pekin saatinin özgün değeriyle gösteriliyor.",
+      "资源包装饰符号": "Kaynak paketinden dekoratif semboller",
+      "包内字体": "Paketin içindeki yazı tipleri",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Kaynak paketinin bitmap yazı tipindeki simgeler (SkyBlock bunu özellikler, yetenekler, canavarlar, hava durumu vb. sembollerini çizmek için kullanır). Her simge bir karakter kod noktasına karşılık gelir ve fare üzerine gelindiğinde görüntülenir; sayfa, orijinal görüntünün piksellerini CSS sprite ile tam olarak yeniden oluşturur."
     },
     "fr": {
       "Hypixel SkyBlock API 变更监控台": "Moniteur de changements Hypixel SkyBlock API",
@@ -3183,7 +3231,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} changements au total, affichage des {shown} plus récents",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Ce projet est en lecture seule : la page et l'API lisent toutes deux les données publiées sur GitHub Pages.",
       "发布页": "Page des versions",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript est désactivé : les heures s'affichent sous forme de valeurs brutes en heure de Pékin."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript est désactivé : les heures s'affichent sous forme de valeurs brutes en heure de Pékin.",
+      "资源包装饰符号": "Symboles décoratifs du pack de ressources",
+      "包内字体": "Polices contenues dans le pack",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Icônes issues de la police bitmap du pack de ressources (SkyBlock l'utilise pour dessiner les symboles des attributs, compétences, monstres, météo, etc.). Chaque icône correspond à un point de code de caractère et s'affiche au survol ; la page utilise des sprites CSS pour reproduire fidèlement les pixels de l'image d'origine."
     },
     "de": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API Änderungsmonitor",
@@ -3364,7 +3415,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} Änderungen insgesamt, die letzten {shown} werden angezeigt",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Dieses Projekt ist schreibgeschützt: Seite und API lesen beide veröffentlichte Daten von GitHub Pages.",
       "发布页": "Veröffentlichungsseite",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ist deaktiviert: Zeiten werden als Rohwerte in Pekinger Zeit angezeigt."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ist deaktiviert: Zeiten werden als Rohwerte in Pekinger Zeit angezeigt.",
+      "资源包装饰符号": "Dekorative Symbole aus dem Ressourcenpaket",
+      "包内字体": "Schriftarten im Paket",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Symbole aus der Bitmap-Schrift des Ressourcenpakets (SkyBlock nutzt sie zum Zeichnen von Symbolen für Werte, Fähigkeiten, Monster, Wetter usw.). Jedes Symbol entspricht einem Zeichen-Codepoint und lässt sich per Hover anzeigen; die Seite nutzt CSS-Sprites, um die Pixel des Originalbildes exakt wiederherzustellen."
     },
     "es": {
       "Hypixel SkyBlock API 变更监控台": "Monitor de cambios de Hypixel SkyBlock API",
@@ -3545,7 +3599,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} cambios en total, se muestran los {shown} más recientes",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Este proyecto es de solo lectura: tanto la página como la API leen datos publicados de GitHub Pages.",
       "发布页": "Página de versiones",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript está desactivado: las horas se muestran como valores sin procesar de la hora de Pekín."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript está desactivado: las horas se muestran como valores sin procesar de la hora de Pekín.",
+      "资源包装饰符号": "Símbolos decorativos del paquete de recursos",
+      "包内字体": "Fuentes dentro del paquete",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Iconos de la fuente bitmap del paquete de recursos (SkyBlock la usa para dibujar símbolos de atributos, habilidades, monstruos, clima, etc.). Cada icono corresponde a un punto de código de carácter y se puede ver al pasar el cursor; la página usa CSS sprite para reproducir con exactitud los píxeles de la imagen original."
     },
     "it": {
       "Hypixel SkyBlock API 变更监控台": "Monitor delle modifiche Hypixel SkyBlock API",
@@ -3726,7 +3783,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} modifiche in totale, sono mostrate le {shown} più recenti",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Questo progetto è di sola lettura: sia la pagina sia l'API leggono i dati pubblicati su GitHub Pages.",
       "发布页": "Pagina delle release",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript è disattivato: gli orari sono mostrati come valori grezzi dell'ora di Pechino."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript è disattivato: gli orari sono mostrati come valori grezzi dell'ora di Pechino.",
+      "资源包装饰符号": "Simboli decorativi dal pacchetto di risorse",
+      "包内字体": "Font contenuti nel pacchetto",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Icone dal font bitmap del pacchetto di risorse (SkyBlock lo usa per disegnare i simboli di attributi, abilità, mostri, meteo, ecc.). Ogni icona corrisponde a un punto di codice del carattere ed è visibile al passaggio del mouse; la pagina usa gli sprite CSS per riprodurre fedelmente i pixel dell'immagine originale."
     },
     "pt": {
       "Hypixel SkyBlock API 变更监控台": "Monitor de alterações da Hypixel SkyBlock API",
@@ -3907,7 +3967,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Total de {total} alterações, a mostrar as {shown} mais recentes",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Este projeto é só de leitura: tanto a página como a API leem os dados publicados no GitHub Pages.",
       "发布页": "Página de lançamentos",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "O JavaScript está desativado: as horas são apresentadas com o valor original de hora de Pequim."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "O JavaScript está desativado: as horas são apresentadas com o valor original de hora de Pequim.",
+      "资源包装饰符号": "Símbolos decorativos do pacote de recursos",
+      "包内字体": "Fontes dentro do pacote",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ícones da fonte bitmap do pacote de recursos (o SkyBlock a usa para desenhar símbolos de atributos, habilidades, monstros, clima, etc.). Cada ícone corresponde a um ponto de código de caractere e pode ser visto ao passar o mouse; a página usa CSS sprite para reproduzir com exatidão os pixels da imagem original."
     },
     "nl": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API-wijzigingsmonitor",
@@ -4088,7 +4151,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "In totaal {total} wijzigingen, de laatste {shown} worden getoond",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Dit project is alleen-lezen: zowel de pagina als de API leest gepubliceerde gegevens van GitHub Pages.",
       "发布页": "Releasepagina",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript staat uit: tijden worden weergegeven als de oorspronkelijke Peking-tijd."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript staat uit: tijden worden weergegeven als de oorspronkelijke Peking-tijd.",
+      "资源包装饰符号": "Decoratieve symbolen uit het resourcepakket",
+      "包内字体": "Lettertypen in het pakket",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Iconen uit het bitmap-lettertype van het resourcepakket (SkyBlock gebruikt het om symbolen voor statistieken, vaardigheden, monsters, weer enz. te tekenen). Elk icoon komt overeen met één tekencodepunt en is zichtbaar bij hoveren; de pagina gebruikt CSS-sprites om de pixels van de originele afbeelding exact te reproduceren."
     },
     "ru": {
       "Hypixel SkyBlock API 变更监控台": "Монитор изменений Hypixel SkyBlock API",
@@ -4269,7 +4335,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Всего {total} изменений, показаны последние {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Этот проект доступен только для чтения: и страница, и API читают опубликованные данные с GitHub Pages.",
       "发布页": "Страница релизов",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript отключён: время отображается в исходном значении пекинского времени."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript отключён: время отображается в исходном значении пекинского времени.",
+      "资源包装饰符号": "Декоративные символы из набора ресурсов",
+      "包内字体": "Шрифты внутри пака",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Иконки из bitmap-шрифта набора ресурсов (SkyBlock использует его для рисования символов характеристик, навыков, монстров, погоды и т. д.). Каждая иконка соответствует одной кодовой точке символа и отображается при наведении курсора; страница использует CSS-спрайты для точного восстановления пикселей исходного изображения."
     },
     "uk": {
       "Hypixel SkyBlock API 变更监控台": "Монітор змін Hypixel SkyBlock API",
@@ -4450,7 +4519,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Усього {total} змін, показано останні {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Цей проєкт доступний лише для читання: і сторінка, і API читають опубліковані дані з GitHub Pages.",
       "发布页": "Сторінка випусків",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript вимкнено: час показується як початкове значення пекінського часу."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript вимкнено: час показується як початкове значення пекінського часу.",
+      "资源包装饰符号": "Декоративні символи з пакета ресурсів",
+      "包内字体": "Шрифти всередині пака",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Іконки з bitmap-шрифту пакета ресурсів (SkyBlock використовує його для малювання символів характеристик, навичок, монстрів, погоди тощо). Кожна іконка відповідає одній кодовій точці символа і відображається при наведенні курсора; сторінка використовує CSS-спрайт для точного відтворення пікселів вихідного зображення."
     },
     "pl": {
       "Hypixel SkyBlock API 变更监控台": "Monitor zmian Hypixel SkyBlock API",
@@ -4631,7 +4703,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Łącznie {total} zmian, pokazano ostatnie {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Ten projekt jest tylko do odczytu: strona i API czytają opublikowane dane z GitHub Pages.",
       "发布页": "Strona wydań",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript jest wyłączony: czas jest pokazywany jako pierwotna wartość czasu pekińskiego."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript jest wyłączony: czas jest pokazywany jako pierwotna wartość czasu pekińskiego.",
+      "资源包装饰符号": "Ozdobne symbole z paczki zasobów",
+      "包内字体": "Fonty w paczce",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikony z bitmapowego fontu w paczce zasobów (SkyBlock używa go do rysowania symbolów atrybutów, umiejętności, potworów, pogody itp.). Każda ikona odpowiada jednemu punktowi kodu znaku i można ją zobaczyć po najechaniu myszą; strona używa CSS sprite, aby wiernie odtworzyć piksele oryginalnego obrazu."
     },
     "cs": {
       "Hypixel SkyBlock API 变更监控台": "Monitor změn Hypixel SkyBlock API",
@@ -4812,7 +4887,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Celkem {total} změn, zobrazeno posledních {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Tento projekt je pouze pro čtení: stránka i API čtou publikovaná data z GitHub Pages.",
       "发布页": "Stránka vydání",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript je vypnutý: časy se zobrazují jako surové hodnoty pekingského času."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript je vypnutý: časy se zobrazují jako surové hodnoty pekingského času.",
+      "资源包装饰符号": "Ozdobné symboly z balíčku zdrojů",
+      "包内字体": "Fonty v balíčku",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikony z bitmapového fontu v balíčku zdrojů (SkyBlock jej používá k vykreslování symbolů vlastností, dovedností, příšer, počasí atd.). Každá ikona odpovídá jednomu kódovému bodu znaku a zobrazí se po najetí myší; stránka pomocí CSS sprite věrně obnovuje pixely původního obrázku."
     },
     "hu": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API változásfigyelő",
@@ -4993,7 +5071,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Összesen {total} változás, a legutóbbi {shown} látható",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Ez a projekt csak olvasható: az oldal és az API is a GitHub Pagesen közzétett adatokat olvassa.",
       "发布页": "Kiadási oldal",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "A JavaScript ki van kapcsolva: az időpontok nyers pekingi időként jelennek meg."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "A JavaScript ki van kapcsolva: az időpontok nyers pekingi időként jelennek meg.",
+      "资源包装饰符号": "Dekorációs szimbólumok az erőforrás-csomagból",
+      "包内字体": "Betűkészletek a csomagban",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Az erőforrás-csomag bitmap betűkészletéből származó ikonok (a SkyBlock ezeket használja a tulajdonságok, képességek, szörnyek, időjárás stb. szimbólumainak rajzolására). Minden ikon egy karakterkód-pontnak felel meg, és az egér fölé húzva megtekinthető; az oldal CSS sprite-tal pontosan visszaállítja az eredeti kép pixeleit."
     },
     "ro": {
       "Hypixel SkyBlock API 变更监控台": "Monitor de modificări Hypixel SkyBlock API",
@@ -5174,7 +5255,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "În total {total} modificări, se afișează ultimele {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Acest proiect este doar pentru citire: pagina și API-ul citesc ambele datele publicate de pe GitHub Pages.",
       "发布页": "Pagina de lansări",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript este dezactivat: orele sunt afișate cu valoarea originală a orei Beijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript este dezactivat: orele sunt afișate cu valoarea originală a orei Beijing.",
+      "资源包装饰符号": "Simboluri decorative din pachetul de resurse",
+      "包内字体": "Fonturi în pachet",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Icoane din fontul bitmap al pachetului de resurse (SkyBlock îl folosește pentru a desena simboluri pentru atribute, abilități, monștri, vreme etc.). Fiecare icoană corespunde unui punct de cod de caracter și poate fi văzută la trecerea cursorului; pagina folosește CSS sprite pentru a reproduce exact pixelii imaginii originale."
     },
     "el": {
       "Hypixel SkyBlock API 变更监控台": "Εποπτικός οθόνη αλλαγών Hypixel SkyBlock API",
@@ -5355,7 +5439,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Σύνολο {total} αλλαγές, εμφανίζονται οι {shown} πιο πρόσφατες",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Αυτό το έργο είναι μόνο για ανάγνωση: και η σελίδα και το API διαβάζουν δημοσιευμένα δεδομένα από το GitHub Pages.",
       "发布页": "Σελίδα κυκλοφορίας",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "Η JavaScript είναι απενεργοποιημένη: οι ώρες εμφανίζονται ως ακατέργαστες τιμές ώρας Πεκίνου."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "Η JavaScript είναι απενεργοποιημένη: οι ώρες εμφανίζονται ως ακατέργαστες τιμές ώρας Πεκίνου.",
+      "资源包装饰符号": "Διακοσμητικά σύμβολα από το πακέτο πόρων",
+      "包内字体": "Γραμματοσειρές μέσα στο πακέτο",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Εικονίδια από τη bitmap γραμματοσειρά του πακέτου πόρων (το SkyBlock τη χρησιμοποιεί για να σχεδιάζει σύμβολα για στατιστικά, δεξιότητες, τέρατα, καιρό κ.λπ.). Κάθε εικονίδιο αντιστοιχεί σε ένα σημείο κωδικού χαρακτήρα και φαίνεται κατά το hover· η σελίδα χρησιμοποιεί CSS sprite για να αναπαράγει με ακρίβεια τα pixel της αρχικής εικόνας."
     },
     "sv": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API-ändringsövervakare",
@@ -5536,7 +5623,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Totalt {total} ändringar, visar de {shown} senaste",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Det här projektet är skrivskyddat: både sidan och API:et läser publicerad data från GitHub Pages.",
       "发布页": "Utgivningssida",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript är avstängt: tider visas som det ursprungliga Peking-tidsvärdet."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript är avstängt: tider visas som det ursprungliga Peking-tidsvärdet.",
+      "资源包装饰符号": "Dekorativa symboler från resurspaketet",
+      "包内字体": "Typsnitt i paketet",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikoner från resurspaketets bitmap-typsnitt (SkyBlock använder det för att rita symboler för egenskaper, färdigheter, monster, väder etc.). Varje ikon motsvarar en teckenkodpunkt och kan ses vid hover; sidan använder CSS-sprites för att exakt återge pixelerna i originalbilden."
     },
     "no": {
       "Hypixel SkyBlock API 变更监控台": "Overvåking av Hypixel SkyBlock API-endringer",
@@ -5717,7 +5807,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Totalt {total} endringer, viser de {shown} nyeste",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Dette prosjektet er skrivebeskyttet: både siden og API-et leser publiserte data fra GitHub Pages.",
       "发布页": "Utgivelsesside",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript er avslått: tid vises som den opprinnelige Beijing-tiden."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript er avslått: tid vises som den opprinnelige Beijing-tiden.",
+      "资源包装饰符号": "Dekorative symboler fra ressurspakken",
+      "包内字体": "Skrifter i pakken",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikoner fra bitmap-skriften i ressurspakken (SkyBlock bruker den til å tegne symboler for egenskaper, ferdigheter, monstre, vær osv.). Hvert ikon tilsvarer ett tegnkodepunkt og vises ved hover; siden bruker CSS-sprites for å gjengi pikslene i originalbildet nøyaktig."
     },
     "da": {
       "Hypixel SkyBlock API 变更监控台": "Overvågning af Hypixel SkyBlock API-ændringer",
@@ -5898,7 +5991,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} ændringer i alt, viser de seneste {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Dette projekt er skrivebeskyttet: både siden og API'et læser offentliggjorte data fra GitHub Pages.",
       "发布页": "Udgivelsesside",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript er slået fra: tider vises som råværdier i Beijing-tid."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript er slået fra: tider vises som råværdier i Beijing-tid.",
+      "资源包装饰符号": "Dekorative symboler fra ressourcepakken",
+      "包内字体": "Skrifttyper i pakken",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikoner fra ressourcepakkens bitmap-skrifttype (SkyBlock bruger den til at tegne symboler for egenskaber, færdigheder, monstre, vejr osv.). Hvert ikon svarer til et tegnkodepunkt og kan ses ved hover; siden bruger CSS-sprites til at gengive pikslerne i det originale billede præcist."
     },
     "fi": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API -muutosten seuranta",
@@ -6079,7 +6175,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Yhteensä {total} muutosta, näytetään viimeisimmät {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Tämä projekti on vain luku -käyttöön: sekä sivu että API lukevat julkaistuja tietoja GitHub Pagesista.",
       "发布页": "Julkaisusivu",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript on pois käytöstä: ajat näytetään Pekingin ajan raaka-arvoina."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript on pois käytöstä: ajat näytetään Pekingin ajan raaka-arvoina.",
+      "资源包装饰符号": "Koristeelliset symbolit resurssipaketista",
+      "包内字体": "Paketin fontit",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikonit resurssipaketin bitmap-fontista (SkyBlock käyttää sitä ominaisuuksien, taitojen, hirviöiden, sään ym. symbolien piirtämiseen). Jokainen ikoni vastaa yhtä merkkikoodipistettä ja näkyy hiiren osoittaessa; sivu käyttää CSS-spriteä alkuperäisen kuvan pikselien tarkkaan toistamiseen."
     },
     "is": {
       "Hypixel SkyBlock API 变更监控台": "Vöktun á breytingum í Hypixel SkyBlock API",
@@ -6260,7 +6359,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} breytingar samtals, sýndar eru {shown} nýjustu",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Þetta verkefni er skrifvarið: bæði síðan og API-ið lesa birt gögn frá GitHub Pages.",
       "发布页": "Útgáfusíða",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript er slökkt: tímar birtast sem hrá gildi að Peking-tíma."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript er slökkt: tímar birtast sem hrá gildi að Peking-tíma.",
+      "资源包装饰符号": "Skrautleg tákn úr auðlindapakkanum",
+      "包内字体": "Leturgerðir í pakkanum",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Tákn úr bitmap-letturgerð auðlindapakkans (SkyBlock notar hana til að teikna tákn fyrir eiginleika, færni, skrímsli, veður o.s.frv.). Hvert tákn svarar til eins stafkóðapunkts og sést þegar músin er yfir því; síðan notar CSS-sprite til að endurskapa pixla upprunalegu myndarinnar nákvæmlega."
     },
     "fy": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API-wizigingsmonitor",
@@ -6441,7 +6543,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} feroarings, de lêste {shown} wurde werjûn",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Dit projekt is allinnich-lêze: sawol de side as de API lêze publisearre data fan GitHub Pages.",
       "发布页": "Utjefte-side",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript is út: tiden wurde as rûwe Pekingtiid werjûn."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript is út: tiden wurde as rûwe Pekingtiid werjûn.",
+      "资源包装饰符号": "Dekorative symboalen út it resourcepak",
+      "包内字体": "Lettertypen yn it pak",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikoanen út it bitmap-lettertype fan it resourcepak (SkyBlock brûkt it om symbolen foar eigenskippen, feardichheden, meunsters, waar ensfh. te tekenjen). Elke ikoan komt oerien mei ien tekenkoadepunt en is te sjen by hoverjen; de side brûkt CSS-sprites om de piksels fan 'e oarspronklike ôfbylding krekt te reprodusearjen."
     },
     "lb": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API-Ännerungsmonitor",
@@ -6622,7 +6727,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Insgesamt {total} Ännerungen, déi lescht {shown} ginn ugewisen",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Dëse Projet ass nëmme liesbar: Säit an API liesen déi publizéiert Date vum GitHub Pages.",
       "发布页": "Veröffentlichungssäit",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ass aus: d'Zäit gëtt als Originalwäert vun der Peking-Zäit ugewisen."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ass aus: d'Zäit gëtt als Originalwäert vun der Peking-Zäit ugewisen.",
+      "资源包装饰符号": "Dekorativ Symboler aus dem Ressourcepaketen",
+      "包内字体": "Schrëften am Pak",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikonen aus der Bitmap-Schrëft vum Ressourcepaketen (SkyBlock benotzt se fir Symboler fir Eegeschaften, Fäegkeeten, Monstere, Wieder asw. ze zeechnen). All Ikon entsprécht engem Zeechencodepunkt a ka beim Hover gewise ginn; d'Säit benotzt CSS-Sprites fir d'Pixel vum Originalbild genee ze reproduzéieren."
     },
     "af": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API-veranderingsmonitor",
@@ -6803,7 +6911,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} veranderinge, die nuutste {shown} word gewys",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Hierdie projek is lees-alleen: die bladsy en die API lees albei gepubliseerde data van GitHub Pages.",
       "发布页": "Vrystellingsblad",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript is afgeskakel: tye word as rou Beijing-tyd gewys."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript is afgeskakel: tye word as rou Beijing-tyd gewys.",
+      "资源包装饰符号": "Dekoratiewe simbole uit die hulpbronpakket",
+      "包内字体": "Fonts in die pakket",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikone uit die bitmap-font van die hulpbronpakket (SkyBlock gebruik dit om simbole vir eienskappe, vaardighede, monsters, weer, ens. te teken). Elke ikoon stem ooreen met een karakterkodepunt en kan by swewing gesien word; die bladsy gebruik CSS-sprites om die pixels van die oorspronklike beeld presies te herskep."
     },
     "et": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API muudatuste monitor",
@@ -6984,7 +7095,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Kokku {total} muudatust, kuvatakse viimased {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "See projekt on kirjutuskaitstud: nii leht kui API loevad GitHub Pagesist avaldatud andmeid.",
       "发布页": "Väljalaske leht",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript on välja lülitatud: ajad kuvatakse Pekingi aja toorväärtustena."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript on välja lülitatud: ajad kuvatakse Pekingi aja toorväärtustena.",
+      "资源包装饰符号": "Dekoratiivsümbolid ressursipakist",
+      "包内字体": "Fondid pakis",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikoonid ressursipaki bitmap-fondist (SkyBlock kasutab seda omaduste, oskuste, koletiste, ilma jms sümbolite joonistamiseks). Iga ikoon vastab ühele märgikoodipunktile ja on nähtav hiirele osutamisel; leht kasutab CSS-sprite'i, et täpselt taastada originaalpildi pikslid."
     },
     "lv": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API izmaiņu monitors",
@@ -7165,7 +7279,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Kopā {total} izmaiņas, rādītas pēdējās {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Šis projekts ir tikai lasāms: gan lapa, gan API lasa publicētos datus no GitHub Pages.",
       "发布页": "Izlaidumu lapa",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ir izslēgts: laiks tiek rādīts Pekinas laika sākotnējā vērtībā."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ir izslēgts: laiks tiek rādīts Pekinas laika sākotnējā vērtībā.",
+      "资源包装饰符号": "Dekoratīvie simboli no resursu pakotnes",
+      "包内字体": "Fonti pakotnē",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikonas no resursu pakotnes bitmap fonta (SkyBlock izmanto to, lai zīmētu atribūtu, prasmju, briesmoņu, laikapstākļu u.c. simbolus). Katra ikona atbilst vienam rakstzīmes koda punktam un ir apskatāma, novietojot peli virs tās; lapa izmanto CSS sprite, lai precīzi atjaunotu oriģinālattēla pikseļus."
     },
     "lt": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API pakeitimų stebėjimas",
@@ -7346,7 +7463,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Iš viso {total} pakeitimų, rodomi {shown} naujausi",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Šis projektas skirtas tik skaitymui: puslapis ir API skaito paskelbtus duomenis iš GitHub Pages.",
       "发布页": "Leidimų puslapis",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "„JavaScript“ išjungtas: laikas rodomas pradine Pekino laiko reikšme."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "„JavaScript“ išjungtas: laikas rodomas pradine Pekino laiko reikšme.",
+      "资源包装饰符号": "Dekoratyviniai simboliai iš išteklių paketo",
+      "包内字体": "Šriftai pakete",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Piktogramos iš išteklių paketo bitmap šrifto (SkyBlock jį naudoja savybių, įgūdžių, pabaisų, oro ir kt. simboliams piešti). Kiekviena piktograma atitinka vieną simbolio kodo tašką ir yra matoma užvedus pelę; puslapis naudoja CSS sprite, kad tiksliai atkurtų originalaus vaizdo pikselius."
     },
     "sk": {
       "Hypixel SkyBlock API 变更监控台": "Monitor zmien Hypixel SkyBlock API",
@@ -7527,7 +7647,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Celkom {total} zmien, zobrazuje sa posledných {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Tento projekt je iba na čítanie: stránka aj API čítajú zverejnené údaje z GitHub Pages.",
       "发布页": "Stránka vydaní",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript je vypnutý: čas sa zobrazuje ako pôvodná hodnota pekinského času."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript je vypnutý: čas sa zobrazuje ako pôvodná hodnota pekinského času.",
+      "资源包装饰符号": "Ozdobné symboly z balíka zdrojov",
+      "包内字体": "Fonty v balíku",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikony z bitmapového fontu v balíku zdrojov (SkyBlock ho používa na kreslenie symbolov vlastností, zručností, príšer, počasia atď.). Každá ikona zodpovedá jednému kódovému bodu znaku a zobrazí sa po prejatí myšou; stránka používa CSS sprite na verné obnovenie pixelov pôvodného obrázka."
     },
     "sl": {
       "Hypixel SkyBlock API 变更监控台": "Nadzor sprememb Hypixel SkyBlock API",
@@ -7708,7 +7831,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Skupaj {total} sprememb, prikazanih je zadnjih {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Ta projekt je samo za branje: stran in API oba bereta objavljene podatke iz GitHub Pages.",
       "发布页": "Stran izdaj",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript je izklopljen: čas se prikazuje kot prvotna vrednost pekinškega časa."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript je izklopljen: čas se prikazuje kot prvotna vrednost pekinškega časa.",
+      "资源包装饰符号": "Okrasni simboli iz paketa virov",
+      "包内字体": "Pisave v paketu",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikone iz bitmap pisave paketa virov (SkyBlock jo uporablja za risanje simbolov lastnosti, spretnosti, pošasti, vremena itd.). Vsaka ikona ustreza eni kodni točki znaka in se prikaže ob prehodu miške; stran uporablja CSS sprite za natančno obnovitev slikovnih pik originalne slike."
     },
     "hr": {
       "Hypixel SkyBlock API 变更监控台": "Nadzor promjena Hypixel SkyBlock API-ja",
@@ -7889,7 +8015,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Ukupno {total} promjena, prikazano posljednjih {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Ovaj je projekt samo za čitanje: stranica i API čitaju objavljene podatke s GitHub Pagesa.",
       "发布页": "Stranica izdanja",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript je isključen: vremena se prikazuju kao sirove vrijednosti pekinškog vremena."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript je isključen: vremena se prikazuju kao sirove vrijednosti pekinškog vremena.",
+      "资源包装饰符号": "Ukrasni simboli iz resursnog paketa",
+      "包内字体": "Fontovi u paketu",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikone iz bitmap fonta resursnog paketa (SkyBlock ga koristi za crtanje simbola atributa, vještina, čudovišta, vremena itd.). Svaka ikona odgovara jednoj kodnoj točki znaka i vidi se po prelasku miša; stranica koristi CSS sprite za točno obnavljanje piksela izvorne slike."
     },
     "sr": {
       "Hypixel SkyBlock API 变更监控台": "Надгледна табла промена Hypixel SkyBlock API",
@@ -8070,7 +8199,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Укупно {total} измена, приказано је последњих {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Овај пројекат је само за читање: и страница и API читају објављене податке са GitHub Pages.",
       "发布页": "Страница издања",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript је искључен: време се приказује као изворна вредност пекиншког времена."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript је искључен: време се приказује као изворна вредност пекиншког времена.",
+      "资源包装饰符号": "Декоративни симболи из пакета ресурса",
+      "包内字体": "Фонтови у пакету",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Иконе из bitmap фонта пакета ресурса (SkyBlock га користи за цртање симбола атрибута, вештина, чудовишта, времена итд.). Свака икона одговара једној кодној тачки знака и приказује се при преласку миша; страница користи CSS sprite за тачно обнављање пиксела оригиналне слике."
     },
     "bs": {
       "Hypixel SkyBlock API 变更监控台": "Monitor promjena Hypixel SkyBlock API",
@@ -8251,7 +8383,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Ukupno {total} izmjena, prikazano posljednjih {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Ovaj projekt je samo za čitanje: stranica i API čitaju objavljene podatke s GitHub Pagesa.",
       "发布页": "Stranica izdanja",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript je isključen: vremena se prikazuju kao sirove vrijednosti pekinškog vremena."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript je isključen: vremena se prikazuju kao sirove vrijednosti pekinškog vremena.",
+      "资源包装饰符号": "Dekorativni simboli iz paketa resursa",
+      "包内字体": "Fontovi u paketu",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikone iz bitmap fonta paketa resursa (SkyBlock ga koristi za crtanje simbola atributa, vještina, čudovišta, vremena itd.). Svaka ikona odgovara jednoj kodnoj tački znaka i vidi se prelaskom miša; stranica koristi CSS sprite za tačno obnavljanje piksela originalne slike."
     },
     "mk": {
       "Hypixel SkyBlock API 变更监控台": "Монитор за промени на Hypixel SkyBlock API",
@@ -8432,7 +8567,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Вкупно {total} промени, прикажани последните {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Овој проект е само за читање: и страницата и API ги читаат објавените податоци од GitHub Pages.",
       "发布页": "Страница за изданија",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript е исклучен: времето се прикажува во изворната вредност на пекиншкото време."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript е исклучен: времето се прикажува во изворната вредност на пекиншкото време.",
+      "资源包装饰符号": "Декоративни симболи од ресурсните пакети",
+      "包内字体": "Фонтови во пакетот",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Икони од bitmap фонтот на ресурсните пакети (SkyBlock го користи за цртање симболи на атрибути, вештини, чудовишта, време итн.). Секоја икона одговара на една кодна точка на знак и се гледа при премин на глувчето; страницата користи CSS sprite за точно обновување на пикселите на оригиналната слика."
     },
     "bg": {
       "Hypixel SkyBlock API 变更监控台": "Табло за промени на Hypixel SkyBlock API",
@@ -8613,7 +8751,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Общо {total} промени, показани са последните {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Този проект е само за четене: страницата и API четат публикувани данни от GitHub Pages.",
       "发布页": "Страница с издания",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript е изключен: времената се показват като сурови стойности по пекинско време."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript е изключен: времената се показват като сурови стойности по пекинско време.",
+      "资源包装饰符号": "Декоративни символи от ресурсния пакет",
+      "包内字体": "Шрифтове в пакета",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Икони от bitmap шрифта на ресурсния пакет (SkyBlock го използва за изчертаване на символи за атрибути, умения, чудовища, време и др.). Всяка икона съответства на една кодова точка на символ и се вижда при задържане на курсора; страницата използва CSS sprite, за да възпроизведе точно пикселите на оригиналното изображение."
     },
     "be": {
       "Hypixel SkyBlock API 变更监控台": "Манітор змен Hypixel SkyBlock API",
@@ -8794,7 +8935,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Усяго {total} змяненняў, паказаны апошнія {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Гэты праект толькі для чытання: старонка і API чытаюць апублікаваныя даныя з GitHub Pages.",
       "发布页": "Старонка выпускаў",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript адключаны: час паказваецца як зыходнае значэнне па пекінскім часе."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript адключаны: час паказваецца як зыходнае значэнне па пекінскім часе.",
+      "资源包装饰符号": "Дэкаратыўныя сімвалы з пакета рэсурсаў",
+      "包内字体": "Шрыфты ў пакеце",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Іконкі з bitmap-шрыфту пакета рэсурсаў (SkyBlock выкарыстоўвае яго для малявання сімвалаў характарыстык, навыкаў, монстраў, надвор'я і г.д.). Кожная іконка адпавядае адной кодавай кропцы сімвала і паказваецца пры навядзенні курсора; старонка выкарыстоўвае CSS-спрайт для дакладнага аднаўлення пікселяў зыходнага малюнка."
     },
     "sq": {
       "Hypixel SkyBlock API 变更监控台": "Paneli i monitorimit të ndryshimeve të Hypixel SkyBlock API",
@@ -8975,7 +9119,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Gjithsej {total} ndryshime, po shfaqen {shown} më të rejat",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Ky projekt është vetëm për lexim: faqja dhe API lexojnë të dyja të dhënat e publikuara nga GitHub Pages.",
       "发布页": "Faqja e publikimeve",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript është i fikur: ora shfaqet me vlerën origjinale të orës së Pekinit."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript është i fikur: ora shfaqet me vlerën origjinale të orës së Pekinit.",
+      "资源包装饰符号": "Simbole dekorative nga paketi i burimeve",
+      "包内字体": "Fontet brenda paketit",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikona nga fonti bitmap i paketit të burimeve (SkyBlock e përdor atë për të vizatuar simbole të atributeve, aftësive, përbindëshave, motit etj.). Çdo ikonë korrespondon me një pikë kodi të karakterit dhe shihet kur kalon miushi mbi të; faqja përdor CSS sprite për të rikrijuar me saktësi pikselat e imazhit origjinal."
     },
     "ga": {
       "Hypixel SkyBlock API 变更监控台": "Monatóir athruithe Hypixel SkyBlock API",
@@ -9156,7 +9303,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} athrú san iomlán, agus taispeántar an {shown} is déanaí",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Tá an tionscadal seo inléite amháin: léann an leathanach agus an API sonraí foilsithe ó GitHub Pages.",
       "发布页": "Leathanach eisiúna",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "Tá JavaScript múchta: taispeántar amanna mar amhluachanna de réir am Bhéising."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "Tá JavaScript múchta: taispeántar amanna mar amhluachanna de réir am Bhéising.",
+      "资源包装饰符号": "Siombailí maisiúla ón bpacáiste acmhainní",
+      "包内字体": "Clófhorainn sa phacáiste",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Deilbhíní ó chló bitmap an phacáiste acmhainní (úsáideann SkyBlock é chun siombailí tréithe, scileanna, arrachtaí, aimsire etc. a tharraingt). Freagraíonn gach deilbhín do phointe cód carachtair amháin agus feictear é nuair a bhíonn an luchag air; úsáideann an leathanach CSS sprite chun picteilíní an íomhá bhunaidh a atáirgeadh go cruinn."
     },
     "cy": {
       "Hypixel SkyBlock API 变更监控台": "Monitr newidiadau Hypixel SkyBlock API",
@@ -9337,7 +9487,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} newid i gyd, yn dangos y {shown} diweddaraf",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Mae'r prosiect hwn yn ddarllen yn unig: mae'r dudalen a'r API ill dau yn darllen data cyhoeddedig o GitHub Pages.",
       "发布页": "Tudalen ryddhau",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "Mae JavaScript wedi'i analluogi: dangosir amseroedd fel gwerthoedd crai amser Beijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "Mae JavaScript wedi'i analluogi: dangosir amseroedd fel gwerthoedd crai amser Beijing.",
+      "资源包装饰符号": "Symbolau addurnol o'r pecyn adnoddau",
+      "包内字体": "Ffontiau yn y pecyn",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Eiconau o ffont bitmap y pecyn adnoddau (mae SkyBlock yn ei ddefnyddio i dynnu symbolau priodoleddau, sgiliau, anghenfilod, tywydd ac ati). Mae pob eicon yn cyfateb i un pwynt cod nod ac yn weladwy wrth hofran; mae'r dudalen yn defnyddio CSS sprite i atgynhyrchu picseli'r ddelwedd wreiddiol yn gywir."
     },
     "mt": {
       "Hypixel SkyBlock API 变更监控台": "Pannell tal-monitoraġġ tal-bidliet ta' Hypixel SkyBlock API",
@@ -9518,7 +9671,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} bidliet b'kollox, qed jintwerew l-aħħar {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Dan il-proġett huwa għall-qari biss: il-paġna u l-API t-tnejn jaqraw id-dejta ppubblikata mill-GitHub Pages.",
       "发布页": "Paġna tar-rilaxx",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript mitfi: il-ħin jintwera bil-valur oriġinali tal-ħin ta' Beijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript mitfi: il-ħin jintwera bil-valur oriġinali tal-ħin ta' Beijing.",
+      "资源包装饰符号": "Simboli dekorattivi mill-pakkett tar-riżorsi",
+      "包内字体": "Fonti ġewwa l-pakkett",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikoni mill-font bitmap tal-pakkett tar-riżorsi (SkyBlock jużah biex jiġbed simboli ta' attributi, ħiliet, mostri, temp eċċ). Kull ikona tikkorrispondi għal punt ta' kodiċi ta' karattru wieħed u tidher meta tgħaddi l-mouse fuqha; il-paġna tuża CSS sprite biex tirripproduċi eżatt il-pixels tal-immaġni oriġinali."
     },
     "ca": {
       "Hypixel SkyBlock API 变更监控台": "Monitor de canvis de l'API de Hypixel SkyBlock",
@@ -9699,7 +9855,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} canvis en total, es mostren els {shown} més recents",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Aquest projecte és només de lectura: tant la pàgina com l'API llegeixen dades publicades de GitHub Pages.",
       "发布页": "Pàgina de versions",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript està desactivat: les hores es mostren com a valors bruts de l'hora de Pequín."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript està desactivat: les hores es mostren com a valors bruts de l'hora de Pequín.",
+      "资源包装饰符号": "Símbols decoratius del paquet de recursos",
+      "包内字体": "Fonts dins del paquet",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Icones de la font bitmap del paquet de recursos (SkyBlock l'utilitza per dibuixar símbols d'atributs, habilitats, monstres, temps, etc.). Cada icona correspon a un punt de codi de caràcter i es mostra en passar el cursor; la pàgina fa servir CSS sprite per reproduir fidelment els píxels de la imatge original."
     },
     "gl": {
       "Hypixel SkyBlock API 变更监控台": "Monitor de cambios da API de Hypixel SkyBlock",
@@ -9880,7 +10039,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} cambios en total, amósanse os {shown} máis recentes",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Este proxecto é de só lectura: tanto a páxina como a API len datos publicados en GitHub Pages.",
       "发布页": "Páxina de versións",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript está desactivado: as horas amósanse como valores sen procesar da hora de Pequín."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript está desactivado: as horas amósanse como valores sen procesar da hora de Pequín.",
+      "资源包装饰符号": "Símbolos decorativos do paquete de recursos",
+      "包内字体": "Fontes dentro do paquete",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Iconas da fonte bitmap do paquete de recursos (SkyBlock úsaa para debuxar símbolos de atributos, habilidades, monstros, tempo etc.). Cada icona corresponde a un punto de código de carácter e vese ao pasar o cursor; a páxina usa CSS sprite para reproducir con exactitude os píxeles da imaxe orixinal."
     },
     "eu": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API aldaketen monitorea",
@@ -10061,7 +10223,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Guztira {total} aldaketa, azken {shown} erakusten",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Proiektu hau irakurtzeko soilik da: orriak eta APIak GitHub Pages-etik argitaratutako datuak irakurtzen dituzte.",
       "发布页": "Argitalpen-orria",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript desgaituta dago: orduak Beijingo ordu gordin gisa erakusten dira."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript desgaituta dago: orduak Beijingo ordu gordin gisa erakusten dira.",
+      "资源包装饰符号": "Baliabide-paketeko apaingarri-sinboloak",
+      "包内字体": "Paketeko letra-tipoak",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Baliabide-paketeko bitmap letra-tipotik datozen ikonoak (SkyBlock-ek atributu, trebetasun, munstro, eguraldi etab.-en sinboloak marrazteko erabiltzen du). Ikono bakoitzak karaktere-kode puntu bati dagokio eta pasatzean ikus daiteke; orriak CSS sprite erabiltzen du jatorrizko irudiaren pixelak zehatz-mehatz birsortzeko."
     },
     "br": {
       "Hypixel SkyBlock API 变更监控台": "Monitour kemmoù Hypixel SkyBlock API",
@@ -10242,7 +10407,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} kemm, an {shown} diwezhañ a vez diskouezet",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Al lenn hepken eo ar raktres-mañ: ar bajenn hag an API a lenn roadennoù embannet eus GitHub Pages.",
       "发布页": "Pajenn an embannadurioù",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript zo lazhet: an eurioù a vez diskouezet evel eurioù Beijing diaoz."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript zo lazhet: an eurioù a vez diskouezet evel eurioù Beijing diaoz.",
+      "资源包装饰符号": "Arouezioù kinklañ eus ar pakad mammennoù",
+      "包内字体": "Fontennoù e-barzh ar pakad",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikonoù eus font bitmap ar pakad mammennoù (SkyBlock en implij evit tresañ arouezioù perzhioù, barregezhioù, euzhviled, amzer h.a.). Pep ikon a gengoue gant ur poent kod un nod hag a vez gwelet pa vez ar logod warnezhañ; ar bajenn a implij CSS sprite evit adober resis pixeloù ar skeudenn orin."
     },
     "my": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API အပြောင်းအလဲ စောင့်ကြည့်ရေးစနစ်",
@@ -10423,7 +10591,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "စုစုပေါင်း ပြောင်းလဲမှု {total} ခု၊ နောက်ဆုံး {shown} ခုကို ပြသနေသည်",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "ဤပရောဂျက်သည် ဖတ်ရန်သာ ဖြစ်သည်- စာမျက်နှာနှင့် API နှစ်ခုစလုံး ထုတ်ဝေပြီးသား ဒေတာကို GitHub Pages မှ ဖတ်သည်။",
       "发布页": "ထုတ်ဝေမှု စာမျက်နှာ",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ပိတ်ထားသည်- အချိန်ကို ပေကျင်းအချိန် မူရင်းတန်ဖိုးဖြင့် ပြသသည်။"
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ပိတ်ထားသည်- အချိန်ကို ပေကျင်းအချိန် မူရင်းတန်ဖိုးဖြင့် ပြသသည်။",
+      "资源包装饰符号": "resource pack အလှဆင်သင်္ကေတများ",
+      "包内字体": "ပက်ထဲက ဖောင့်များ",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "resource pack ရဲ့ bitmap ဖောင့်က လာတဲ့ အိုင်ကွန်တွေ (SkyBlock က ဂုဏ်သတ္တိ၊ ကျွမ်းကျင်မှု၊ မင်းမဲ့သတ္တဝါ၊ ရာသီဥတု စတဲ့ သင်္ကေတတွေ ရေးဆွဲဖို့ သုံးပါတယ်)။ အိုင်ကွန်တစ်ခုစီဟာ စာလုံးကုဒ်အမှတ်တစ်ခုနဲ့ ကိုက်ညီပြီး မောက်စ်တက်တဲ့အခါ မြင်နိုင်ပါတယ်။ စာမျက်နှာက မူရင်းပုံရဲ့ pixels တွေကို တိကျစွာ ပြန်ဖန်တီးဖို့ CSS sprite ကို သုံးပါတယ်။"
     },
     "km": {
       "Hypixel SkyBlock API 变更监控台": "ផ្ទាំងត្រួតពិនិត្យការផ្លាស់ប្តូរ Hypixel SkyBlock API",
@@ -10604,7 +10775,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "សរុប {total} ការផ្លាស់ប្តូរ បង្ហាញ {shown} ចុងក្រោយ",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "គម្រោងនេះអានតែប៉ុណ្ណោះ៖ ទំព័រ និង API ទាំងពីរអានទិន្នន័យដែលបានផ្សព្វផ្សាយពី GitHub Pages។",
       "发布页": "ទំព័រចេញផ្សាយ",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ត្រូវបានបិទ៖ ពេលវេលាត្រូវបានបង្ហាញជាតម្លៃដើមតាមម៉ោងប៉េកាំង។"
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ត្រូវបានបិទ៖ ពេលវេលាត្រូវបានបង្ហាញជាតម្លៃដើមតាមម៉ោងប៉េកាំង។",
+      "资源包装饰符号": "និមិត្តសញ្ញាតុបតែងពីកញ្ចប់ធនធាន",
+      "包内字体": "ពុម្ពអក្សរនៅក្នុងកញ្ចប់",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "រូបតំណាងពីពុម្ពអក្សរ bitmap ក្នុងកញ្ចប់ធនធាន (SkyBlock ប្រើវាដើម្បីគូរនិមិត្តសញ្ញាលក្ខណៈសម្បត្តិ ជំនាញ សត្វចម្លែក អាកាសធាតុ ជាដើម)។ រូបតំណាងនីមួយៗ ត្រូវគ្នាទៅនឹងចំណុចកូដអក្សរមួយ ហើយអាចមើលបានពេលដាក់កណ្ដុរលើវា។ ទំព័រប្រើ CSS sprite ដើម្បីបង្កើតឡើងវិញនូវភីកសែលនៃរូបភាពដើមដោយជាក់លាក់។"
     },
     "lo": {
       "Hypixel SkyBlock API 变更监控台": "ແຜງຕິດຕາມການປ່ຽນແປງ Hypixel SkyBlock API",
@@ -10785,7 +10959,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "ທັງໝົດ {total} ລາຍການປ່ຽນແປງ, ສະແດງ {shown} ລາຍການຫຼ້າສຸດ",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "ໂຄງການນີ້ອ່ານໄດ້ຢ່າງດຽວ: ທັງໜ້າເວັບ ແລະ API ອ່ານຂໍ້ມູນທີ່ເຜີຍແຜ່ແລ້ວຈາກ GitHub Pages.",
       "发布页": "ໜ້າເຜີຍແຜ່",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ປິດຢູ່: ເວລາຈະສະແດງເປັນຄ່າເດີມຂອງເວລາປັກກິ່ງ."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ປິດຢູ່: ເວລາຈະສະແດງເປັນຄ່າເດີມຂອງເວລາປັກກິ່ງ.",
+      "资源包装饰符号": "ສັນຍາລັກຕົບແຕ່ງຈາກແພັກຊັບພະຍາກອນ",
+      "包内字体": "ຟອນພາຍໃນແພັກ",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ໄອຄອນຈາກຟອນ bitmap ໃນແພັກຊັບພະຍາກອນ (SkyBlock ໃຊ້ມັນເພື່ອແຕ້ມສັນຍາລັກຄຸນສົມບັດ ທັກສະ ສັດປະຫຼາດ ສະພາບອາກາດ ຯລຯ) ແຕ່ລະໄອຄອນສອດຄ່ອງກັບຈຸດໂຄດອັກສອນໜຶ່ງ ແລະເບິ່ງໄດ້ເມື່ອວາງເມົາສ໌ເທິງ ໜ້າເວັບໃຊ້ CSS sprite ເພື່ອສ້າງພິກເຊວຂອງຮູບຕົ້ນສະບັບຄືນໃໝ່ຢ່າງແມ່ນຍຳ"
     },
     "ne": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API परिवर्तन अनुगमन",
@@ -10966,7 +11143,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "जम्मा {total} परिवर्तन, पछिल्ला {shown} देखाइँदै",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "यो परियोजना पढ्न मात्र हो: पृष्ठ र API दुवैले GitHub Pages बाट प्रकाशित डेटा पढ्छन्।",
       "发布页": "रिलिज पृष्ठ",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript बन्द छ: समय बेइजिङ समयको मूल मानमा देखाइन्छ।"
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript बन्द छ: समय बेइजिङ समयको मूल मानमा देखाइन्छ।",
+      "资源包装饰符号": "स्रोत प्याकका सजावटी प्रतीकहरू",
+      "包内字体": "प्याकभित्रका फन्टहरू",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "स्रोत प्याकको bitmap फन्टबाट आएका आइकनहरू (SkyBlock ले यसलाई विशेषता, सीप, राक्षस, मौसम आदिका प्रतीक कोर्न प्रयोग गर्दछ)। प्रत्येक आइकन एक अक्षर कोड बिन्दुसँग मेल खान्छ र होभर गर्दा हेर्न सकिन्छ; पृष्ठले मूल छविका पिक्सेललाई सटीक रूपमा पुन: उत्पन्न गर्न CSS sprite प्रयोग गर्दछ।"
     },
     "si": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API වෙනස්කම් නිරීක්ෂණ පුවරුව",
@@ -11147,7 +11327,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "මුළු වෙනස්කම් {total}, නවතම {shown} පෙන්වයි",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "මෙම ව්‍යාපෘතිය කියවීමට පමණි: පිටුව සහ API දෙකම GitHub Pages වෙතින් ප්‍රකාශිත දත්ත කියවයි.",
       "发布页": "නිකුතු පිටුව",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript වසා ඇත: වේලාව බීජිං වේලාවේ මුල් අගයෙන් පෙන්වයි."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript වසා ඇත: වේලාව බීජිං වේලාවේ මුල් අගයෙන් පෙන්වයි.",
+      "资源包装饰符号": "සම්පත් පැකේජයේ සැරසිලි සංකේත",
+      "包内字体": "පැකේජය තුළ ඇති ෆොන්ට්",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "සම්පත් පැකේජයේ bitmap ෆොන්ට් එකෙන් එන අයිකන (ගුණාංග, කුසලතා, රාක්ෂයන්, කාලගුණය ආදී සංකේත ඇඳීමට SkyBlock එය භාවිත කරයි) සෑම අයිකනයක්ම එක් අකුරු කේත ලක්ෂ්‍යයකට අනුරූප වන අතර මවුසය උඩින් තැබීමේදී දැකිය හැකිය; පිටුව මුල් රූපයේ පික්සල නිවැරදිව ප්‍රතිනිර්මාණය කිරීමට CSS sprite භාවිත කරයි."
     },
     "ta": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API மாற்றம் கண்காணிப்பு பலகை",
@@ -11328,7 +11511,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "மொத்தம் {total} மாற்றங்கள், சமீபத்திய {shown} காட்டப்படுகின்றன",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "இந்தத் திட்டம் படிக்க மட்டுமே: பக்கமும் API-யும் GitHub Pages இல் வெளியிடப்பட்ட தரவைப் படிக்கின்றன.",
       "发布页": "வெளியீட்டுப் பக்கம்",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript அணைக்கப்பட்டுள்ளது: நேரம் பெய்ஜிங் நேரத்தின் அசல் மதிப்பாகக் காட்டப்படும்."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript அணைக்கப்பட்டுள்ளது: நேரம் பெய்ஜிங் நேரத்தின் அசல் மதிப்பாகக் காட்டப்படும்.",
+      "资源包装饰符号": "ஆதாரத் தொகுப்பில் அலங்காரச் சின்னங்கள்",
+      "包内字体": "தொகுப்பிலுள்ள எழுத்துருக்கள்",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ஆதாரத் தொகுப்பின் bitmap எழுத்துருவிலிருந்து வரும் ஐகான்கள் (பண்புகள், திறன்கள், பேய்கள், வானிலை முதலிய சின்னங்களை வரைய SkyBlock இதைப் பயன்படுத்துகிறது). ஒவ்வொரு ஐகானும் ஒரு எழுத்தக் குறியீட்டுப் புள்ளிக்கு ஒத்திருக்கும், மவுஸ் மேலே செல்லும்போது காணலாம்; பக்கம் CSS sprite ஐப் பயன்படுத்தி அசல் படத்தின் பிக்சல்களைத் துல்லியமாக மீண்டும் உருவாக்குகிறது."
     },
     "te": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API మార్పుల పర్యవేక్షణ డాష్‌బోర్డ్",
@@ -11509,7 +11695,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "మొత్తం {total} మార్పులు, ఇటీవలి {shown} చూపబడుతున్నాయి",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "ఈ ప్రాజెక్ట్ చదవడానికి మాత్రమే: పేజీ మరియు API రెండూ GitHub Pages నుండి ప్రచురించిన డేటాను చదువుతాయి.",
       "发布页": "విడుదల పేజీ",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ఆఫ్‌లో ఉంది: సమయం బీజింగ్ సమయం అసలు విలువలో చూపబడుతుంది."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ఆఫ్‌లో ఉంది: సమయం బీజింగ్ సమయం అసలు విలువలో చూపబడుతుంది.",
+      "资源包装饰符号": "రిసోర్స్ ప్యాక్ అలంకార చిహ్నాలు",
+      "包内字体": "ప్యాక్ లోని ఫాంట్లు",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "రిసోర్స్ ప్యాక్ యొక్క bitmap ఫాంట్ నుంచి వచ్చే చిహ్నాలు (లక్షణాలు, నైపుణ్యాలు, రాక్షసులు, వాతావరణం మొదలైన వాటి చిహ్నాలను గీయడానికి SkyBlock దీన్ని ఉపయోగిస్తుంది). ప్రతి చిహ్నం ఒక అక్షర కోడ్ పాయింట్ కు సరిపోతుంది మరియు హోవర్ చేసినప్పుడు కనిపిస్తుంది; పేజీ CSS sprite ని ఉపయోగించి అసలు చిత్రం పిక్సెల్స్ ను ఖచ్చితంగా పునరుత్పత్తి చేస్తుంది."
     },
     "ml": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API മാറ്റ നിരീക്ഷണ ഡാഷ്ബോർഡ്",
@@ -11690,7 +11879,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "ആകെ {total} മാറ്റങ്ങൾ, അവസാനത്തെ {shown} കാണിക്കുന്നു",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "ഈ പ്രോജക്റ്റ് വായനയ്ക്ക് മാത്രം: പേജും API-യും GitHub Pages-ൽ നിന്ന് പ്രസിദ്ധീകരിച്ച ഡാറ്റ വായിക്കുന്നു.",
       "发布页": "റിലീസ് പേജ്",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ഓഫാണ്: സമയം ബെയ്ജിംഗ് സമയത്തിന്റെ അടിസ്ഥാന മൂല്യത്തിൽ കാണിക്കുന്നു."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ഓഫാണ്: സമയം ബെയ്ജിംഗ് സമയത്തിന്റെ അടിസ്ഥാന മൂല്യത്തിൽ കാണിക്കുന്നു.",
+      "资源包装饰符号": "റിസോഴ്സ് പാക്കിലെ അലങ്കാര ചിഹ്നങ്ങൾ",
+      "包内字体": "പാക്കിനുള്ളിലെ ഫോണ്ടുകൾ",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "റിസോഴ്സ് പാക്കിന്റെ bitmap ഫോണ്ടിൽ നിന്നുള്ള ഐക്കണുകൾ (ഗുണങ്ങൾ, കഴിവുകൾ, ഭൂതങ്ങൾ, കാലാവസ്ഥ എന്നിവയുടെ ചിഹ്നങ്ങൾ വരയ്ക്കാൻ SkyBlock ഇത് ഉപയോഗിക്കുന്നു). ഓരോ ഐക്കണും ഒരു അക്ഷര കോഡ് പോയിന്റുമായി യോജിക്കുകയും ഹോവർ ചെയ്യുമ്പോൾ കാണുകയും ചെയ്യുന്നു; പേജ് CSS sprite ഉപയോഗിച്ച് യഥാർത്ഥ ചിത്രത്തിന്റെ പിക്സലുകൾ കൃത്യമായി പുനർനിർമ്മിക്കുന്നു."
     },
     "kn": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API ಬದಲಾವಣೆ ಮೇಲ್ವಿಚಾರಣಾ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
@@ -11871,7 +12063,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "ಒಟ್ಟು {total} ಬದಲಾವಣೆಗಳು, ಇತ್ತೀಚಿನ {shown} ತೋರಿಸಲಾಗಿದೆ",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "ಈ ಪ್ರಾಜೆಕ್ಟ್ ಓದಲು-ಮಾತ್ರ: ಪುಟ ಮತ್ತು API ಎರಡೂ GitHub Pages ನಿಂದ ಪ್ರಕಟಿತ ಡೇಟಾವನ್ನು ಓದುತ್ತವೆ.",
       "发布页": "ಬಿಡುಗಡೆ ಪುಟ",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ನಿಷ್ಕ್ರಿಯವಾಗಿದೆ: ಸಮಯಗಳನ್ನು ಬೀಜಿಂಗ್ ಸಮಯದ ಮೂಲ ಮೌಲ್ಯಗಳಾಗಿ ತೋರಿಸಲಾಗಿದೆ."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ನಿಷ್ಕ್ರಿಯವಾಗಿದೆ: ಸಮಯಗಳನ್ನು ಬೀಜಿಂಗ್ ಸಮಯದ ಮೂಲ ಮೌಲ್ಯಗಳಾಗಿ ತೋರಿಸಲಾಗಿದೆ.",
+      "资源包装饰符号": "ಸಂಪನ್ಮೂಲ ಪ್ಯಾಕ್‍ನ ಅಲಂಕಾರಿಕ ಚಿಹ್ನೆಗಳು",
+      "包内字体": "ಪ್ಯಾಕ್‍ನೊಳಗಿನ ಫಾಂಟ್‍ಗಳು",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ಸಂಪನ್ಮೂಲ ಪ್ಯಾಕ್‍ನ bitmap ಫಾಂಟ್‍ನಿಂದ ಬಂದ ಐಕಾನ್‍ಗಳು (ಗುಣಲಕ್ಷಣಗಳು, ಕೌಶಲ್ಯಗಳು, ರಾಕ್ಷಸರು, ಹವಾಮಾನ ಇತ್ಯಾದಿಗಳ ಚಿಹ್ನೆಗಳನ್ನು ಚಿತ್ರಿಸಲು SkyBlock ಇದನ್ನು ಬಳಸುತ್ತದೆ). ಪ್ರತಿ ಐಕಾನ್ ಒಂದು ಅಕ್ಷರ ಕೋಡ್ ಬಿಂದುವಿಗೆ ಅನುಗುಣವಾಗಿದೆ ಮತ್ತು ಹೋವರ್ ಮಾಡಿದಾಗ ಕಾಣಬಹುದು; ಪುಟವು CSS sprite ಬಳಸಿ ಮೂಲ ಚಿತ್ರದ ಪಿಕ್ಸೆಲ್‍ಗಳನ್ನು ನಿಖರವಾಗಿ ಪುನರುತ್ಪಾದಿಸುತ್ತದೆ."
     },
     "gu": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API ફેરફાર મોનિટર ડેશબોર્ડ",
@@ -12052,7 +12247,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "કુલ {total} ફેરફાર, છેલ્લા {shown} બતાવ્યા છે",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "આ પ્રોજેક્ટ ફક્ત વાંચવા માટે છે: પેજ અને API બંને GitHub Pages પરથી પ્રકાશિત ડેટા વાંચે છે.",
       "发布页": "રિલીઝ પેજ",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript બંધ છે: સમય બીજિંગ સમયના મૂળ મૂલ્યો તરીકે બતાવવામાં આવે છે."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript બંધ છે: સમય બીજિંગ સમયના મૂળ મૂલ્યો તરીકે બતાવવામાં આવે છે.",
+      "资源包装饰符号": "સ્રોત પેકના શણગારત્મક પ્રતીકો",
+      "包内字体": "પેકની અંદરના ફોન્ટ્સ",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "સ્રોત પેકના bitmap ફોન્ટમાંથી આવેલા આઇકન (ગુણધર્મો, કૌશલ્યો, રાક્ષસો, હવામાન વગેરેના પ્રતીક દોરવા SkyBlock તેનો ઉપયોગ કરે છે). દરેક આઇકન એક અક્ષર કોડ બિંદુ સાથે મેળ ખાય છે અને હોવર પર જોઈ શકાય છે; પૃષ્ઠ CSS sprite વડે મૂળ છબીના પિક્સેલને ચોક્કસ રીતે ફરીથી બનાવે છે."
     },
     "mr": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API बदल देखरेख डॅशबोर्ड",
@@ -12233,7 +12431,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "एकूण {total} बदल, शेवटचे {shown} दाखवले जात आहेत",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "हा प्रकल्प फक्त-वाचनीय आहे: पृष्ठ आणि API दोन्ही प्रकाशित डेटा GitHub Pages वरून वाचतात.",
       "发布页": "प्रकाशन पृष्ठ",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript बंद आहे: वेळ बीजिंग वेळेच्या मूळ मूल्यात दाखवली जाते."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript बंद आहे: वेळ बीजिंग वेळेच्या मूळ मूल्यात दाखवली जाते.",
+      "资源包装饰符号": "संसाधन पॅकेजमधील सजावटी चिन्हे",
+      "包内字体": "पॅकेजमधील फॉन्ट",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "संसाधन पॅकेजच्या bitmap फॉन्टमधून आलेली चिन्हे (गुणधर्म, कौशल्ये, राक्षस, हवामान इत्यादींची चिन्हे काढण्यासाठी SkyBlock त्याचा वापर करते). प्रत्येक चिन्ह एका अक्षर कोड बिंदूशी जुळते आणि होवर केल्यावर दिसते; पृष्ठ मूळ प्रतिमेच्या पिक्सेलची अचूक पुनर्रचना करण्यासाठी CSS sprite वापरते."
     },
     "pa": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API ਤਬਦੀਲੀ ਨਿਗਰਾਨੀ ਡੈਸ਼ਬੋਰਡ",
@@ -12414,7 +12615,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "ਕੁੱਲ {total} ਤਬਦੀਲੀਆਂ, ਨਵੀਆਂ {shown} ਦਿਖਾਈਆਂ ਜਾ ਰਹੀਆਂ ਹਨ",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "ਇਹ ਪ੍ਰੋਜੈਕਟ ਸਿਰਫ਼-ਪੜ੍ਹਨ ਯੋਗ ਹੈ: ਪੰਨਾ ਅਤੇ API ਦੋਵੇਂ ਪ੍ਰਕਾਸ਼ਿਤ ਡੇਟਾ GitHub Pages ਤੋਂ ਪੜ੍ਹਦੇ ਹਨ।",
       "发布页": "ਰਿਲੀਜ਼ ਪੰਨਾ",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ਬੰਦ ਹੈ: ਸਮਾਂ ਬੀਜਿੰਗ ਸਮੇਂ ਦੇ ਮੂਲ ਮੁੱਲ ਵਜੋਂ ਦਿਖਾਇਆ ਜਾਂਦਾ ਹੈ।"
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ਬੰਦ ਹੈ: ਸਮਾਂ ਬੀਜਿੰਗ ਸਮੇਂ ਦੇ ਮੂਲ ਮੁੱਲ ਵਜੋਂ ਦਿਖਾਇਆ ਜਾਂਦਾ ਹੈ।",
+      "资源包装饰符号": "ਸਰੋਤ ਪੈਕ ਦੇ ਸਜਾਵਟੀ ਚਿੰਨ੍ਹ",
+      "包内字体": "ਪੈਕ ਦੇ ਅੰਦਰ ਫ਼ੌਂਟ",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ਸਰੋਤ ਪੈਕ ਦੇ bitmap ਫ਼ੌਂਟ ਤੋਂ ਆਏ ਆਈਕਨ (ਗੁਣ, ਹੁਨਰ, ਰਾਖਸ਼, ਮੌਸਮ ਆਦਿ ਦੇ ਚਿੰਨ੍ਹ ਬਣਾਉਣ ਲਈ SkyBlock ਇਸਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ)। ਹਰ ਆਈਕਨ ਇੱਕ ਅੱਖਰ ਕੋਡ ਬਿੰਦੂ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੈ ਅਤੇ ਹੋਵਰ ਕਰਨ 'ਤੇ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ; ਪੰਨਾ CSS sprite ਨਾਲ ਮੂਲ ਚਿੱਤਰ ਦੇ ਪਿਕਸਲ ਨੂੰ ਸਹੀ ਢੰਗ ਨਾਲ ਦੁਬਾਰਾ ਬਣਾਉਂਦਾ ਹੈ।"
     },
     "sd": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API تبديلين مانيٽر",
@@ -12595,7 +12799,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "ڪل {total} تبديليون، آخري {shown} ڏيکاريون پيون وڃن",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "هي پروجيڪٽ صرف پڙهڻ لاءِ آهي: صفحو ۽ API ٻئي GitHub Pages مان شايع ٿيل ڊيٽا پڙهن ٿا.",
       "发布页": "ريليز صفحو",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript بند آهي: وقت بيجنگ وقت جي اصل قيمت ۾ ڏيکاريو ويندو."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript بند آهي: وقت بيجنگ وقت جي اصل قيمت ۾ ڏيکاريو ويندو.",
+      "资源包装饰符号": "ريسورس پيڪ جا سينگاريل نشان",
+      "包内字体": "پيڪ اندر فونٽس",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ريسورس پيڪ جي bitmap فونٽ مان آيل آئيڪن (خاصيتون، صلاحيتون، راکشس، موسم وغيره جا نشان ٺاهڻ لاءِ SkyBlock ان کي استعمال ڪري ٿو). هر آئيڪن هڪ اکري ڪوڊ پوائنٽ سان ملندو آهي ۽ هاور تي ڏسي سگهجي ٿو؛ صفحو اصل تصوير جي پکسلز کي درست طور تي ٻيهر ٺاهڻ لاءِ CSS sprite استعمال ڪري ٿو."
     },
     "ps": {
       "Hypixel SkyBlock API 变更监控台": "د Hypixel SkyBlock API د بدلونونو څارګر",
@@ -12776,7 +12983,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "ټول {total} بدلونونه، وروستي {shown} ښودل کیږي",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "دا پروژه یوازې د لوستلو ده: پاڼه او API دواړه خپرې شوې معلومات له GitHub Pages څخه لولي.",
       "发布页": "د خپریدو پاڼه",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript بند دی: وخت د بیجینګ وخت په اصلي ارزښت ښودل کیږي."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript بند دی: وخت د بیجینګ وخت په اصلي ارزښت ښودل کیږي.",
+      "资源包装饰符号": "د سرچینو بنډل سینګاریز نښې",
+      "包内字体": "د بنډل دننه فونټونه",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "د سرچینو بنډل له bitmap فونټ څخه راغلي انځورونه (SkyBlock دا د ځانګړتیاوو، مهارتونو، شیطانانو، هوا او نورو نښو د رسمولو لپاره کاروي). هر انځور د یو کرکټر کوډ ټکي سره مطابقت لري او د موږک په پورته کولو سره لیدل کیږي؛ پاڼه د اصلي انځور پکسلونه په دقیق ډول د بیا رغونې لپاره CSS sprite کاروي."
     },
     "ku": {
       "Hypixel SkyBlock API 变更监控台": "Panela şopandina guhertinên Hypixel SkyBlock API",
@@ -12957,7 +13167,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Bi tevahî {total} guherîn, {shown} ya herî nû tê nîşandan",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Ev proje tenê-xwendin e: rûpel û API her du jî daneyên weşandî ji GitHub Pages dixwînin.",
       "发布页": "Rûpela weşanê",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript girtî ye: dem wek nirxa xweya demjimêra Pekînê tê nîşandan."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript girtî ye: dem wek nirxa xweya demjimêra Pekînê tê nîşandan.",
+      "资源包装饰符号": "Sembolên xemilandî yên pakêta çavkaniyê",
+      "包内字体": "Fontên di nav pakêtê de",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Îkonên ji fonta bitmap a pakêta çavkaniyê (SkyBlock wê ji bo xêzkirina sembolên taybetmendî, jêhatîbûn, cinawer, hewa hwd. bikar tîne). Her îkon bi xalek koda karakterê re têkildar e û dema mişk li ser tê xuyang dibe; rûpel CSS sprite bikar tîne da ku pîkselên wêneya orîjînal bi rastî ji nû ve çêbike."
     },
     "az": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API dəyişiklik izləyicisi",
@@ -13138,7 +13351,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Cəmi {total} dəyişiklik, son {shown} göstərilir",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Bu layihə yalnız oxumaq üçündür: səhifə və API dərc edilmiş məlumatları GitHub Pages-dən oxuyur.",
       "发布页": "Buraxılış səhifəsi",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript deaktiv edilib: vaxtlar xam Pekin vaxtı kimi göstərilir."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript deaktiv edilib: vaxtlar xam Pekin vaxtı kimi göstərilir.",
+      "资源包装饰符号": "Resurs paketindən dekorativ simvollar",
+      "包内字体": "Paketin içindəki şriftlər",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Resurs paketinin bitmap şriftindən gələn ikonlar (SkyBlock bunu xüsusiyyətlər, bacarıqlar, canavarlar, hava və s. simvollarını çəkmək üçün istifadə edir). Hər ikon bir simvol kodu nöqtəsinə uyğundur və üzərinə gəldikdə görünür; səhifə orijinal şəklin piksellərini dəqiq bərpa etmək üçün CSS sprite istifadə edir."
     },
     "hy": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API փոփոխությունների մոնիտոր",
@@ -13319,7 +13535,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Ընդամենը {total} փոփոխություն, ցուցադրվում են վերջին {shown}-ը",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Այս նախագիծը միայն ընթերցման է․ էջը և API-ն երկուսն էլ կարդում են հրապարակված տվյալները GitHub Pages-ից։",
       "发布页": "Թողարկման էջ",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript-ը անջատված է․ ժամերը ցուցադրվում են Պեկինի ժամանակի չմշակված արժեքով։"
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript-ը անջատված է․ ժամերը ցուցադրվում են Պեկինի ժամանակի չմշակված արժեքով։",
+      "资源包装饰符号": "Ռեսուրսային փաթեթի դեկորատիվ նշաններ",
+      "包内字体": "Տառատեսակները փաթեթի ներսում",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ռեսուրսային փաթեթի bitmap տառատեսակից ստացված պատկերակներ (SkyBlock-ն այն օգտագործում է հատկությունների, հմտությունների, հրեշների, եղանակի և այլ նշաններ նկարելու համար)։ Յուրաքանչյուր պատկերակ համապատասխանում է նիշի կոդի մեկ կետի և երևում է մկանը վրա պահելիս։ Էջն օգտագործում է CSS sprite՝ սկզբնական պատկերի պիքսելները ճշգրիտ վերարտադրելու համար։"
     },
     "ka": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API ცვლილებების მონიტორი",
@@ -13500,7 +13719,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "სულ {total} ცვლილება, ნაჩვენებია ბოლო {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "ეს პროექტი მხოლოდ წაკითხვადია: გვერდიც და API-ც გამოქვეყნებულ მონაცემებს კითხულობს GitHub Pages-იდან.",
       "发布页": "გამოშვების გვერდი",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript გამორთულია: დროები ნაჩვენებია პეკინის დროის ნედლი მნიშვნელობებით."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript გამორთულია: დროები ნაჩვენებია პეკინის დროის ნედლი მნიშვნელობებით.",
+      "资源包装饰符号": "რესურსების პაკეტის დეკორატიული სიმბოლოები",
+      "包内字体": "შრიფტები პაკეტში",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "რესურსების პაკეტის bitmap შრიფტიდან მომდინარე ხატულები (SkyBlock მას იყენებს მახასიათებლების, უნარების, მონსტრების, ამინდის და სხვა სიმბოლოების დასახატავად). თითოეული ხატული შეესაბამება ერთ სიმბოლოს კოდის წერტილს და ჩანს კურსორის მიტანისას; გვერდი იყენებს CSS sprite-ს ორიგინალური გამოსახულების პიქსელების ზუსტად აღდგენისთვის."
     },
     "kk": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API өзгерістер мониторы",
@@ -13681,7 +13903,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Барлығы {total} өзгеріс, соңғы {shown} көрсетіледі",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Бұл жоба тек оқуға арналған: бет те, API да жарияланған деректерді GitHub Pages бетінен оқиды.",
       "发布页": "Шығарылым беті",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript өшірілген: уақыттар Пекин уақытының бастапқы мәні түрінде көрсетіледі."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript өшірілген: уақыттар Пекин уақытының бастапқы мәні түрінде көрсетіледі.",
+      "资源包装饰符号": "Ресурс бумасындағы безендіру белгілері",
+      "包内字体": "Пакет ішіндегі қарпілер",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ресурс бумасының bitmap қарпінен шыққан белгішелер (SkyBlock оны қасиеттер, дағдылар, құбыжықтар, ауа райы және т.б. белгілерін салу үшін пайдаланады). Әрбір белгіше бір таңба коды нүктесіне сәйкес келеді және тышқанды үстіне апарғанда көрінеді; бет CSS sprite арқылы түпнұсқа суреттің пиксельдерін дәл қалпына келтіреді."
     },
     "ky": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API өзгөрүүлөр монитору",
@@ -13862,7 +14087,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Бардыгы {total} өзгөрүү, акыркы {shown} көрсөтүлдү",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Бул долбоор окууга гана ачык: барак да, API да жарыяланган маалыматты GitHub Pages баракчасынан окушат.",
       "发布页": "Жарыялоо барагы",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript өчүк: убакыт Пекин убактысынын баштапкы маанисинде көрсөтүлөт."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript өчүк: убакыт Пекин убактысынын баштапкы маанисинде көрсөтүлөт.",
+      "资源包装饰符号": "Ресурстук пакеттеги жасалгалык белгилер",
+      "包内字体": "Пакеттин ичиндеги шрифттер",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ресурстук пакеттин bitmap шрифтинен келген иконкалар (SkyBlock аны касиеттер, көндүмдөр, желмогуздар, аба ырайы ж.б. белгилерин тарту үчүн колдонот). Ар бир иконка бир белги кодунун чекитине туура келет жана чычкан үстүнө келгенде көрүнөт; барак CSS sprite менен түп нуска сүрөттүн пикселдерин так калыбына келтирет."
     },
     "uz": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API o‘zgarishlar monitori",
@@ -14043,7 +14271,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Jami {total} oʻzgarish, oxirgi {shown} tasi koʻrsatilmoqda",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Bu loyiha faqat oʻqish uchun: sahifa ham, API ham eʼlon qilingan maʼlumotlarni GitHub Pagesdan oʻqiydi.",
       "发布页": "Chiqarish sahifasi",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript oʻchirilgan: vaqt Pekin vaqtining asl qiymatida koʻrsatiladi."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript oʻchirilgan: vaqt Pekin vaqtining asl qiymatida koʻrsatiladi.",
+      "资源包装饰符号": "Resurs paketidagi bezak belgilari",
+      "包内字体": "Paket ichidagi shriftlar",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Resurs paketining bitmap shriftidan kelgan ikonkalar (SkyBlock uni xususiyatlar, ko'nikmalar, maxluqlar, ob-havo va boshqalar belgilarini chizish uchun ishlatadi). Har bir ikonka bitta belgi kodi nuqtasiga mos keladi va ustiga keltirilganda ko'rinadi; sahifa CSS sprite yordamida asl rasm piksellarini aniq tiklaydi."
     },
     "tk": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API üýtgeşme gözegçisi",
@@ -14224,7 +14455,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Jemi {total} üýtgeşme, iň soňky {shown} görkezilýär",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Bu taslama diňe okamak üçin: sahypa we API ikisi hem GitHub Pages-dan çap edilen maglumatlary okaýar.",
       "发布页": "Çykaryş sahypasy",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript öçük: wagt Pekin wagtynyň asyl bahasynda görkezilýär."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript öçük: wagt Pekin wagtynyň asyl bahasynda görkezilýär.",
+      "资源包装饰符号": "Resurs paketindäki bezeg nyşanlary",
+      "包内字体": "Paketiň içindäki şriftler",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Resurs paketiniň bitmap şriftinden gelen ikonkalar (SkyBlock ony häsiýetler, ukyplar, mahluklar, howa we ş.m. nyşanlary çyzmak üçin ulanýar). Her ikonka bir harp kody nokadyna laýyk gelýär we üstüne getirilende görünýär; sahypa CSS sprite bilen asyl suratyň piksellerini takyk dikeldýär."
     },
     "tg": {
       "Hypixel SkyBlock API 变更监控台": "Мониторинги тағйироти Hypixel SkyBlock API",
@@ -14405,7 +14639,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Ҳамагӣ {total} тағйирот, {shown} охирин нишон дода мешавад",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Ин лоиҳа танҳо барои хондан аст: ҳам саҳифа ва ҳам API маълумоти нашршударо аз GitHub Pages мехонанд.",
       "发布页": "Саҳифаи нашр",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript хомӯш аст: вақт бо арзиши аслии вақти Пекин нишон дода мешавад."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript хомӯш аст: вақт бо арзиши аслии вақти Пекин нишон дода мешавад.",
+      "资源包装饰符号": "Аломатҳои ороишии бастаҳои захираҳо",
+      "包内字体": "Хатҳо дар дохили баста",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Нишонаҳо аз ҳарфи bitmapи бастаи захираҳо (SkyBlock онро барои кашидани аломатҳои хислатҳо, малакаҳо, ҳаюлоҳо, обу ҳаво ва ғайра истифода мебарад). Ҳар нишона ба як нуқтаи коди ҳарф мувофиқат мекунад ва ҳангоми наздик кардани муш намоён мешавад; саҳифа CSS sprite-ро барои дақиқ барқарор кардани пикселҳои тасвири аслӣ истифода мебарад."
     },
     "mn": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API өөрчлөлтийн хяналт",
@@ -14586,7 +14823,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Нийт {total} өөрчлөлт, сүүлийн {shown}-г харуулж байна",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Энэ төсөл зөвхөн уншигдана: хуудас болон API хоёулаа нийтлэгдсэн өгөгдлийг GitHub Pages-аас уншина.",
       "发布页": "Хувилбарын хуудас",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript унтраалттай: цаг нь Бээжингийн цагийн анхны утгаар харагдана."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript унтраалттай: цаг нь Бээжингийн цагийн анхны утгаар харагдана.",
+      "资源包装饰符号": "Нөөцийн багцын чимэглэлийн тэмдэг",
+      "包内字体": "Багц дахь үсгийн хэлбэрүүд",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Нөөцийн багцын bitmap үсгээс гарагдсан дүрсүүд (SkyBlock үүнийг шинж чанар, ур чадвар, мангас, цаг агаар зэргийн тэмдэг зурахад ашигладаг). Дүрс бүр нэг тэмдгийн кодын цэгтэй тохирч, хулгана дээр ирэхэд харагдана; хуудас CSS sprite ашиглан анхны зургийн пикселийг нарийвчлалтай сэргээнэ."
     },
     "am": {
       "Hypixel SkyBlock API 变更监控台": "የHypixel SkyBlock API ለውጥ መከታተያ ሰሌዳ",
@@ -14767,7 +15007,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "በአጠቃላይ {total} ለውጦች፣ የቅርብ ጊዜዎቹ {shown} ይታያሉ",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "ይህ ፕሮጀክት ንባብ-ብቻ ነው፦ ገጹም ሆነ APIው የታተመ መረጃን ከGitHub Pages ያነባል።",
       "发布页": "የልቀት ገጽ",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ተዘግቷል፦ ጊዜዎች እንደ ቤጂንግ ሰዓት ጥሬ እሴት ይታያሉ።"
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ተዘግቷል፦ ጊዜዎች እንደ ቤጂንግ ሰዓት ጥሬ እሴት ይታያሉ።",
+      "资源包装饰符号": "የ resource pack ጌጣጌጥ ምልክቶች",
+      "包内字体": "በፓኬጅ ውስጥ ያሉ ፎንቶች",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ከ resource pack bitmap ፎንት የመጡ ምስሎች (SkyBlock የባህሪያት፣ የክህሎቶች፣ የጭራቆች፣ የአየር ሁኔታ ወዘተ ምልክቶችን ለመሳል ይጠቀማል)። እያንዳንዱ ምስል ከአንድ የቁምፊ የኮድ ነጥብ ጋር ይዛመዳል እና ሊይዙት ሲቀርቡ ይታያል፤ ገጹ የመጀመሪያውን ምስል ፒክሰሎች በትክክል ለመመለስ CSS sprite ይጠቀማል።"
     },
     "ti": {
       "Hypixel SkyBlock API 变更监控台": "ናይ Hypixel SkyBlock API ለውጢ መከታተሊ",
@@ -14948,7 +15191,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "ጠቕላላ {total} ለውጥታት፣ ናይ መወዳእታ {shown} ይርአ ኣሎ",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "እዚ ፕሮጀክት ንንባብ ጥራይ እዩ፦ ገጽን APIን ክልቲኦም እተሓትመ ሓበሬታ ካብ GitHub Pages ይነብቡ።",
       "发布页": "ገጽ ምውጻእ",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ተዓጽዩ ኣሎ፦ ሰዓት ብናይ መጀመርታ ዋጋ ሰዓት ቤጂንግ ይርአ።"
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ተዓጽዩ ኣሎ፦ ሰዓት ብናይ መጀመርታ ዋጋ ሰዓት ቤጂንግ ይርአ።",
+      "资源包装饰符号": "ምልክታት ጌጣጌጥ ናይ resource pack",
+      "包内字体": "ፎንቶች ኣብ ውሽጢ ፓኬጅ",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ምስሎች ካብ bitmap ፎንት ናይ resource pack (SkyBlock ንሱ ንምስልታት ባህሪታት፣ ክእለቶች፣ ጭራቆች፣ ኣየር ወዘተ ይጥቀስ።) ነፍሲ ወከፍ ምስል ምስ ሓደ ነጥቢ ኮድ ፊደል ይመሳሰል፣ ሊይካ ምስ ቀረበ ይርአይ፤ ገጹ ንፒክሰላት ናይ መጀመሪያ ምስል ብትኽክል ንምምላስ CSS sprite ይጥቀም።"
     },
     "so": {
       "Hypixel SkyBlock API 变更监控台": "Kormeerka Isbeddelka Hypixel SkyBlock API",
@@ -15129,7 +15375,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Wadar ahaan {total} isbeddel, waxaa la muujinayaa {shown} kii ugu dambeeyay",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Mashruucan waa akhris-kaliya: bogga iyo API-da labaduba waxay akhriyaan xogta la daabacay ee GitHub Pages.",
       "发布页": "Bogga sii deynta",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript waa dammaan: waqtiga waxa loo muujinayaa qiimaha asalka ah ee waqtiga Beijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript waa dammaan: waqtiga waxa loo muujinayaa qiimaha asalka ah ee waqtiga Beijing.",
+      "资源包装饰符号": "Astaamaha qurxinta ee xirmada kheyraadka",
+      "包内字体": "Fontooyinka ku jira xirmada",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Astaamo ka yimid font-ka bitmap ee xirmada kheyraadka (SkyBlock waxay u isticmaashaa inay ku sawirto astaamaha sifooyinka, xirfadaha, bahalada, cimilada iwm). Astaamo kasta waxay u dhigantaa hal dhibcood oo kood xaraf ah waxaana la arki karaa marka la dul saaro jiirka; bogu wuxuu isticmaalaa CSS sprite si uu si sax ah u soo celiyo pixels-ka sawirka asalka ah."
     },
     "sw": {
       "Hypixel SkyBlock API 变更监控台": "Dashibodi ya Ufuatiliaji wa Mabadiliko ya Hypixel SkyBlock API",
@@ -15310,7 +15559,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Jumla ya mabadiliko {total}, yanaonyeshwa {shown} ya hivi karibuni",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Mradi huu ni wa kusoma tu: ukurasa na API zote husoma data iliyochapishwa kutoka GitHub Pages.",
       "发布页": "Ukurasa wa matoleo",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript imezimwa: muda unaonyeshwa kwa thamani halisi ya saa za Beijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript imezimwa: muda unaonyeshwa kwa thamani halisi ya saa za Beijing.",
+      "资源包装饰符号": "Alama za mapambo kutoka kwenye pakiti za rasilimali",
+      "包内字体": "Fonti ndani ya pakiti",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Aikoni kutoka kwenye fonti ya bitmap ya pakiti ya rasilimali (SkyBlock huitumia kuchora alama za sifa, ujuzi, wanyama wa kutisha, hali ya hewa, n.k.). Kila aikoni inalingana na nukta moja ya msimbo wa herufi na inaonekana unapoelekeza kipanya; ukurasa unatumia CSS sprite kuzalisha upya pikseli za picha asili kwa usahihi."
     },
     "rw": {
       "Hypixel SkyBlock API 变更监控台": "Ikigo cyo gukurikirana impinduka za Hypixel SkyBlock API",
@@ -15491,7 +15743,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Hamwe {total} impinduka, hagaragazwa {shown} za vuba",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Uyu mushinga ni uwo gusoma gusa: urupapuro na API byombi bisoma amakuru yasohotse kuri GitHub Pages.",
       "发布页": "Urupapuro rwo gusohora",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript yafunze: igihe kigaragazwa nk'agaciro k'umwimerere k'igihe cya Beijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript yafunze: igihe kigaragazwa nk'agaciro k'umwimerere k'igihe cya Beijing.",
+      "资源包装饰符号": "Ibimenyetso byo gushushanya biva muri paki y'ibikoresho",
+      "包内字体": "Imyandikire iri muri paki",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ibimenyetso biva muri imyandikire ya bitmap ya paki y'ibikoresho (SkyBlock ikoresha iyi kugirango ishushanye ibimenyetso by'ubushobozi, ubumenyi, ibinyabuzima biteye ubwoba, ikirere n'ibindi). Buri kimenyetso gihuje n'icyerekezo kimwe cy'ikode y'inyuguti kandi kiboneka muguhuza iperereza; urupapuro rukoresha CSS sprite kugirango rusubize neza pikseli z'ishusho y'umwimerere."
     },
     "zu": {
       "Hypixel SkyBlock API 变更监控台": "Idashibhodi yokuqapha izinguquko ze-Hypixel SkyBlock API",
@@ -15672,7 +15927,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Zonke izinguquko ezingu-{total}, kuboniswa ezingu-{shown} zakamuva",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Le phrojekthi yokufunda kuphela: ikhasi ne-API kokubili kufunda idatha eshicilelwe ku-GitHub Pages.",
       "发布页": "Ikhasi lokukhishwa",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "I-JavaScript ivaliwe: isikhathi siboniswa ngenani lokuqala lesikhathi saseBeijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "I-JavaScript ivaliwe: isikhathi siboniswa ngenani lokuqala lesikhathi saseBeijing.",
+      "资源包装饰符号": "Izimpawu zokuhlobisa ezivela kuphakethe lomthombo",
+      "包内字体": "Amafonti ngaphakathi kwephakethe",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ama-icon avela kufonti ye-bitmap yephakethe lomthombo (i-SkyBlock iyisebenzisela ukudweba izimpawu zezimfanelo, amakhono, izilo, isimo sezulu, njll). I-icon ngayinye ihambisana nephuzu lekhodi yohlamvu elilodwa futhi ibonakala lapho igundane lilenga kuyo; ikhasi lisebenzisa i-CSS sprite ukuze likhiqize kabusha amaphikseli esithombe sokuqala ngokunembile."
     },
     "xh": {
       "Hypixel SkyBlock API 变更监控台": "Idashibhodi yokujonga utshintsho lwe-Hypixel SkyBlock API",
@@ -15853,7 +16111,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Iyonke {total} iinguqu, kuboniswa ezona {shown} zokugqibela",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Le projekthi yokufunda kuphela: iphepha ne-API zombini zifunda idatha epapashiweyo kwi-GitHub Pages.",
       "发布页": "Iphepha lokukhutshwa",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "I-JavaScript ivaliwe: ixesha liboniswa ngexabiso loqobo lexesha laseBeijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "I-JavaScript ivaliwe: ixesha liboniswa ngexabiso loqobo lexesha laseBeijing.",
+      "资源包装饰符号": "Iimpawu zokuhombisa ezivela kwipakethi yemithombo",
+      "包内字体": "Iifonti ngaphakathi kwepakethi",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ii-icon ezivela kufonti ye-bitmap yepakethi yemithombo (i-SkyBlock izisebenzisela ukuzoba iimpawu zeempawu, izakhono, izilwanyana ezoyikisayo, imozulu, njl). I-icon nganye ihambelana nenqaku elinye lekhowudi yoonobumba kwaye ibonakala xa imouse ijinga kuyo; iphepha lisebenzisa i-CSS sprite ukuvelisa kwakhona iipikseli zomfanekiso wokuqala ngokuchanekileyo."
     },
     "ha": {
       "Hypixel SkyBlock API 变更监控台": "Babban allo na sa ido kan canje-canjen Hypixel SkyBlock API",
@@ -16034,7 +16295,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Jimillar sauye-sauye {total}, ana nuna sabbin {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Wannan aikin karatu ne kawai: shafin da API duka suna karanta bayanan da aka wallafa daga GitHub Pages.",
       "发布页": "Shafin saki",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "An kashe JavaScript: ana nuna lokuta a matsayin ainihin ƙimar lokacin Beijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "An kashe JavaScript: ana nuna lokuta a matsayin ainihin ƙimar lokacin Beijing.",
+      "资源包装饰符号": "Alamomin ado daga fakitin albarkatu",
+      "包内字体": "Fonts a cikin fakitin",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Alamomi daga font din bitmap na fakitin albarkatu (SkyBlock yana amfani da shi don zana alamomin halaye, basira, dodanni, yanayi, da sauransu). Kowace alama tana daidaita da wani batu na lambar harafi ɗaya kuma ana iya gani lokacin da aka ratsa linzamin kwamfuta a kanta; shafin yana amfani da CSS sprite don sake haifar da piksel na asalin hoton daidai."
     },
     "ig": {
       "Hypixel SkyBlock API 变更监控台": "Ebe nlekọta mgbanwe Hypixel SkyBlock API",
@@ -16215,7 +16479,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Ngụkọta mgbanwe {total}, a na-egosi {shown} kacha ọhụrụ",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Ọrụ a bụ naanị ọgụgụ: ibe na API abụọ na-agụ data e bipụtara site na GitHub Pages.",
       "发布页": "Ibe mwepụta",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "Agbanyụrụ JavaScript: a na-egosi oge dịka uru mbụ nke oge Beijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "Agbanyụrụ JavaScript: a na-egosi oge dịka uru mbụ nke oge Beijing.",
+      "资源包装饰符号": "Akara mma sitere na ngwugwu akụrụngwa",
+      "包内字体": "Font dị n'ime ngwugwu",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Akara sitere na font bitmap nke ngwugwu akụrụngwa (SkyBlock ji ya ese akara njirimara, nkà, anụ ọjọọ, ihu igwe, wdg). Akara ọ bụla kwekọrọ n'otu ebe koodu mkpụrụedemede ma a na-ahụ ya mgbe a na-efegharị oke òké na ya; ibe ahụ na-eji CSS sprite megharịa piksel nke onyonyo mbụ n'ụzọ ziri ezi."
     },
     "yo": {
       "Hypixel SkyBlock API 变更监控台": "Pátákó ìṣọ́ àwọn ìyípadà Hypixel SkyBlock API",
@@ -16396,7 +16663,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Lápapọ̀ {total} ìyípadà, a ń fi {shown} tí ó ṣẹ̀ṣẹ̀ hàn",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Iṣẹ́ yìí jẹ́ ìkàwé-nìkan: ojú-ìwé àti API jọ ń ka dátà tí a ti tẹ̀ jáde láti GitHub Pages.",
       "发布页": "Ojú-ìwé ìtújáde",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ti wa ni pipa: a ṣe àfihàn àkókò pẹ̀lú iye àkọ́kọ́ ti àkókò Beijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ti wa ni pipa: a ṣe àfihàn àkókò pẹ̀lú iye àkọ́kọ́ ti àkókò Beijing.",
+      "资源包装饰符号": "Àwọn àmì ọ̀ṣọ́ láti inú pákì ohun àmúlò",
+      "包内字体": "Àwọn fọ́ǹtì nínú pákì",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Àwọn àmì láti inú fọ́ǹtì bitmap ti pákì ohun àmúlò (SkyBlock ń lò ó láti yàwòrán àwọn àmì àbínibí, ọgbọ́n, ẹranko apanirun, ojú-ọjọ́, àti bẹ́ẹ̀ bẹ́ẹ̀ lọ). Àmì kọọkan bá koodu lẹ́tà kan mu, a sì lè rí i nígbà tí a bá gbe asẹ́wẹ̀ lé e; ojú-ìwé náà ń lo CSS sprite láti ṣe àtúnṣe pìksẹ̀lì àwòrán àtọ̀runwá náà ní pípè."
     },
     "mg": {
       "Hypixel SkyBlock API 变更监控台": "Tabilaon'ny fanaraha-maso ny fiovan'ny Hypixel SkyBlock API",
@@ -16577,7 +16847,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Fitambarany {total} fanovana, aseho ny {shown} farany",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Vakiana fotsiny ity tetikasa ity: samy mamaky angona efa navoaka avy amin'ny GitHub Pages ny pejy sy ny API.",
       "发布页": "Pejy famoahana",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "Mihidy ny JavaScript: aseho amin'ny sandan'ny ora Beijing tany am-boalohany ny ora."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "Mihidy ny JavaScript: aseho amin'ny sandan'ny ora Beijing tany am-boalohany ny ora.",
+      "资源包装饰符号": "Marika haingo avy amin'ny fonosana loharano",
+      "包内字体": "Endri-tsoratra ao anatin'ny fonosana",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Kisary avy amin'ny endri-tsoratra bitmap an'ny fonosana loharano (SkyBlock mampiasa azy hanandratana ny mariky ny toetra, fahaiza-manao, biby, toetr'andro, sns). Ny kisary tsirairay dia mifanaraka amin'ny teboka kaody litera iray ary hita rehefa apetraka eo amboniny ny totozy; ny pejy dia mampiasa CSS sprite hamerenana tsara ny pikselin'ny sary tany am-boalohany."
     },
     "ht": {
       "Hypixel SkyBlock API 变更监控台": "Tablo siveyans chanjman API Hypixel SkyBlock",
@@ -16758,7 +17031,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} chanjman an total, yo montre {shown} ki pi resan yo",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Pwojè sa a se pou li sèlman: paj la ak API a tou de li done ki pibliye sou GitHub Pages.",
       "发布页": "Paj lansman",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript dezaktive: lè yo parèt kòm valè brit nan lè Beijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript dezaktive: lè yo parèt kòm valè brit nan lè Beijing.",
+      "资源包装饰符号": "Senbòl dekoratif ki soti nan pake resous yo",
+      "包内字体": "Polis andedan pake a",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikon ki soti nan polis bitmap pake resous yo (SkyBlock sèvi ak li pou trase senbòl atribi, konpetans, monstr, move tan, elatriye). Chak ikon koresponn ak yon pwen kòd karaktè epi yo ka wè li lè ou pase sourit la sou li; paj la sèvi ak CSS sprite pou repwodui egzakteman piksèl yo nan imaj orijinal la."
     },
     "qu": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API hukmanyay qhawana",
@@ -16939,7 +17215,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Llapan {total} tikraykuna, qhipa {shown} rikuchikun",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Kay ruwayqa ñawiriyllapaqmi: p'anqapas APIpas GitHub Pages-manta lluqsichisqa willakuyta ñawirin.",
       "发布页": "Lluqsichiy p'anqa",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript wichqasqa: pacha Beijing pachap qallariy chaninpi rikuchikun."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript wichqasqa: pacha Beijing pachap qallariy chaninpi rikuchikun.",
+      "资源包装饰符号": "Recurso paketmanta adorno sinp'akuna",
+      "包内字体": "Paket ukhupi fontkuna",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Recurso paketpa bitmap fontninmanta hamuq ikonokuna (SkyBlock kaywan atributo, habilidad, monstruo, tiempo sinp'akunata dibujay). Sapa ikon huk caracter código puntuman tupan, hawapi qaway kuyta atin; p'anqa CSS spritewan ñawpaq rikch'aypa pikselninta allinlla kutichiy."
     },
     "gn": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API ñemoambue jehechaha",
@@ -17120,7 +17399,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} ñemoambue, ojekuaauka umi {shown} ipyahuvéva",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Ko tembiapokue ojelee añónte: kuatiarogue ha API mokõive ojelee datos ojekuaaukáva GitHub Pages-gui.",
       "发布页": "Kuatiarogue jeikuaauka",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript oĩmbýma: umi aravo ojekuaauka ijypyguáva ramo aravo Pekíng pegua."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript oĩmbýma: umi aravo ojekuaauka ijypyguáva ramo aravo Pekíng pegua.",
+      "资源包装饰符号": "Adorno símbolos recurso paket pegua",
+      "包内字体": "Fontkuna paket ryepýpe",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Íconos recurso paket bitmap font pegua (SkyBlock oipuru atributo, habilidad, monstruo, tiempo símbolos ombosako'i hag̃ua). Sapa ícono peteĩ carácter código puntu rehe ojogua, ojehecha haguã ojeheja jepi; kuatia heepy CSS sprite oipuru ta'ãnga ypy pegua píxeles omboguata porã haguã."
     },
     "mi": {
       "Hypixel SkyBlock API 变更监控台": "Aroturuki huringa API Hypixel SkyBlock",
@@ -17301,7 +17583,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} ngā huringa katoa, e whakaatu ana i ngā {shown} o mua tata",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "He pānui-anake tēnei kaupapa: ka pānui te whārangi me te API i te raraunga kua tāngia mai i GitHub Pages.",
       "发布页": "Whārangi tuku",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "Kua monokia te JavaScript: ka whakaaturia te wā ki te uara taketake o te wā o Beijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "Kua monokia te JavaScript: ka whakaaturia te wā ki te uara taketake o te wā o Beijing.",
+      "资源包装饰符号": "Ngā tohu whakapaipai mai i te pōkai rauemi",
+      "包内字体": "Ngā momotuhi i roto i te pōkai",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ngā tohu mai i te momotuhi bitmap o te pōkai rauemi (ka whakamahia e SkyBlock ki te tuhi i ngā tohu mō ngā huatanga, pūkenga, taniwha, huarere, aha atu). Ka hāngai ia tohu ki tētahi waehere tohu kotahi, ka kitea i te whakairitanga o te kiore; ka whakamahia e te whārangi te CSS sprite hei whakaputa tika i ngā pika o te atahanga taketake."
     },
     "sm": {
       "Hypixel SkyBlock API 变更监控台": "Va'aiga suiga API Hypixel SkyBlock",
@@ -17482,7 +17767,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Aofai {total} suiga, o lo'o fa'aalia {shown} lata mai",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "E faitau na'o lenei poloketi: e faitau uma le itulau ma le API i fa'amaumauga ua fa'asalalauina mai le GitHub Pages.",
       "发布页": "Itulau o fa'asalalauga",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "Ua tapē le JavaScript: e fa'aalia le taimi i le taua muamua o le taimi o Beijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "Ua tapē le JavaScript: e fa'aalia le taimi i le taua muamua o le taimi o Beijing.",
+      "资源包装饰符号": "Fa'ailoga teuteu mai i le pōkai punaoa",
+      "包内字体": "Fonga i totonu o le pōkai",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Aikona mai i le fonga bitmap o le pōkai punaoa (fa'aaoga e SkyBlock e tusia ai fa'ailoga o uiga, tomai, manu fe'ai, tau, ma isi). E fetaui lava aikona ta'itasi ma le tasi pona o le code o le mataitusi, ma e va'aia pe a tu'u le isu i luga; fa'aaoga e le itulau le CSS sprite e toe gaosia sa'o ai pika o le ata muamua."
     },
     "to": {
       "Hypixel SkyBlock API 变更监控台": "Sio ki he ngaahi liliu API Hypixel SkyBlock",
@@ -17663,7 +17951,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "Kakato {total} ngaahi liliu, ʻoku fakahā ʻa e {shown} kimuʻa taha",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "ʻOku lau-peki pē ʻa e poloseki ni: ʻoku lau ʻe he peesi mo e API ʻa e fakamatala kuo pulusi mei he GitHub Pages.",
       "发布页": "Peesi ʻo e ngaahi tuku",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "ʻOku tapuni ʻa e JavaScript: ʻoku fakahā ʻa e taimi ʻi he mahuʻinga tupuʻi ʻo e taimi ʻo Beijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "ʻOku tapuni ʻa e JavaScript: ʻoku fakahā ʻa e taimi ʻi he mahuʻinga tupuʻi ʻo e taimi ʻo Beijing.",
+      "资源包装饰符号": "Ngaahi faka'ilonga fakamasila mei he pakitī koloa",
+      "包内字体": "Ngaahi fonti i loto he pakitī",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ngaahi aikoni mei he fonti bitmap ʻo e pakitī koloa (ʻoku fakaʻaongaʻi ʻe SkyBlock ke taʻofi ʻaki ʻa e ngaahi faka'ilonga ʻo e ʻulungaanga, poto, meisi, ʻeá mo e ala me'a). ʻOku fito ʻa e aikoni takitahi mo ha code point ʻe taha, pea ʻoku sio ki ai ʻi he fakalaka ʻa e kiore; ʻoku fakaʻaongaʻi ʻe he peesi ʻa e CSS sprite ke toe fakaʻatu tonu ʻa e pixels ʻo e ʻata fakamuimui."
     },
     "fj": {
       "Hypixel SkyBlock API 变更监控台": "Dikeva ni veisau API Hypixel SkyBlock",
@@ -17844,7 +18135,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "E {total} na veisau, e vakaraitaki na {shown} vou duadua",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "E rawa ni wilika ga na cakacaka qo: na tabana kei na API e ruarua e wilika na data e vakaraitaki mai GitHub Pages.",
       "发布页": "Pajina ni vakayacori",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "Sa sega ni vakayagataki na JavaScript: e vakaraitaki na gauna me vaka na ivakaraitaki dina ni gauna Beijing."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "Sa sega ni vakayagataki na JavaScript: e vakaraitaki na gauna me vaka na ivakaraitaki dina ni gauna Beijing.",
+      "资源包装饰符号": "Na ivakatakila vakaiyacayaca mai na pake ni iyaya",
+      "包内字体": "Na fonti e loma na pake",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Na aikoni mai na fonti bitmap ni pake ni iyaya (SkyBlock e vakayagataka me kaciaka kina na ivakatakila ni cala, vuku, manumanu, draki, kecega). E dua ga na aikoni e veisau kei na dua na code point, e raici beka ni sa qai vakararavi na isu; e vakayagataka na tabana na CSS sprite me vakaduavatataka na pixels ni iyalayala taumada."
     },
     "haw": {
       "Hypixel SkyBlock API 变更监控台": "Kiaʻi hoʻololi API Hypixel SkyBlock",
@@ -18025,7 +18319,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} hoʻololi, hōʻike ʻia nā {shown} hou loa",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Hiki ke heluhelu wale ʻia kēia papahana: heluhelu ka ʻaoʻao a me ka API i ka ʻikepili i paʻi ʻia mai GitHub Pages.",
       "发布页": "ʻAoʻao hoʻokuʻu",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "Ua pio ʻo JavaScript: hōʻike ʻia nā manawa ma ke ʻano o ka manawa Beijing maoli."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "Ua pio ʻo JavaScript: hōʻike ʻia nā manawa ma ke ʻano o ka manawa Beijing maoli.",
+      "资源包装饰符号": "Nā hōʻailona hoʻonani mai ka pūʻolo kumuwaiwai",
+      "包内字体": "Nā palapala ma loko o ka pūʻolo",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Nā ikona mai ka palapala bitmap o ka pūʻolo kumuwaiwai (hoʻohana ʻo SkyBlock iā ia e kaha ai i nā hōʻailona o nā ʻano, nā mākau, nā holoholona weliweli, ke aniau, a pēlā aku). Hoʻokahi kiko koho ʻano e pili ai kēlā me kēia ikona, ʻike ʻia ia i ka wā e kau ai ka ʻiole ma luna; hoʻohana ka ʻaoʻao i ka CSS sprite e hana hou pono ai i nā pika o ke kiʻi kumu."
     },
     "kl": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API allannguutinik nakkutilliineq",
@@ -18206,7 +18503,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} allannguutit, kingulliit {shown} takutinneqarput",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "Suliniut una atuarsinnaanissaanik: qupperneq aamma API marluk GitHub Pages-imit data saqqummiussaqarnik atuarput.",
       "发布页": "Release qupperneq",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript matuneqarpoq: nalunaaquttat Beijing nalunaaquttaannik takutinneqarput."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript matuneqarpoq: nalunaaquttat Beijing nalunaaquttaannik takutinneqarput.",
+      "资源包装饰符号": "Dekorativit symbolit resource-pakimeersut",
+      "包内字体": "Fontit pakimi",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikonit resource-paki bitmap-fontist (SkyBlock atoraaq sajatuinermut, pikkorissarnermut, arfartunut, silap inuaanut il.il. sajatuinermut). Ikonit tamarmik ataatsimut code-punktiinut naleqquttut, musaraq qullermut isikkarlugu takuneqarsinnaapput; saddle CSS-sprite atorlugu pikselit nassiussaaq."
     },
     "iu": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API ᐊᓪᓚᖑᔾᔪᓂᒃ ᑕᑯᒥᓐᓂᐊᕈᑎ",
@@ -18387,7 +18687,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "{total} ᐊᓪᓚᖑᔾᔪᑦ, ᑕᑯᑎᑕᐅᔪᑦ ᓄᑖᑦ {shown}",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "ᐅᓇ ᐱᓕᕆᐊᖅ ᓂᐊᖅᑕᐅᓗᓂ ᑭᓪᓗᒡᓗᓂ: ᒪᒃᐱᖅ ᐊᒻᒪᓗ API ᑕᒪᒃᑯᐊᒪᕆᒃ GitHub Pages-ᒥᑦ ᓴᖅᑭᑕᐅᓯᒪᔪᓂᒃ data-ᓂᒃ ᓂᐊᖅᑕᐅᔪᑦ.",
       "发布页": "Release ᒪᒃᐱᖅ",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ᓄᒃᑕᖅᑕᐅᓯᒪᔪᖅ: ᐃᑲᕐᕋᑦ ᑕᑯᑎᑕᐅᔪᑦ Beijing ᐃᑲᕐᕋᖓᓂ."
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ᓄᒃᑕᖅᑕᐅᓯᒪᔪᖅ: ᐃᑲᕐᕋᑦ ᑕᑯᑎᑕᐅᔪᑦ Beijing ᐃᑲᕐᕋᖓᓂ.",
+      "资源包装饰符号": "ᕆᓴᐅᔭᔅ ᐹᒃᑦ ᑕᑯᓐᓇᕋᔭᒃᓯᒪᔪᑦ ᑕᐃᒃᓯᒋᔭᐅᔪᑦ",
+      "包内字体": "ᐹᒃᑦ ᐅᖃᐅᓯᐅᑎᖏᑦ",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ᕆᓴᐅᔭᔅ ᐹᒃᑦ ᐱᒋᐊᖅᑕᐅᔪᑦ ᐅᖃᐅᓯᐅᑎᖏᓐᓂᑦ ᑕᑯᓕᒫᑦ (SkyBlock ᑕᐃᒃᓯᒋᐊᖅᐸᑦ ᐱᖁᑎᓂᑦ, ᖃᐅᔨᒪᔭᕐᓂᑦ, ᕙᓕᑎᑦ, ᑯᔭᐅᓯᑦ ᐃᓚᐅᓕᑦ). ᑕᑯᓕᒫᑦ ᐅᖃᐅᓯᐅᑎᐅᑉ ᑯᑦ ᑕᑕᕐᓇᖅᑕᐅᔪᑦ ᐊᑕᐅᓯᖅ ᑭᒡᒐᖅᑐᐃᔪᑦ, ᐊᒥᓱᑦᑕᐅᖅ ᑕᑯᔭᕆᐊᖃᖅᐸᑦ; ᑕᑕᕐᓇᖅᑕᐅᔪᑦ CSS sprite ᐊᑐᖅᑕᐅᕗᖅ ᐱᔭᕐᓂᑦ ᐱᒋᐊᖅᑕᐅᔪᑦ ᐱᖃᑎᖏᑦ ᑕᑯᔭᕆᐊᖃᖅᐸᑦ."
     },
     "bo": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API འགྱུར་ལྡོག་ལྟ་ཞིབ་སྒྲིག་ཆས།",
@@ -18568,7 +18871,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "སྤྱི་ {total} འགྱུར་ལྡོག་ཡོད། ཉེ་བའི་ {shown} སྟོན་ཡི་ཡོད།",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "ལས་འགུལ་འདི་ཀློག་པ་ཙམ་ཡིན། ཤོག་ངོས་དང་ API གཉིས་ཀས་ GitHub Pages ནས་ཕྱིར་བཏོན་བྱས་པའི་གནས་ཚུལ་ཀློག་ཀྱི་ཡོད།",
       "发布页": "ཕྱིར་བཏོན་ཤོག་ངོས།",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript བཀག་ཡོད། དུས་ཚོད་རྣམས་པེ་ཅིང་དུས་ཚོད་ཀྱི་རྩ་བའི་ཐོག་ནས་སྟོན་ཡི་ཡོད།"
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript བཀག་ཡོད། དུས་ཚོད་རྣམས་པེ་ཅིང་དུས་ཚོད་ཀྱི་རྩ་བའི་ཐོག་ནས་སྟོན་ཡི་ཡོད།",
+      "资源包装饰符号": "ཐོན་ཁུངས་ཀྱི་ཕད་གོས་ཀྱི་རྒྱན་མཚོན།",
+      "包内字体": "ཕད་གོས་ནང་གི་ཡིག་གཟུགས།",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ཐོན་ཁུངས་ཀྱི་ཕད་གོས་ཀྱི bitmap་ཡིག་གཟུགས་ལས་བྱུང་བའི་མཚོན་རྟགས། (SkyBlock་ཀྱིས་ཁྱད་གཞི། རྩལ། འདྲེ། གནམ་གཤིས་སོགས་ཀྱི་མཚོན་རྟགས་འབྲི་བར་བེད་སྤྱོད་ཀྱི་ཡོད།) མཚོན་རྟགས་རེ་རེ་ཡིག་ཕྲེང་གི་ཨང་ཀི་ཐིག་རེ་དང་མཚུངས་ལ། ལག་འཕུར་བྱས་ན་མཐོང་ཐུབ། དྲ་ངོས་ཀྱིས་CSS sprite་བཀོལ་ནས་མ་ཡིག་པར་འདྲ་བའི་པིཀ་སེལ་ཚད་མེད་བཟོ་ཐུབ།"
     },
     "dz": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API བསྒྱུར་བཅོས་ལྟ་རྟོག་ལག་ཆ།",
@@ -18749,7 +19055,10 @@
       "共 {total} 条变更，显示最近 {shown} 条": "སྤྱི་ {total} བསྒྱུར་བཅོས་ཡོད། ཉེ་བའི་ {shown} སྟོན་ཡི་ཡོད།",
       "本项目只读：页面与 API 均从 GitHub Pages 读取已发布的数据。": "ལས་འགུལ་འདི་ཀློག་པ་ཙམ་ཡིན། ཤོག་ངོས་དང་ API གཉིས་ཀས་ GitHub Pages ནས་ཕྱིར་བཏོན་བྱས་པའི་གནས་ཚུལ་ཀློག་ཀྱི་ཡོད།",
       "发布页": "ཕྱིར་བཏོན་ཤོག་ངོས།",
-      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript བཀག་ཡོད། དུས་ཚོད་རྣམས་པེ་ཅིང་དུས་ཚོད་ཀྱི་རྩ་བའི་ཐོག་ནས་སྟོན་ཡི་ཡོད།"
+      "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript བཀག་ཡོད། དུས་ཚོད་རྣམས་པེ་ཅིང་དུས་ཚོད་ཀྱི་རྩ་བའི་ཐོག་ནས་སྟོན་ཡི་ཡོད།",
+      "资源包装饰符号": "ཐོན་ཁུངས་པེག་གི་རྒྱན་མཚོན",
+      "包内字体": "པེག་ནང་གི་ཡིག་གཟུགས",
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ཐོན་ཁུངས་པེག་གི་bitmap་ཡིག་གཟུགས་ལས་བྱུང་བའི་མཚོན་རྟགས། (SkyBlock་གིས་སྤྱོད་ཡོད་པ་ནི་ཁྱད་གཞི་དང་། རྩལ། འདྲེ། གནམ་གཤིས་སོགས་ཀྱི་མཚོན་རྟགས་འབྲི་བའི་ཆེད་ཡིན།) མཚོན་རྟགས་རེ་རེ་ཡིག་ཀོད་ཐིག་རེ་དང་འདྲ་བ་ཡོད་པ་དང་། མཉམ་འཇོག་བྱས་ན་མཐོང་གི། ཤོག་ངོས་ཀྱིས་CSS sprite་བེད་སྤྱོད་ཀྱིས་དཔེ་གཞི་འདྲ་པའི་པིཀ་སེལ་ཚད་ལྡན་དུ་བཟོ་ཡི།"
     }
   }
 }

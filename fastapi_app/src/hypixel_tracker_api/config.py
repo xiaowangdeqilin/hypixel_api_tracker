@@ -17,6 +17,10 @@ REPO = "xiaowangdeqilin/hypixel_api_tracker"
 REPO_BRANCH = "main"
 REPO_URL = "https://github.com/" + REPO
 RELEASES_PAGE = REPO_URL + "/releases"
+# GitHub Pages 站点根：面板里的材质包 glyphs.css / PNG 从站点加载
+# （CSS 内 url('glyphs/xxx.png') 相对 CSS 自身解析）。离线时回退文本符号。
+PAGES_BASE_URL = "https://xiaowangdeqilin.github.io/" + REPO.split("/", 1)[1] + "/"
+GLYPHS_CSS_URL = PAGES_BASE_URL + "assets/glyphs.css"
 
 DEFAULT_DATA_URL = (
     "https://raw.githubusercontent.com/" + REPO + "/" + REPO_BRANCH + "/site/data.json"
