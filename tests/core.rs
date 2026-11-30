@@ -446,6 +446,7 @@ fn static_site_has_language_and_timezone_switchers() {
         None,
         &[],
         &serde_json::json!({}),
+        &serde_json::json!({}),
     )
     .expect("静态站应能渲染");
     // 语言切换：103 种语言（默认 zh-CN）
@@ -573,7 +574,7 @@ fn scan_zip_extracts_font_blobs_and_skips_limits() {
     assert!(is_font_file("font/A.WOFF2"));
     assert!(!is_font_file("textures/block.png"));
 
-    let (files, texts, fonts, _sprites) = scan_zip(&bytes).expect("zip 应能解析");
+    let (files, texts, fonts, _sprites, _pngs) = scan_zip(&bytes).expect("zip 应能解析");
     assert_eq!(fonts.len(), 2, "应提取出 2 个字体文件");
     let ttf_blob = fonts.iter().find(|f| f.path.ends_with(".ttf")).unwrap();
     assert_eq!(ttf_blob.bytes.len(), ttf.len());
@@ -773,4 +774,29 @@ fn change_blocks_use_pack_glyph_sign_classes() {
     // 文本回退：符号 span 内仍含原符号字符（glyphs.css 未加载时可见）
     assert!(html.contains("mc-sign-add\">+<"), "add span 内应保留 + 文本回退");
     assert!(html.contains("mc-sign-del\">-<"), "del span 内应保留 - 文本回退");
+}
+
+#[test]
+fn pack_view_renders_section_and_lightbox() {
+    use hypixel_tracker::render_site::render_pack_view_section;
+
+    let pv = serde_json::json!({
+        "pack_hash": "abcdef0123456789",
+        "files": [
+            {"path": "assets/x/textures/gui/icons.png", "hash": "aa", "type": "image", "file": "aa.png", "w": 28, "h": 21, "size": 253},
+            {"path": "assets/x/lang/en_us.json", "hash": "bb", "type": "text", "size": 100},
+            {"path": "assets/x/sounds/a.ogg", "hash": "cc", "type": "binary", "ext": "ogg"},
+        ],
+    });
+    let html = render_pack_view_section(&pv);
+    assert!(html.contains("pack-view"), "应渲染材质包查看分区");
+    assert!(html.contains("除版本文件外，其余文件均为一致"), "应有顶部提示");
+    assert!(html.contains("data-pv-src=\"assets/packview/aa.png\""), "图片应指向落盘文件");
+    assert!(html.contains("28×21"), "应显示图片尺寸");
+    assert!(html.contains("data-pv-text=\"assets/x/lang/en_us.json\""), "文本应可点击查看");
+    assert!(html.contains("data-pv-lightbox"), "应有灯箱容器");
+
+    // 空清单不渲染
+    let empty = render_pack_view_section(&serde_json::json!({"pack_hash": "", "files": []}));
+    assert!(empty.is_empty(), "无文件时不应渲染分区");
 }

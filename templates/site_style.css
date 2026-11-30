@@ -151,6 +151,33 @@
     .empty { text-align: center; color: var(--muted-2); padding: 24px; }
     a { color: var(--accent); }
 
+    /* 材质包查看器 */
+    .pack-view .pv-meta { font-size: 12px; color: var(--muted); margin-bottom: 10px; overflow-wrap: anywhere; }
+    .pv-subhead { font-size: 12px; font-weight: 700; color: var(--text-soft); margin: 10px 0 6px; }
+    .pv-image-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); gap: 8px; max-height: 460px; overflow: auto; padding: 4px; }
+    .pv-image { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 4px; background: var(--panel-soft); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; color: var(--text); min-width: 0; }
+    .pv-image:hover { border-color: var(--accent); background: var(--hover); }
+    .pv-image img { width: 48px; height: 48px; object-fit: contain; image-rendering: pixelated; background: #1e1e2e; border-radius: 3px; }
+    .pv-image-name { font-size: 10px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); }
+    .pv-image-dim { font-size: 9px; color: var(--muted-2); }
+    .pv-group { margin-top: 10px; }
+    .pv-group summary { cursor: pointer; font-size: 12px; color: var(--text-soft); font-weight: 600; padding: 4px 0; }
+    .pv-text-list, .pv-bin-list { list-style: none; margin: 6px 0 0; padding: 0; max-height: 300px; overflow: auto; }
+    .pv-text-list li, .pv-bin-list li { padding: 3px 0; font-size: 11px; overflow-wrap: anywhere; border-bottom: 1px solid var(--line); }
+    .pv-text { background: none; border: none; padding: 0; cursor: pointer; color: var(--accent); font: inherit; text-align: left; }
+    .pv-text:hover { text-decoration: underline; }
+    /* 点击放大灯箱 */
+    .pv-lightbox { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 20px; }
+    .pv-lightbox[hidden] { display: none; }
+    .pv-lightbox-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,.82); }
+    .pv-lightbox-panel { position: relative; max-width: 92vw; max-height: 92vh; display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+    .pv-lightbox-close { position: absolute; top: 6px; right: 10px; background: none; border: none; color: var(--text); font-size: 26px; line-height: 1; cursor: pointer; z-index: 2; }
+    .pv-lightbox-body { overflow: auto; padding: 16px; display: flex; align-items: center; justify-content: center; }
+    .pv-full-image { max-width: 88vw; max-height: 80vh; image-rendering: pixelated; background: #1e1e2e; }
+    .pv-full-text { margin: 0; font-size: 12px; line-height: 1.5; white-space: pre-wrap; word-break: break-all; max-width: 86vw; max-height: 78vh; overflow: auto; text-align: left; }
+    .pv-loading { color: var(--muted); padding: 30px; }
+    .pv-lightbox-caption { padding: 8px 16px; font-size: 11px; color: var(--muted); border-top: 1px solid var(--line); overflow-wrap: anywhere; text-align: center; }
+
     /* 手机竖屏：顶栏内容多（版本、徽章、语言、时区），不收紧就会横向溢出 */
     @media (max-width: 640px) {
       body { padding: 12px; }

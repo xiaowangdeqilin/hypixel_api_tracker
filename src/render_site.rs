@@ -995,6 +995,119 @@ fn render_pack_glyphs_section(pack_glyphs: &Value) -> String {
     )
 }
 
+/// 材质包查看器分区：展示最新一份资源包的全部文件。
+///
+/// 图片用放大缩略图网格（7×7 像素图标按 CSS 放大，避免小到看不清），点击弹出原图；
+/// 文本文件点击弹出内容（内容由页面 JS 从 assets/packview/texts.json 按需读取）；
+/// 其它二进制文件只列路径。数据为空时不渲染。
+pub fn render_pack_view_section(pack_view: &Value) -> String {
+    let Some(files) = pack_view.get("files").and_then(|v| v.as_array()) else {
+        return String::new();
+    };
+    if files.is_empty() {
+        return String::new();
+    }
+    let pack_hash = pack_view.get("pack_hash").and_then(|v| v.as_str()).unwrap_or("");
+
+    let mut images = String::new();
+    let mut texts = String::new();
+    let mut binaries = String::new();
+    let mut image_count = 0usize;
+    let mut text_count = 0usize;
+    let mut bin_count = 0usize;
+
+    for f in files {
+        let path = f.get("path").and_then(|v| v.as_str()).unwrap_or("");
+        let kind = f.get("type").and_then(|v| v.as_str()).unwrap_or("binary");
+        let safe_path = escape_html(path);
+        let title = format!("{} · {}", safe_path, kind);
+        match kind {
+            "image" => {
+                let file = f.get("file").and_then(|v| v.as_str()).unwrap_or("");
+                let w = f.get("w").and_then(|v| v.as_u64()).unwrap_or(0);
+                let h = f.get("h").and_then(|v| v.as_u64()).unwrap_or(0);
+                let dim = if w > 0 && h > 0 {
+                    format!("{}×{}", w, h)
+                } else {
+                    String::new()
+                };
+                images.push_str(&format!(
+                    r#"<button type="button" class="pv-image" data-pv-src="assets/packview/{file}" data-pv-name="{name}" title="{title}"><img src="assets/packview/{file}" alt="{name}" loading="lazy"><span class="pv-image-name">{name}</span><span class="pv-image-dim">{dim}</span></button>"#,
+                    file = escape_html(file),
+                    name = safe_path.rsplit('/').next().unwrap_or(""),
+                    title = title,
+                    dim = dim,
+                ));
+                image_count += 1;
+            }
+            "text" => {
+                texts.push_str(&format!(
+                    r#"<li><button type="button" class="pv-text" data-pv-text="{path}" title="{title}"><code>{safe_path}</code></button></li>"#,
+                    path = escape_html(path),
+                    title = title,
+                    safe_path = safe_path,
+                ));
+                text_count += 1;
+            }
+            _ => {
+                binaries.push_str(&format!("<li><code>{safe_path}</code></li>", safe_path = safe_path));
+                bin_count += 1;
+            }
+        }
+    }
+
+    let images_html = if images.is_empty() {
+        String::new()
+    } else {
+        format!(
+            r#"<div class="pv-subhead"><span data-k="图片">图片</span>（{count}）</div><div class="pv-image-grid">{images}</div>"#,
+            count = image_count,
+            images = images,
+        )
+    };
+    let texts_html = if texts.is_empty() {
+        String::new()
+    } else {
+        format!(
+            r#"<details class="pv-group"><summary><span data-k="文本文件">文本文件</span>（{count}）</summary><ul class="pv-text-list">{texts}</ul></details>"#,
+            count = text_count,
+            texts = texts,
+        )
+    };
+    let binaries_html = if binaries.is_empty() {
+        String::new()
+    } else {
+        format!(
+            r#"<details class="pv-group"><summary><span data-k="其它文件">其它文件</span>（{count}）</summary><ul class="pv-bin-list">{binaries}</ul></details>"#,
+            count = bin_count,
+            binaries = binaries,
+        )
+    };
+
+    format!(
+        r#"<section class="panel pack-view">
+      <h2><span data-k="材质包查看">材质包查看</span></h2>
+      <p class="hint"><span data-k="除版本文件外，其余文件均为一致">除版本文件外，其余文件均为一致</span>。<span data-k="此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。">此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。</span></p>
+      <div class="pv-meta"><span data-k="资源包哈希">资源包哈希</span>：<code>{hash}</code></div>
+      {images_html}
+      {texts_html}
+      {binaries_html}
+    </section>
+    <div class="pv-lightbox" data-pv-lightbox hidden>
+      <div class="pv-lightbox-backdrop" data-pv-close></div>
+      <div class="pv-lightbox-panel">
+        <button type="button" class="pv-lightbox-close" data-pv-close aria-label="Close">×</button>
+        <div class="pv-lightbox-body" data-pv-body></div>
+        <div class="pv-lightbox-caption" data-pv-caption></div>
+      </div>
+    </div>"#,
+        hash = escape_html(pack_hash),
+        images_html = images_html,
+        texts_html = texts_html,
+        binaries_html = binaries_html,
+    )
+}
+
 pub fn render_pack_panel(
     pack_result: &Value,
     pack_changes: &[Map<String, Value>],
@@ -1123,6 +1236,7 @@ pub fn build_site_html(
     skipped_reason: Option<&str>,
     pack_fonts: &[Map<String, Value>],
     pack_glyphs: &Value,
+    pack_view: &Value,
 ) -> Result<String, String> {
     // 顶部版本栏
     let stable = version_info
@@ -1221,6 +1335,7 @@ pub fn build_site_html(
     let changes_blocks = render_change_blocks(changes);
     let version_panel = render_version_panel(version_info);
     let pack_panel = render_pack_panel(pack_result, pack_changes, pack_fonts, pack_glyphs);
+    let pack_view_section = render_pack_view_section(pack_view);
     let firesales_panel = render_firesales_panel(firesales, false);
     let bingo_panel = render_bingo_panel(bingo, bingo_stale);
     let secret_panel = render_secret_panel(secret);
@@ -1238,6 +1353,7 @@ pub fn build_site_html(
     let tz_css = read_asset(&static_dir.join("tz.css"));
     let tz_js = read_asset(&static_dir.join("tz.js"));
     let site_i18n_js = read_asset(&static_dir.join("site-i18n.js"));
+    let packview_js = read_asset(&static_dir.join("packview.js"));
     let i18n_css = read_asset(&static_dir.join("i18n.css"));
 
     let i18n_packs_json = serde_json::to_string(&crate::site_i18n::packs_bundle()).unwrap_or_default();
@@ -1259,6 +1375,7 @@ pub fn build_site_html(
     context.insert("tz_css", &tz_css);
     context.insert("tz_js", &tz_js);
     context.insert("site_i18n_js", &site_i18n_js);
+    context.insert("packview_js", &packview_js);
     context.insert("i18n_css", &i18n_css);
     context.insert("i18n_packs", &i18n_packs_json);
     // 静态站默认北京时间（UTC+8），可手动切换；「（北京时间）」后缀用简体原文，
@@ -1311,6 +1428,7 @@ pub fn build_site_html(
     context.insert("note_html", &note_html);
     context.insert("version_panel", &version_panel);
     context.insert("pack_panel", &pack_panel);
+    context.insert("pack_view_section", &pack_view_section);
     // 包内字体：存在时额外加载构建生成的 fonts.css（@font-face 注册）
     context.insert("pack_fonts_css", &!pack_fonts.is_empty());
     // 包内装饰符号：存在时加载构建生成的 glyphs.css（CSS sprite 类）

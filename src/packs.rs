@@ -155,6 +155,7 @@ pub fn scan_zip(
         BTreeMap<String, String>,
         Vec<FontBlob>,
         Vec<crate::glyphs::Sprite>,
+        BTreeMap<String, Vec<u8>>,
     ),
     String,
 > {
@@ -216,7 +217,7 @@ pub fn scan_zip(
             sprites.push(sprite);
         }
     }
-    Ok((files, texts, font_blobs, sprites))
+    Ok((files, texts, font_blobs, sprites, png_bytes))
 }
 
 pub use crate::textdiff::diff_text_lines;
@@ -360,6 +361,8 @@ pub struct PackResult {
     pub font_blobs: Vec<FontBlob>,
     /// 本次 zip 里提取出的 bitmap 字体 sprite（仅 status = baseline/updated 时有值）。
     pub sprite_blobs: Vec<crate::glyphs::Sprite>,
+    /// 本次 zip 里提取出的全部 PNG 字节（路径 → 内容），供材质包查看器落盘。
+    pub png_blobs: BTreeMap<String, Vec<u8>>,
 }
 
 /// 检查资源包，返回本次检查结果，**但不写入任何文件**。
@@ -378,6 +381,7 @@ pub fn inspect_pack(
         pending: None,
         font_blobs: Vec::new(),
         sprite_blobs: Vec::new(),
+        png_blobs: BTreeMap::new(),
     };
 
     let target = match select_pack(packs_payload) {
@@ -432,9 +436,10 @@ pub fn inspect_pack(
     let fonts_cache = load_pack_fonts(data_dir);
     let fonts_missing = fonts_cache.get("pack_hash").and_then(|v| v.as_str())
         != Some(target_hash.as_str());
+    let packview_missing = !crate::packview::is_current(data_dir, &target_hash);
     let content_only_refresh = hash_matches && !previous_files.is_empty() && !force_download;
 
-    if content_only_refresh && !texts_missing && !glyphs_missing && !fonts_missing {
+    if content_only_refresh && !texts_missing && !glyphs_missing && !fonts_missing && !packview_missing {
         result.status = "unchanged".into();
         return result;
     }
@@ -451,9 +456,10 @@ pub fn inspect_pack(
                 return result;
             }
             match scan_zip(&bytes) {
-                Ok((files, texts, fonts, sprites)) if !files.is_empty() => {
+                Ok((files, texts, fonts, sprites, pngs)) if !files.is_empty() => {
                     result.font_blobs = fonts;
                     result.sprite_blobs = sprites;
+                    result.png_blobs = pngs;
                     (files, texts)
                 }
                 Ok(_) => {
@@ -507,6 +513,10 @@ pub fn inspect_pack(
         // glyph 缓存缺失时补建：清单与 PNG 由 commit_glyph_sprites 落盘
         if glyphs_missing {
             pending.insert("glyphs".into(), json!({ "pack_hash": target_hash }));
+        }
+        // 材质包查看器缓存缺失时补建：由 commit_pack_view 落盘
+        if packview_missing {
+            pending.insert("packview".into(), json!({ "pack_hash": target_hash }));
         }
         result.pending = Some(pending);
         return result;
@@ -602,6 +612,11 @@ pub fn inspect_pack(
         "glyphs".into(),
         json!({ "pack_hash": target_hash }),
     );
+    // 材质包查看器：PNG 与清单在 commit 阶段落盘（只保留最新版本）
+    pending.insert(
+        "packview".into(),
+        json!({ "pack_hash": target_hash }),
+    );
     result.pending = Some(pending);
     result
 }
@@ -633,6 +648,41 @@ pub fn commit_pack_result(result: &PackResult, data_dir: &std::path::Path) -> bo
         let pack_hash = glyph_meta.get("pack_hash").and_then(|v| v.as_str()).unwrap_or("");
         if let Err(e) = commit_glyph_sprites(data_dir, &result.sprite_blobs, pack_hash) {
             eprintln!("[资源包] 装饰符号缓存写入失败：{}", e);
+        }
+        written = true;
+    }
+    if let Some(pv_meta) = pending.get("packview") {
+        let pack_hash = pv_meta.get("pack_hash").and_then(|v| v.as_str()).unwrap_or("");
+        // 从刚写好的 manifest / texts 读回文件清单与文本缓存
+        let manifest = load_manifest(data_dir);
+        let files: BTreeMap<String, String> = manifest
+            .get("files")
+            .and_then(|f| f.as_object())
+            .map(|obj| {
+                obj.iter()
+                    .filter_map(|(k, v)| v.as_str().map(|s| (k.clone(), s.to_string())))
+                    .collect()
+            })
+            .unwrap_or_default();
+        let texts_cache = load_texts_cache(data_dir);
+        let texts: BTreeMap<String, String> = texts_cache
+            .get("texts")
+            .and_then(|t| t.as_object())
+            .map(|obj| {
+                obj.iter()
+                    .filter_map(|(k, v)| v.as_str().map(|s| (k.clone(), s.to_string())))
+                    .collect()
+            })
+            .unwrap_or_default();
+        let n = crate::packview::save_pack_view(
+            data_dir,
+            pack_hash,
+            &files,
+            &texts,
+            &result.png_blobs,
+        );
+        if n == 0 {
+            eprintln!("[资源包] 材质包查看器缓存写入失败或为空");
         }
         written = true;
     }

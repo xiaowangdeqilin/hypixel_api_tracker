@@ -171,3 +171,50 @@ def total_changes(data: Dict[str, Any]) -> int:
     return len(changes) if isinstance(changes, list) else 0
 
 
+def pack_view_data(data: Dict[str, Any], assets_base: str) -> Dict[str, Any]:
+    """把 data.json 的 pack_view 转成模板可用的查看器数据。
+
+    图片 URL 指向 GitHub Pages 的 assets/packview/（与静态站共用一份文件）；
+    文本内容由模板从 Pages 的 texts.json 按需读取。资源包文件较多，
+    这里只做结构压缩，展示范围由模板的滚动容器控制。
+    """
+    pv = data.get("pack_view")
+    if not isinstance(pv, dict):
+        return {"available": False, "images": [], "texts": [], "binaries": [], "hash": ""}
+    files = pv.get("files")
+    if not isinstance(files, list) or not files:
+        return {"available": False, "images": [], "texts": [], "binaries": [], "hash": ""}
+
+    images: List[Dict[str, Any]] = []
+    texts: List[Dict[str, Any]] = []
+    binaries: List[Dict[str, Any]] = []
+    for f in files:
+        if not isinstance(f, dict):
+            continue
+        path = str(f.get("path") or "")
+        name = path.rsplit("/", 1)[-1]
+        kind = str(f.get("type") or "binary")
+        if kind == "image":
+            file = str(f.get("file") or "")
+            images.append({
+                "name": name,
+                "path": path,
+                "src": assets_base + "packview/" + file,
+                "w": f.get("w") or 0,
+                "h": f.get("h") or 0,
+            })
+        elif kind == "text":
+            texts.append({"name": name, "path": path})
+        else:
+            binaries.append({"name": name, "path": path})
+
+    return {
+        "available": True,
+        "images": images,
+        "texts": texts,
+        "binaries": binaries,
+        "hash": str(pv.get("pack_hash") or ""),
+        "texts_url": assets_base + "packview/texts.json",
+    }
+
+

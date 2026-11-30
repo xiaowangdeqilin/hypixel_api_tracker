@@ -175,6 +175,7 @@ fn run() -> i32 {
         pending: None,
         font_blobs: Vec::new(),
         sprite_blobs: Vec::new(),
+        png_blobs: BTreeMap::new(),
     };
     if let Some(packs_payload) = payloads.get("packs") {
         pack_result = std::panic::catch_unwind(|| inspect_pack(packs_payload, &data_dir, false))
@@ -188,6 +189,7 @@ fn run() -> i32 {
                 pending: None,
                 font_blobs: Vec::new(),
                 sprite_blobs: Vec::new(),
+        png_blobs: BTreeMap::new(),
             });
     }
 
@@ -282,6 +284,8 @@ fn run() -> i32 {
     if glyph_count > 0 {
         println!("[构建] 资源包装饰符号：{} 张 sprite 已部署到页面", glyph_count);
     }
+    // 材质包查看器：data/packview → site/assets/packview（只放最新）
+    let pack_view = deploy_pack_view(&site_dir, &data_dir);
     let pack_summary = pack_result_to_value(&pack_result);
     let data_payload = json!({
         "version_info": version_info_written,
@@ -294,6 +298,7 @@ fn run() -> i32 {
         "pack": pack_summary,
         "pack_fonts": pack_fonts.iter().cloned().map(Value::Object).collect::<Vec<_>>(),
         "pack_glyphs": pack_glyphs.clone(),
+        "pack_view": pack_view.clone(),
         "pack_changes": pack_changes.iter().cloned().map(Value::Object).collect::<Vec<_>>(),
         "bingo": bingo_data,
         "firesales": firesales_data,
@@ -326,6 +331,7 @@ fn run() -> i32 {
         skipped_reason.as_deref(),
         &pack_fonts,
         &pack_glyphs,
+        &pack_view,
     );
     match html {
         Ok(html) => {
@@ -561,6 +567,7 @@ fn pack_result_from_disk(data_dir: &std::path::Path) -> PackResult {
         pending: None,
         font_blobs: Vec::new(),
         sprite_blobs: Vec::new(),
+        png_blobs: BTreeMap::new(),
     }
 }
 
@@ -762,6 +769,56 @@ fn deploy_pack_glyphs(site_dir: &std::path::Path, data_dir: &std::path::Path) ->
 
     let _ = std::fs::write(site_dir.join("assets").join("glyphs.css"), css);
     json!({ "sprites": out_sprites })
+}
+
+/// 部署材质包查看器数据到站点：
+/// - data/packview/*.png → site/assets/packview/*.png
+/// - data/pack_texts.json 的文本 → site/assets/packview/texts.json（供点击查看）
+/// - 生成 site/assets/packview/manifest.json（精简清单）
+/// 返回清单 Value（供 data.json 与页面渲染使用）。无缓存时返回空清单。
+fn deploy_pack_view(site_dir: &std::path::Path, data_dir: &std::path::Path) -> Value {
+    let manifest = hypixel_tracker::packview::site_manifest(data_dir);
+    let files = manifest.get("files").and_then(|v| v.as_array()).cloned().unwrap_or_default();
+    if files.is_empty() {
+        return json!({ "pack_hash": "", "files": [] });
+    }
+    let out_dir = site_dir.join("assets").join("packview");
+    if std::fs::create_dir_all(&out_dir).is_err() {
+        return json!({ "pack_hash": "", "files": [] });
+    }
+    // 只放最新：清空旧目录里的 png / texts.json / manifest.json
+    if let Ok(entries) = std::fs::read_dir(&out_dir) {
+        for entry in entries.flatten() {
+            let p = entry.path();
+            if p.is_file() {
+                let _ = std::fs::remove_file(p);
+            }
+        }
+    }
+    // 复制所有 PNG
+    let src_dir = hypixel_tracker::packview::assets_dir(data_dir);
+    let mut copied = 0usize;
+    for f in &files {
+        let Some(name) = f.get("file").and_then(|v| v.as_str()) else { continue };
+        let src = src_dir.join(name);
+        if let Ok(bytes) = std::fs::read(&src) {
+            if std::fs::write(out_dir.join(name), bytes).is_ok() {
+                copied += 1;
+            }
+        }
+    }
+    // 文本缓存：把 data/pack_texts.json 的 texts 子对象抽出来单独发布
+    let texts_cache = hypixel_tracker::state::load_json(&data_dir.join("pack_texts.json"))
+        .unwrap_or_else(|| json!({}));
+    let texts = texts_cache.get("texts").cloned().unwrap_or_else(|| json!({}));
+    let _ = write_json(&out_dir.join("texts.json"), &texts);
+    let _ = write_json(&out_dir.join("manifest.json"), &manifest);
+    let image_count = files.iter().filter(|f| f.get("type").and_then(|v| v.as_str()) == Some("image")).count();
+    println!(
+        "[构建] 材质包查看器：{} 张图片、{} 个文件已部署",
+        image_count, copied
+    );
+    manifest
 }
 
 /// 浮点像素值格式化：`7` → `7`，`6.5` → `6.5`，`-13.5` → `-13.5`。

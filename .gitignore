@@ -24,3 +24,7 @@ fastapi_app/.venv/
 
 # 运行时崩溃报告
 data/crash/
+
+# 站点部署产物：CI 每次从 data/ 缓存重新生成（字体/glyph/材质包查看器 PNG 等），
+# 与 glyphs 一致只入库 data/ 源缓存，不入库 site/assets 派生文件。
+site/assets/

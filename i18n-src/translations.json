@@ -290,7 +290,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript is disabled: times are shown as raw Beijing time values.",
       "资源包装饰符号": "Resource pack decorative symbols",
       "包内字体": "Fonts in the pack",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Icons from the resource pack's bitmap font (SkyBlock uses it to draw symbols for attributes, skills, mobs, weather, etc.). Each icon corresponds to a character code point and can be viewed on hover; the page uses CSS sprites to faithfully reproduce the original image pixels."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Icons from the resource pack's bitmap font (SkyBlock uses it to draw symbols for attributes, skills, mobs, weather, etc.). Each icon corresponds to a character code point and can be viewed on hover; the page uses CSS sprites to faithfully reproduce the original image pixels.",
+      "材质包查看": "Resource pack viewer",
+      "除版本文件外，其余文件均为一致": "All files except version files are identical.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "All files from the latest resource pack are shown here; click an image to view the original, or a text file to view its contents.",
+      "资源包哈希": "Resource pack hash",
+      "图片": "Images",
+      "文本文件": "Text files",
+      "其它文件": "Other files"
     },
     "zh-TW": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API 變更監控台",
@@ -474,7 +481,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript 已關閉：時間顯示為北京時間原值。",
       "资源包装饰符号": "資源包裝飾符號",
       "包内字体": "包內字體",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "來自資源包 bitmap 字型的圖示（SkyBlock 用它繪製屬性、技能、怪物、天氣等符號）。每個圖示對應一個字元碼位，滑鼠懸停即可查看；頁面使用 CSS sprite 精確還原原影像素。"
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "來自資源包 bitmap 字型的圖示（SkyBlock 用它繪製屬性、技能、怪物、天氣等符號）。每個圖示對應一個字元碼位，滑鼠懸停即可查看；頁面使用 CSS sprite 精確還原原影像素。",
+      "材质包查看": "資源包檢視",
+      "除版本文件外，其余文件均为一致": "除版本檔案外，其餘檔案均為一致。",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "此處展示最新一份資源包的全部檔案，圖片可點擊檢視原圖，文字檔案可點擊檢視內容。",
+      "资源包哈希": "資源包雜湊",
+      "图片": "圖片",
+      "文本文件": "文字檔案",
+      "其它文件": "其它檔案"
     },
     "ja": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API 変更モニター",
@@ -658,7 +672,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript が無効です：時刻は北京時間の生値で表示されます。",
       "资源包装饰符号": "リソースパックの装飾シンボル",
       "包内字体": "パック内のフォント",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "リソースパックのビットマップフォント由来のアイコン（SkyBlock はこれでステータス、スキル、モンスター、天気などのシンボルを描画します）。各アイコンは1つの文字コードポイントに対応し、ホバーで確認できます。ページは CSS スプライトで元画像のピクセルを正確に再現します。"
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "リソースパックのビットマップフォント由来のアイコン（SkyBlock はこれでステータス、スキル、モンスター、天気などのシンボルを描画します）。各アイコンは1つの文字コードポイントに対応し、ホバーで確認できます。ページは CSS スプライトで元画像のピクセルを正確に再現します。",
+      "材质包查看": "リソースパックの表示",
+      "除版本文件外，其余文件均为一致": "バージョンファイル以外のファイルはすべて同一です。",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "ここには最新のリソースパックのすべてのファイルを表示します。画像をクリックすると原画像を、テキストファイルをクリックすると内容を表示できます。",
+      "资源包哈希": "リソースパックのハッシュ",
+      "图片": "画像",
+      "文本文件": "テキストファイル",
+      "其它文件": "その他のファイル"
     },
     "ko": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API 변경 모니터",
@@ -842,7 +863,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript가 꺼져 있습니다: 시간이 베이징 시간 원본 값으로 표시됩니다.",
       "资源包装饰符号": "리소스 팩 장식 기호",
       "包内字体": "팩 안의 글꼴",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "리소스 팩의 비트맵 글꼴에서 가져온 아이콘(SkyBlock은 이것으로 능력치, 스킬, 몬스터, 날씨 등의 기호를 그립니다). 각 아이콘은 하나의 문자 코드 포인트에 대응하며 마우스를 올리면 볼 수 있습니다. 페이지는 CSS 스프라이트로 원본 이미지의 픽셀을 정확히 재현합니다."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "리소스 팩의 비트맵 글꼴에서 가져온 아이콘(SkyBlock은 이것으로 능력치, 스킬, 몬스터, 날씨 등의 기호를 그립니다). 각 아이콘은 하나의 문자 코드 포인트에 대응하며 마우스를 올리면 볼 수 있습니다. 페이지는 CSS 스프라이트로 원본 이미지의 픽셀을 정확히 재현합니다.",
+      "材质包查看": "리소스 팩 보기",
+      "除版本文件外，其余文件均为一致": "버전 파일을 제외한 모든 파일은 동일합니다.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "여기에는 최신 리소스 팩의 모든 파일이 표시됩니다. 이미지를 클릭하면 원본을, 텍스트 파일을 클릭하면 내용을 볼 수 있습니다.",
+      "资源包哈希": "리소스 팩 해시",
+      "图片": "이미지",
+      "文本文件": "텍스트 파일",
+      "其它文件": "기타 파일"
     },
     "vi": {
       "Hypixel SkyBlock API 变更监控台": "Trình giám sát thay đổi Hypixel SkyBlock API",
@@ -1026,7 +1054,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript đã tắt: thời gian hiển thị theo giá trị gốc của giờ Bắc Kinh.",
       "资源包装饰符号": "Biểu tượng trang trí từ gói tài nguyên",
       "包内字体": "Phông chữ trong gói",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Biểu tượng từ phông chữ bitmap trong gói tài nguyên (SkyBlock dùng nó để vẽ các biểu tượng thuộc tính, kỹ năng, quái vật, thời tiết, v.v.). Mỗi biểu tượng tương ứng với một điểm mã ký tự và có thể xem khi di chuột qua; trang dùng CSS sprite để tái tạo chính xác các pixel của hình ảnh gốc."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Biểu tượng từ phông chữ bitmap trong gói tài nguyên (SkyBlock dùng nó để vẽ các biểu tượng thuộc tính, kỹ năng, quái vật, thời tiết, v.v.). Mỗi biểu tượng tương ứng với một điểm mã ký tự và có thể xem khi di chuột qua; trang dùng CSS sprite để tái tạo chính xác các pixel của hình ảnh gốc.",
+      "材质包查看": "Xem gói tài nguyên",
+      "除版本文件外，其余文件均为一致": "Tất cả tệp đều giống nhau, ngoại trừ các tệp phiên bản.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Tại đây hiển thị tất cả tệp của gói tài nguyên mới nhất; nhấp vào hình ảnh để xem bản gốc, nhấp vào tệp văn bản để xem nội dung.",
+      "资源包哈希": "Hash của gói tài nguyên",
+      "图片": "Hình ảnh",
+      "文本文件": "Tệp văn bản",
+      "其它文件": "Tệp khác"
     },
     "th": {
       "Hypixel SkyBlock API 变更监控台": "มอนิเตอร์การเปลี่ยนแปลง Hypixel SkyBlock API",
@@ -1210,7 +1245,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ถูกปิดอยู่: เวลาจะแสดงเป็นค่าเดิมของเวลาปักกิ่ง",
       "资源包装饰符号": "สัญลักษณ์ตกแต่งจากแพ็กทรัพยากร",
       "包内字体": "ฟอนต์ภายในแพ็ก",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ไอคอนจากฟอนต์ bitmap ในแพ็กทรัพยากร (SkyBlock ใช้มันในการวาดสัญลักษณ์ของคุณลักษณะ ทักษะ สัตว์ประหลาด สภาพอากาศ ฯลฯ) แต่ละไอคอนสอดคล้องกับจุดรหัสอักขระตัวหนึ่งและดูได้เมื่อวางเมาส์เหนือ หน้าเว็บใช้ CSS sprite เพื่อสร้างพิกเซลของภาพต้นฉบับขึ้นมาใหม่ได้อย่างแม่นยำ"
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ไอคอนจากฟอนต์ bitmap ในแพ็กทรัพยากร (SkyBlock ใช้มันในการวาดสัญลักษณ์ของคุณลักษณะ ทักษะ สัตว์ประหลาด สภาพอากาศ ฯลฯ) แต่ละไอคอนสอดคล้องกับจุดรหัสอักขระตัวหนึ่งและดูได้เมื่อวางเมาส์เหนือ หน้าเว็บใช้ CSS sprite เพื่อสร้างพิกเซลของภาพต้นฉบับขึ้นมาใหม่ได้อย่างแม่นยำ",
+      "材质包查看": "ดูแพ็กทรัพยากร",
+      "除版本文件外，其余文件均为一致": "ไฟล์ทั้งหมดเหมือนกันยกเว้นไฟล์เวอร์ชัน",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "ที่นี่แสดงไฟล์ทั้งหมดของแพ็กทรัพยากรล่าสุด คลิกที่รูปภาพเพื่อดูต้นฉบับ คลิกที่ไฟล์ข้อความเพื่อดูเนื้อหา",
+      "资源包哈希": "แฮชของแพ็กทรัพยากร",
+      "图片": "รูปภาพ",
+      "文本文件": "ไฟล์ข้อความ",
+      "其它文件": "ไฟล์อื่นๆ"
     },
     "id": {
       "Hypixel SkyBlock API 变更监控台": "Monitor Perubahan Hypixel SkyBlock API",
@@ -1394,7 +1436,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript dinonaktifkan: waktu ditampilkan sebagai nilai mentah waktu Beijing.",
       "资源包装饰符号": "Simbol dekoratif dari paket resource",
       "包内字体": "Font di dalam paket",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikon dari font bitmap paket resource (SkyBlock menggunakannya untuk menggambar simbol atribut, keterampilan, monster, cuaca, dll). Setiap ikon sesuai dengan satu titik kode karakter dan dapat dilihat saat di-hover; halaman menggunakan CSS sprite untuk mereproduksi piksel gambar asli dengan tepat."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikon dari font bitmap paket resource (SkyBlock menggunakannya untuk menggambar simbol atribut, keterampilan, monster, cuaca, dll). Setiap ikon sesuai dengan satu titik kode karakter dan dapat dilihat saat di-hover; halaman menggunakan CSS sprite untuk mereproduksi piksel gambar asli dengan tepat.",
+      "材质包查看": "Lihat paket resource",
+      "除版本文件外，其余文件均为一致": "Semua file sama kecuali file versi.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Di sini ditampilkan semua file paket resource terbaru; klik gambar untuk melihat aslinya, klik file teks untuk melihat isinya.",
+      "资源包哈希": "Hash paket resource",
+      "图片": "Gambar",
+      "文本文件": "File teks",
+      "其它文件": "File lainnya"
     },
     "ms": {
       "Hypixel SkyBlock API 变更监控台": "Monitor Perubahan Hypixel SkyBlock API",
@@ -1578,7 +1627,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript dimatikan: masa dipaparkan sebagai nilai asal waktu Beijing.",
       "资源包装饰符号": "Simbol hiasan daripada pek sumber",
       "包内字体": "Font dalam pek",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikon daripada font bitmap pek sumber (SkyBlock menggunakannya untuk melukis simbol atribut, kemahiran, raksasa, cuaca, dll). Setiap ikon sepadan dengan satu titik kod aksara dan boleh dilihat semasa hover; halaman menggunakan CSS sprite untuk menghasilkan semula piksel imej asal dengan tepat."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikon daripada font bitmap pek sumber (SkyBlock menggunakannya untuk melukis simbol atribut, kemahiran, raksasa, cuaca, dll). Setiap ikon sepadan dengan satu titik kod aksara dan boleh dilihat semasa hover; halaman menggunakan CSS sprite untuk menghasilkan semula piksel imej asal dengan tepat.",
+      "材质包查看": "Lihat pek sumber",
+      "除版本文件外，其余文件均为一致": "Semua fail adalah sama kecuali fail versi.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Di sini dipaparkan semua fail pek sumber terkini; klik pada imej untuk melihat asal, klik pada fail teks untuk melihat kandungannya.",
+      "资源包哈希": "Hash pek sumber",
+      "图片": "Imej",
+      "文本文件": "Fail teks",
+      "其它文件": "Fail lain"
     },
     "fil": {
       "Hypixel SkyBlock API 变更监控台": "Monitor ng mga Pagbabago ng Hypixel SkyBlock API",
@@ -1762,7 +1818,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "Naka-off ang JavaScript: ang mga oras ay ipinapakita bilang hilaw na halaga ng oras ng Beijing.",
       "资源包装饰符号": "Mga dekoratibong simbolo mula sa resource pack",
       "包内字体": "Mga font sa loob ng pack",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Mga icon mula sa bitmap font ng resource pack (ginagamit ito ng SkyBlock upang iguhitan ang mga simbolo ng mga katangian, kasanayan, halimaw, panahon, atbp.). Bawat icon ay tumutugma sa isang character code point at makikita sa pag-hover; ginagamit ng pahina ang CSS sprite upang tumpak na muling gawin ang mga pixel ng orihinal na imahe."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Mga icon mula sa bitmap font ng resource pack (ginagamit ito ng SkyBlock upang iguhitan ang mga simbolo ng mga katangian, kasanayan, halimaw, panahon, atbp.). Bawat icon ay tumutugma sa isang character code point at makikita sa pag-hover; ginagamit ng pahina ang CSS sprite upang tumpak na muling gawin ang mga pixel ng orihinal na imahe.",
+      "材质包查看": "Tingnan ang resource pack",
+      "除版本文件外，其余文件均为一致": "Lahat ng file ay magkapareho maliban sa mga file ng bersyon.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Dito ipinapakita ang lahat ng file ng pinakabagong resource pack; i-click ang isang imahe para makita ang orihinal, at i-click ang isang text file para makita ang nilalaman nito.",
+      "资源包哈希": "Hash ng resource pack",
+      "图片": "Mga imahe",
+      "文本文件": "Mga text file",
+      "其它文件": "Iba pang file"
     },
     "hi": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API परिवर्तन मॉनिटर",
@@ -1946,7 +2009,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript बंद है: समय बीजिंग समय के मूल मानों के रूप में दिखाए जाते हैं।",
       "资源包装饰符号": "संसाधन पैक के सजावटी प्रतीक",
       "包内字体": "पैक के भीतर फ़ॉन्ट",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "संसाधन पैक के bitmap फ़ॉन्ट से आए आइकन (SkyBlock इसका उपयोग विशेषताओं, कौशल, राक्षस, मौसम आदि के प्रतीक बनाने के लिए करता है)। प्रत्येक आइकन एक अक्षर कोड बिंदु से मेल खाता है और होवर पर देखा जा सकता है; पृष्ठ मूल छवि के पिक्सेल को सटीक रूप से फिर से बनाने के लिए CSS sprite का उपयोग करता है।"
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "संसाधन पैक के bitmap फ़ॉन्ट से आए आइकन (SkyBlock इसका उपयोग विशेषताओं, कौशल, राक्षस, मौसम आदि के प्रतीक बनाने के लिए करता है)। प्रत्येक आइकन एक अक्षर कोड बिंदु से मेल खाता है और होवर पर देखा जा सकता है; पृष्ठ मूल छवि के पिक्सेल को सटीक रूप से फिर से बनाने के लिए CSS sprite का उपयोग करता है।",
+      "材质包查看": "संसाधन पैक देखें",
+      "除版本文件外，其余文件均为一致": "संस्करण फ़ाइलों को छोड़कर सभी फ़ाइलें समान हैं।",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "यहाँ नवीनतम संसाधन पैक की सभी फ़ाइलें दिखाई गई हैं; मूल छवि देखने के लिए छवि पर क्लिक करें और सामग्री देखने के लिए टेक्स्ट फ़ाइल पर क्लिक करें।",
+      "资源包哈希": "संसाधन पैक हैश",
+      "图片": "छवियाँ",
+      "文本文件": "टेक्स्ट फ़ाइलें",
+      "其它文件": "अन्य फ़ाइलें"
     },
     "bn": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API পরিবর্তন মনিটর",
@@ -2130,7 +2200,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript বন্ধ আছে: সময় বেইজিং সময়ের মূল মান হিসেবে দেখানো হচ্ছে।",
       "资源包装饰符号": "রিসোর্স প্যাকের আলংকারিক চিহ্ন",
       "包内字体": "প্যাকের মধ্যের ফন্ট",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "রিসোর্স প্যাকের bitmap ফন্ট থেকে আসা আইকন (SkyBlock এটি দিয়ে বৈশিষ্ট্য, দক্ষতা, দানব, আবহাওয়া ইত্যাদির চিহ্ন আঁকে)। প্রতিটি আইকন একটি অক্ষর কোড পয়েন্টের সাথে মিলে যায়, হোভার করে দেখা যায়; পৃষ্ঠাটি CSS sprite ব্যবহার করে মূল ছবির পিক্সেলগুলো নিখুঁতভাবে পুনরায় তৈরি করে।"
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "রিসোর্স প্যাকের bitmap ফন্ট থেকে আসা আইকন (SkyBlock এটি দিয়ে বৈশিষ্ট্য, দক্ষতা, দানব, আবহাওয়া ইত্যাদির চিহ্ন আঁকে)। প্রতিটি আইকন একটি অক্ষর কোড পয়েন্টের সাথে মিলে যায়, হোভার করে দেখা যায়; পৃষ্ঠাটি CSS sprite ব্যবহার করে মূল ছবির পিক্সেলগুলো নিখুঁতভাবে পুনরায় তৈরি করে।",
+      "材质包查看": "রিসোর্স প্যাক দেখুন",
+      "除版本文件外，其余文件均为一致": "সংস্করণ ফাইল ছাড়া বাকি সব ফাইল একই।",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "এখানে সর্বশেষ রিসোর্স প্যাকের সব ফাইল দেখানো হয়; মূল ছবি দেখতে ছবিতে ক্লিক করুন এবং বিষয়বস্তু দেখতে টেক্সট ফাইলে ক্লিক করুন।",
+      "资源包哈希": "রিসোর্স প্যাক হ্যাশ",
+      "图片": "ছবি",
+      "文本文件": "টেক্সট ফাইল",
+      "其它文件": "অন্যান্য ফাইল"
     },
     "ur": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API تبدیلات مانیٹر",
@@ -2314,7 +2391,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript بند ہے: وقت بیجنگ وقت کی اصل قدر میں دکھایا جاتا ہے۔",
       "资源包装饰符号": "ریسورس پیک سے آئیں سجاوٹی علامتیں",
       "包内字体": "پیک کے اندر فونٹس",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ریسورس پیک کے بٹ میپ فونٹ کے آئیکن (اسکائی بلاک اسے خصوصیات، مہارتوں، راکشسوں، موسم وغیرہ کے نشان بنانے کے لیے استعمال کرتا ہے)۔ ہر آئیکن ایک حرفی کوڈ پوائنٹ سے مطابقت رکھتا ہے اور ہاور پر دیکھا جا سکتا ہے؛ صفحہ اصل تصویر کے پکسلز کو درست طور پر دوبارہ بنانے کے لیے CSS sprite استعمال کرتا ہے۔"
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ریسورس پیک کے بٹ میپ فونٹ کے آئیکن (اسکائی بلاک اسے خصوصیات، مہارتوں، راکشسوں، موسم وغیرہ کے نشان بنانے کے لیے استعمال کرتا ہے)۔ ہر آئیکن ایک حرفی کوڈ پوائنٹ سے مطابقت رکھتا ہے اور ہاور پر دیکھا جا سکتا ہے؛ صفحہ اصل تصویر کے پکسلز کو درست طور پر دوبارہ بنانے کے لیے CSS sprite استعمال کرتا ہے۔",
+      "材质包查看": "ریسورس پیک دیکھیں",
+      "除版本文件外，其余文件均为一致": "ورژن فائلوں کے علاوہ تمام فائلیں یکساں ہیں۔",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "یہاں تازہ ترین ریسورس پیک کی تمام فائلیں دکھائی گئی ہیں؛ اصل تصویر دیکھنے کے لیے تصویر پر اور مواد دیکھنے کے لیے ٹیکسٹ فائل پر کلک کریں۔",
+      "资源包哈希": "ریسورس پیک ہیش",
+      "图片": "تصاویر",
+      "文本文件": "ٹیکسٹ فائلیں",
+      "其它文件": "دیگر فائلیں"
     },
     "ar": {
       "Hypixel SkyBlock API 变更监控台": "مراقب تغييرات Hypixel SkyBlock API",
@@ -2498,7 +2582,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "تم تعطيل JavaScript: تُعرض الأوقات كقيم خام بتوقيت بكين.",
       "资源包装饰符号": "رموز زخرفية من حزمة الموارد",
       "包内字体": "الخطوط داخل الحزمة",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "أيقونات من خط البتات (bitmap) في حزمة الموارد (تستخدمها SkyBlock لرسم رموز السمات والمهارات والوحوش والطقس وما إلى ذلك). كل أيقونة تقابل نقطة شفرة حرفية، ويمكن مشاهدتها عند التحويم؛ تستخدم الصفحة تقنية CSS sprite لاستعادة بكسلات الصورة الأصلية بدقة."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "أيقونات من خط البتات (bitmap) في حزمة الموارد (تستخدمها SkyBlock لرسم رموز السمات والمهارات والوحوش والطقس وما إلى ذلك). كل أيقونة تقابل نقطة شفرة حرفية، ويمكن مشاهدتها عند التحويم؛ تستخدم الصفحة تقنية CSS sprite لاستعادة بكسلات الصورة الأصلية بدقة.",
+      "材质包查看": "عارض حزمة الموارد",
+      "除版本文件外，其余文件均为一致": "جميع الملفات متطابقة باستثناء ملفات الإصدار.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "هنا يتم عرض جميع ملفات أحدث حزمة موارد؛ انقر على الصورة لعرضها بالحجم الأصلي، وانقر على الملف النصي لعرض محتواه.",
+      "资源包哈希": "تجزئة حزمة الموارد",
+      "图片": "الصور",
+      "文本文件": "الملفات النصية",
+      "其它文件": "ملفات أخرى"
     },
     "he": {
       "Hypixel SkyBlock API 变更监控台": "מוניטור שינויים Hypixel SkyBlock API",
@@ -2682,7 +2773,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript מושבת: הזמנים מוצגים כערכים גולמיים בשעון בייג׳ין.",
       "资源包装饰符号": "סמלים דקורטיביים מחבילת המשאבים",
       "包内字体": "גופנים בתוך החבילה",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "אייקונים מגופן הביטמפ בחבילת המשאבים (SkyBlock משתמש בו כדי לצייר סמלים של תכונות, כישורים, מפלצות, מזג אוויר וכו'). כל אייקון מתאים לנקודת קוד של תו וניתן לצפייה בריחוף; הדף משתמש ב-CSS sprite כדי לשחזר במדויק את הפיקסלים של התמונה המקורית."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "אייקונים מגופן הביטמפ בחבילת המשאבים (SkyBlock משתמש בו כדי לצייר סמלים של תכונות, כישורים, מפלצות, מזג אוויר וכו'). כל אייקון מתאים לנקודת קוד של תו וניתן לצפייה בריחוף; הדף משתמש ב-CSS sprite כדי לשחזר במדויק את הפיקסלים של התמונה המקורית.",
+      "材质包查看": "צפייה בחבילת משאבים",
+      "除版本文件外，其余文件均为一致": "כל הקבצים זהים למעט קבצי הגרסה.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "כאן מוצגים כל קבצי חבילת המשאבים העדכנית ביותר; לחצו על תמונה כדי לראות את המקור, ועל קובץ טקסט כדי לראות את תוכנו.",
+      "资源包哈希": "האש של חבילת המשאבים",
+      "图片": "תמונות",
+      "文本文件": "קבצי טקסט",
+      "其它文件": "קבצים אחרים"
     },
     "fa": {
       "Hypixel SkyBlock API 变更监控台": "پایش تغییرات Hypixel SkyBlock API",
@@ -2866,7 +2964,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript غیرفعال است: زمان‌ها به‌صورت مقدار خام وقت پکن نمایش داده می‌شوند.",
       "资源包装饰符号": "نمادهای تزئینی از بسته منابع",
       "包内字体": "فونت‌های داخل بسته",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "آیکونهایی از فونت بیت مپ بسته منابع (اسکای بلاک از آن برای ترسیم نمادهای ویژگیها، مهارتها، هیولاها، آب و هوا و غیره استفاده میکند). هر آیکون متناظر با یک نقطه کد کاراکتر است و با نگه داشتن ماوس قابل مشاهده است؛ صفحه از CSS sprite برای بازتولید دقیق پیکسلهای تصویر اصلی استفاده میکند."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "آیکونهایی از فونت بیت مپ بسته منابع (اسکای بلاک از آن برای ترسیم نمادهای ویژگیها، مهارتها، هیولاها، آب و هوا و غیره استفاده میکند). هر آیکون متناظر با یک نقطه کد کاراکتر است و با نگه داشتن ماوس قابل مشاهده است؛ صفحه از CSS sprite برای بازتولید دقیق پیکسلهای تصویر اصلی استفاده میکند.",
+      "材质包查看": "مشاهده resource pack",
+      "除版本文件外，其余文件均为一致": "همه فایلها به جز فایلهای نسخه یکسان هستند.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "در اینجا تمام فایلهای آخرین resource pack نمایش داده میشوند؛ برای دیدن اصل تصویر روی آن کلیک کنید و برای دیدن محتویات فایل متنی روی آن کلیک کنید.",
+      "资源包哈希": "هش resource pack",
+      "图片": "تصاویر",
+      "文本文件": "فایلهای متنی",
+      "其它文件": "سایر فایلها"
     },
     "tr": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API Değişiklik İzleyicisi",
@@ -3050,7 +3155,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript kapalı: saat, Pekin saatinin özgün değeriyle gösteriliyor.",
       "资源包装饰符号": "Kaynak paketinden dekoratif semboller",
       "包内字体": "Paketin içindeki yazı tipleri",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Kaynak paketinin bitmap yazı tipindeki simgeler (SkyBlock bunu özellikler, yetenekler, canavarlar, hava durumu vb. sembollerini çizmek için kullanır). Her simge bir karakter kod noktasına karşılık gelir ve fare üzerine gelindiğinde görüntülenir; sayfa, orijinal görüntünün piksellerini CSS sprite ile tam olarak yeniden oluşturur."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Kaynak paketinin bitmap yazı tipindeki simgeler (SkyBlock bunu özellikler, yetenekler, canavarlar, hava durumu vb. sembollerini çizmek için kullanır). Her simge bir karakter kod noktasına karşılık gelir ve fare üzerine gelindiğinde görüntülenir; sayfa, orijinal görüntünün piksellerini CSS sprite ile tam olarak yeniden oluşturur.",
+      "材质包查看": "Kaynak paketi görüntüleyici",
+      "除版本文件外，其余文件均为一致": "Sürüm dosyaları dışında tüm dosyalar aynıdır.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Burada en son kaynak paketinin tüm dosyaları gösterilir; orijinali görmek için bir görsele, içeriğini görmek için bir metin dosyasına tıklayın.",
+      "资源包哈希": "Kaynak paketi karması",
+      "图片": "Görseller",
+      "文本文件": "Metin dosyaları",
+      "其它文件": "Diğer dosyalar"
     },
     "fr": {
       "Hypixel SkyBlock API 变更监控台": "Moniteur de changements Hypixel SkyBlock API",
@@ -3234,7 +3346,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript est désactivé : les heures s'affichent sous forme de valeurs brutes en heure de Pékin.",
       "资源包装饰符号": "Symboles décoratifs du pack de ressources",
       "包内字体": "Polices contenues dans le pack",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Icônes issues de la police bitmap du pack de ressources (SkyBlock l'utilise pour dessiner les symboles des attributs, compétences, monstres, météo, etc.). Chaque icône correspond à un point de code de caractère et s'affiche au survol ; la page utilise des sprites CSS pour reproduire fidèlement les pixels de l'image d'origine."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Icônes issues de la police bitmap du pack de ressources (SkyBlock l'utilise pour dessiner les symboles des attributs, compétences, monstres, météo, etc.). Chaque icône correspond à un point de code de caractère et s'affiche au survol ; la page utilise des sprites CSS pour reproduire fidèlement les pixels de l'image d'origine.",
+      "材质包查看": "Visualiseur de packs de ressources",
+      "除版本文件外，其余文件均为一致": "Tous les fichiers sont identiques, à l'exception des fichiers de version.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Tous les fichiers du dernier pack de ressources sont affichés ici ; cliquez sur une image pour voir l'original ou sur un fichier texte pour en voir le contenu.",
+      "资源包哈希": "Hash du pack de ressources",
+      "图片": "Images",
+      "文本文件": "Fichiers texte",
+      "其它文件": "Autres fichiers"
     },
     "de": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API Änderungsmonitor",
@@ -3418,7 +3537,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ist deaktiviert: Zeiten werden als Rohwerte in Pekinger Zeit angezeigt.",
       "资源包装饰符号": "Dekorative Symbole aus dem Ressourcenpaket",
       "包内字体": "Schriftarten im Paket",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Symbole aus der Bitmap-Schrift des Ressourcenpakets (SkyBlock nutzt sie zum Zeichnen von Symbolen für Werte, Fähigkeiten, Monster, Wetter usw.). Jedes Symbol entspricht einem Zeichen-Codepoint und lässt sich per Hover anzeigen; die Seite nutzt CSS-Sprites, um die Pixel des Originalbildes exakt wiederherzustellen."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Symbole aus der Bitmap-Schrift des Ressourcenpakets (SkyBlock nutzt sie zum Zeichnen von Symbolen für Werte, Fähigkeiten, Monster, Wetter usw.). Jedes Symbol entspricht einem Zeichen-Codepoint und lässt sich per Hover anzeigen; die Seite nutzt CSS-Sprites, um die Pixel des Originalbildes exakt wiederherzustellen.",
+      "材质包查看": "Ressourcenpaket ansehen",
+      "除版本文件外，其余文件均为一致": "Alle Dateien außer den Versionsdateien sind identisch.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Hier werden alle Dateien des neuesten Ressourcenpakets angezeigt; klicken Sie auf ein Bild, um das Original zu sehen, oder auf eine Textdatei, um deren Inhalt zu sehen.",
+      "资源包哈希": "Ressourcenpaket-Hash",
+      "图片": "Bilder",
+      "文本文件": "Textdateien",
+      "其它文件": "Sonstige Dateien"
     },
     "es": {
       "Hypixel SkyBlock API 变更监控台": "Monitor de cambios de Hypixel SkyBlock API",
@@ -3602,7 +3728,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript está desactivado: las horas se muestran como valores sin procesar de la hora de Pekín.",
       "资源包装饰符号": "Símbolos decorativos del paquete de recursos",
       "包内字体": "Fuentes dentro del paquete",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Iconos de la fuente bitmap del paquete de recursos (SkyBlock la usa para dibujar símbolos de atributos, habilidades, monstruos, clima, etc.). Cada icono corresponde a un punto de código de carácter y se puede ver al pasar el cursor; la página usa CSS sprite para reproducir con exactitud los píxeles de la imagen original."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Iconos de la fuente bitmap del paquete de recursos (SkyBlock la usa para dibujar símbolos de atributos, habilidades, monstruos, clima, etc.). Cada icono corresponde a un punto de código de carácter y se puede ver al pasar el cursor; la página usa CSS sprite para reproducir con exactitud los píxeles de la imagen original.",
+      "材质包查看": "Visor de paquetes de recursos",
+      "除版本文件外，其余文件均为一致": "Todos los archivos son idénticos excepto los archivos de versión.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Aquí se muestran todos los archivos del último paquete de recursos; haz clic en una imagen para ver el original o en un archivo de texto para ver su contenido.",
+      "资源包哈希": "Hash del paquete de recursos",
+      "图片": "Imágenes",
+      "文本文件": "Archivos de texto",
+      "其它文件": "Otros archivos"
     },
     "it": {
       "Hypixel SkyBlock API 变更监控台": "Monitor delle modifiche Hypixel SkyBlock API",
@@ -3786,7 +3919,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript è disattivato: gli orari sono mostrati come valori grezzi dell'ora di Pechino.",
       "资源包装饰符号": "Simboli decorativi dal pacchetto di risorse",
       "包内字体": "Font contenuti nel pacchetto",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Icone dal font bitmap del pacchetto di risorse (SkyBlock lo usa per disegnare i simboli di attributi, abilità, mostri, meteo, ecc.). Ogni icona corrisponde a un punto di codice del carattere ed è visibile al passaggio del mouse; la pagina usa gli sprite CSS per riprodurre fedelmente i pixel dell'immagine originale."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Icone dal font bitmap del pacchetto di risorse (SkyBlock lo usa per disegnare i simboli di attributi, abilità, mostri, meteo, ecc.). Ogni icona corrisponde a un punto di codice del carattere ed è visibile al passaggio del mouse; la pagina usa gli sprite CSS per riprodurre fedelmente i pixel dell'immagine originale.",
+      "材质包查看": "Visualizzatore del pacchetto di risorse",
+      "除版本文件外，其余文件均为一致": "Tutti i file sono identici tranne i file di versione.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Qui sono mostrati tutti i file del pacchetto di risorse più recente; fai clic su un'immagine per vedere l'originale o su un file di testo per vederne il contenuto.",
+      "资源包哈希": "Hash del pacchetto di risorse",
+      "图片": "Immagini",
+      "文本文件": "File di testo",
+      "其它文件": "Altri file"
     },
     "pt": {
       "Hypixel SkyBlock API 变更监控台": "Monitor de alterações da Hypixel SkyBlock API",
@@ -3970,7 +4110,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "O JavaScript está desativado: as horas são apresentadas com o valor original de hora de Pequim.",
       "资源包装饰符号": "Símbolos decorativos do pacote de recursos",
       "包内字体": "Fontes dentro do pacote",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ícones da fonte bitmap do pacote de recursos (o SkyBlock a usa para desenhar símbolos de atributos, habilidades, monstros, clima, etc.). Cada ícone corresponde a um ponto de código de caractere e pode ser visto ao passar o mouse; a página usa CSS sprite para reproduzir com exatidão os pixels da imagem original."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ícones da fonte bitmap do pacote de recursos (o SkyBlock a usa para desenhar símbolos de atributos, habilidades, monstros, clima, etc.). Cada ícone corresponde a um ponto de código de caractere e pode ser visto ao passar o mouse; a página usa CSS sprite para reproduzir com exatidão os pixels da imagem original.",
+      "材质包查看": "Visualizador de pacotes de recursos",
+      "除版本文件外，其余文件均为一致": "Todos os arquivos são idênticos, exceto os arquivos de versão.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Aqui são exibidos todos os arquivos do pacote de recursos mais recente; clique em uma imagem para ver o original ou em um arquivo de texto para ver seu conteúdo.",
+      "资源包哈希": "Hash do pacote de recursos",
+      "图片": "Imagens",
+      "文本文件": "Arquivos de texto",
+      "其它文件": "Outros arquivos"
     },
     "nl": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API-wijzigingsmonitor",
@@ -4154,7 +4301,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript staat uit: tijden worden weergegeven als de oorspronkelijke Peking-tijd.",
       "资源包装饰符号": "Decoratieve symbolen uit het resourcepakket",
       "包内字体": "Lettertypen in het pakket",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Iconen uit het bitmap-lettertype van het resourcepakket (SkyBlock gebruikt het om symbolen voor statistieken, vaardigheden, monsters, weer enz. te tekenen). Elk icoon komt overeen met één tekencodepunt en is zichtbaar bij hoveren; de pagina gebruikt CSS-sprites om de pixels van de originele afbeelding exact te reproduceren."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Iconen uit het bitmap-lettertype van het resourcepakket (SkyBlock gebruikt het om symbolen voor statistieken, vaardigheden, monsters, weer enz. te tekenen). Elk icoon komt overeen met één tekencodepunt en is zichtbaar bij hoveren; de pagina gebruikt CSS-sprites om de pixels van de originele afbeelding exact te reproduceren.",
+      "材质包查看": "Resourcepakket bekijken",
+      "除版本文件外，其余文件均为一致": "Alle bestanden zijn identiek, behalve de versiebestanden.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Hier worden alle bestanden van het nieuwste resourcepakket weergegeven; klik op een afbeelding om het origineel te zien of op een tekstbestand om de inhoud te zien.",
+      "资源包哈希": "Hash van resourcepakket",
+      "图片": "Afbeeldingen",
+      "文本文件": "Tekstbestanden",
+      "其它文件": "Andere bestanden"
     },
     "ru": {
       "Hypixel SkyBlock API 变更监控台": "Монитор изменений Hypixel SkyBlock API",
@@ -4338,7 +4492,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript отключён: время отображается в исходном значении пекинского времени.",
       "资源包装饰符号": "Декоративные символы из набора ресурсов",
       "包内字体": "Шрифты внутри пака",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Иконки из bitmap-шрифта набора ресурсов (SkyBlock использует его для рисования символов характеристик, навыков, монстров, погоды и т. д.). Каждая иконка соответствует одной кодовой точке символа и отображается при наведении курсора; страница использует CSS-спрайты для точного восстановления пикселей исходного изображения."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Иконки из bitmap-шрифта набора ресурсов (SkyBlock использует его для рисования символов характеристик, навыков, монстров, погоды и т. д.). Каждая иконка соответствует одной кодовой точке символа и отображается при наведении курсора; страница использует CSS-спрайты для точного восстановления пикселей исходного изображения.",
+      "材质包查看": "Просмотр набора ресурсов",
+      "除版本文件外，其余文件均为一致": "Все файлы идентичны, кроме файлов версии.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Здесь показаны все файлы последнего набора ресурсов; нажмите на изображение, чтобы увидеть оригинал, или на текстовый файл, чтобы увидеть его содержимое.",
+      "资源包哈希": "Хеш набора ресурсов",
+      "图片": "Изображения",
+      "文本文件": "Текстовые файлы",
+      "其它文件": "Другие файлы"
     },
     "uk": {
       "Hypixel SkyBlock API 变更监控台": "Монітор змін Hypixel SkyBlock API",
@@ -4522,7 +4683,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript вимкнено: час показується як початкове значення пекінського часу.",
       "资源包装饰符号": "Декоративні символи з пакета ресурсів",
       "包内字体": "Шрифти всередині пака",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Іконки з bitmap-шрифту пакета ресурсів (SkyBlock використовує його для малювання символів характеристик, навичок, монстрів, погоди тощо). Кожна іконка відповідає одній кодовій точці символа і відображається при наведенні курсора; сторінка використовує CSS-спрайт для точного відтворення пікселів вихідного зображення."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Іконки з bitmap-шрифту пакета ресурсів (SkyBlock використовує його для малювання символів характеристик, навичок, монстрів, погоди тощо). Кожна іконка відповідає одній кодовій точці символа і відображається при наведенні курсора; сторінка використовує CSS-спрайт для точного відтворення пікселів вихідного зображення.",
+      "材质包查看": "Перегляд пакета ресурсів",
+      "除版本文件外，其余文件均为一致": "Усі файли однакові, крім файлів версії.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Тут показано всі файли останнього пакета ресурсів; натисніть на зображення, щоб побачити оригінал, або на текстовий файл, щоб побачити його вміст.",
+      "资源包哈希": "Хеш пакета ресурсів",
+      "图片": "Зображення",
+      "文本文件": "Текстові файли",
+      "其它文件": "Інші файли"
     },
     "pl": {
       "Hypixel SkyBlock API 变更监控台": "Monitor zmian Hypixel SkyBlock API",
@@ -4706,7 +4874,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript jest wyłączony: czas jest pokazywany jako pierwotna wartość czasu pekińskiego.",
       "资源包装饰符号": "Ozdobne symbole z paczki zasobów",
       "包内字体": "Fonty w paczce",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikony z bitmapowego fontu w paczce zasobów (SkyBlock używa go do rysowania symbolów atrybutów, umiejętności, potworów, pogody itp.). Każda ikona odpowiada jednemu punktowi kodu znaku i można ją zobaczyć po najechaniu myszą; strona używa CSS sprite, aby wiernie odtworzyć piksele oryginalnego obrazu."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikony z bitmapowego fontu w paczce zasobów (SkyBlock używa go do rysowania symbolów atrybutów, umiejętności, potworów, pogody itp.). Każda ikona odpowiada jednemu punktowi kodu znaku i można ją zobaczyć po najechaniu myszą; strona używa CSS sprite, aby wiernie odtworzyć piksele oryginalnego obrazu.",
+      "材质包查看": "Podgląd paczki zasobów",
+      "除版本文件外，其余文件均为一致": "Wszystkie pliki są identyczne z wyjątkiem plików wersji.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Tutaj wyświetlane są wszystkie pliki najnowszej paczki zasobów; kliknij obraz, aby zobaczyć oryginał, lub plik tekstowy, aby zobaczyć jego zawartość.",
+      "资源包哈希": "Hash paczki zasobów",
+      "图片": "Obrazy",
+      "文本文件": "Pliki tekstowe",
+      "其它文件": "Pozostałe pliki"
     },
     "cs": {
       "Hypixel SkyBlock API 变更监控台": "Monitor změn Hypixel SkyBlock API",
@@ -4890,7 +5065,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript je vypnutý: časy se zobrazují jako surové hodnoty pekingského času.",
       "资源包装饰符号": "Ozdobné symboly z balíčku zdrojů",
       "包内字体": "Fonty v balíčku",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikony z bitmapového fontu v balíčku zdrojů (SkyBlock jej používá k vykreslování symbolů vlastností, dovedností, příšer, počasí atd.). Každá ikona odpovídá jednomu kódovému bodu znaku a zobrazí se po najetí myší; stránka pomocí CSS sprite věrně obnovuje pixely původního obrázku."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikony z bitmapového fontu v balíčku zdrojů (SkyBlock jej používá k vykreslování symbolů vlastností, dovedností, příšer, počasí atd.). Každá ikona odpovídá jednomu kódovému bodu znaku a zobrazí se po najetí myší; stránka pomocí CSS sprite věrně obnovuje pixely původního obrázku.",
+      "材质包查看": "Zobrazení balíčku zdrojů",
+      "除版本文件外，其余文件均为一致": "Všechny soubory kromě souborů verze jsou stejné.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Zde jsou zobrazeny všechny soubory nejnovějšího balíčku zdrojů; kliknutím na obrázek zobrazíte originál, kliknutím na textový soubor zobrazíte jeho obsah.",
+      "资源包哈希": "Hash balíčku zdrojů",
+      "图片": "Obrázky",
+      "文本文件": "Textové soubory",
+      "其它文件": "Ostatní soubory"
     },
     "hu": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API változásfigyelő",
@@ -5074,7 +5256,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "A JavaScript ki van kapcsolva: az időpontok nyers pekingi időként jelennek meg.",
       "资源包装饰符号": "Dekorációs szimbólumok az erőforrás-csomagból",
       "包内字体": "Betűkészletek a csomagban",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Az erőforrás-csomag bitmap betűkészletéből származó ikonok (a SkyBlock ezeket használja a tulajdonságok, képességek, szörnyek, időjárás stb. szimbólumainak rajzolására). Minden ikon egy karakterkód-pontnak felel meg, és az egér fölé húzva megtekinthető; az oldal CSS sprite-tal pontosan visszaállítja az eredeti kép pixeleit."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Az erőforrás-csomag bitmap betűkészletéből származó ikonok (a SkyBlock ezeket használja a tulajdonságok, képességek, szörnyek, időjárás stb. szimbólumainak rajzolására). Minden ikon egy karakterkód-pontnak felel meg, és az egér fölé húzva megtekinthető; az oldal CSS sprite-tal pontosan visszaállítja az eredeti kép pixeleit.",
+      "材质包查看": "Erőforrás-csomag megtekintése",
+      "除版本文件外，其余文件均为一致": "A verziófájlokat leszámítva minden fájl azonos.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Itt látható a legfrissebb erőforrás-csomag összes fájlja; az eredeti kép megtekintéséhez kattintson a képre, a tartalom megtekintéséhez pedig a szöveges fájlra.",
+      "资源包哈希": "Erőforrás-csomag hash",
+      "图片": "Képek",
+      "文本文件": "Szöveges fájlok",
+      "其它文件": "Egyéb fájlok"
     },
     "ro": {
       "Hypixel SkyBlock API 变更监控台": "Monitor de modificări Hypixel SkyBlock API",
@@ -5258,7 +5447,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript este dezactivat: orele sunt afișate cu valoarea originală a orei Beijing.",
       "资源包装饰符号": "Simboluri decorative din pachetul de resurse",
       "包内字体": "Fonturi în pachet",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Icoane din fontul bitmap al pachetului de resurse (SkyBlock îl folosește pentru a desena simboluri pentru atribute, abilități, monștri, vreme etc.). Fiecare icoană corespunde unui punct de cod de caracter și poate fi văzută la trecerea cursorului; pagina folosește CSS sprite pentru a reproduce exact pixelii imaginii originale."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Icoane din fontul bitmap al pachetului de resurse (SkyBlock îl folosește pentru a desena simboluri pentru atribute, abilități, monștri, vreme etc.). Fiecare icoană corespunde unui punct de cod de caracter și poate fi văzută la trecerea cursorului; pagina folosește CSS sprite pentru a reproduce exact pixelii imaginii originale.",
+      "材质包查看": "Vizualizator de pachete de resurse",
+      "除版本文件外，其余文件均为一致": "Toate fișierele sunt identice, cu excepția fișierelor de versiune.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Aici sunt afișate toate fișierele din cel mai recent pachet de resurse; faceți clic pe o imagine pentru a vedea originalul sau pe un fișier text pentru a-i vedea conținutul.",
+      "资源包哈希": "Hash al pachetului de resurse",
+      "图片": "Imagini",
+      "文本文件": "Fișiere text",
+      "其它文件": "Alte fișiere"
     },
     "el": {
       "Hypixel SkyBlock API 变更监控台": "Εποπτικός οθόνη αλλαγών Hypixel SkyBlock API",
@@ -5442,7 +5638,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "Η JavaScript είναι απενεργοποιημένη: οι ώρες εμφανίζονται ως ακατέργαστες τιμές ώρας Πεκίνου.",
       "资源包装饰符号": "Διακοσμητικά σύμβολα από το πακέτο πόρων",
       "包内字体": "Γραμματοσειρές μέσα στο πακέτο",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Εικονίδια από τη bitmap γραμματοσειρά του πακέτου πόρων (το SkyBlock τη χρησιμοποιεί για να σχεδιάζει σύμβολα για στατιστικά, δεξιότητες, τέρατα, καιρό κ.λπ.). Κάθε εικονίδιο αντιστοιχεί σε ένα σημείο κωδικού χαρακτήρα και φαίνεται κατά το hover· η σελίδα χρησιμοποιεί CSS sprite για να αναπαράγει με ακρίβεια τα pixel της αρχικής εικόνας."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Εικονίδια από τη bitmap γραμματοσειρά του πακέτου πόρων (το SkyBlock τη χρησιμοποιεί για να σχεδιάζει σύμβολα για στατιστικά, δεξιότητες, τέρατα, καιρό κ.λπ.). Κάθε εικονίδιο αντιστοιχεί σε ένα σημείο κωδικού χαρακτήρα και φαίνεται κατά το hover· η σελίδα χρησιμοποιεί CSS sprite για να αναπαράγει με ακρίβεια τα pixel της αρχικής εικόνας.",
+      "材质包查看": "Προβολή πακέτου πόρων",
+      "除版本文件外，其余文件均为一致": "Όλα τα αρχεία είναι ίδια εκτός από τα αρχεία έκδοσης.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Εδώ εμφανίζονται όλα τα αρχεία του τελευταίου πακέτου πόρων· κάντε κλικ σε μια εικόνα για να δείτε το πρωτότυπο και σε ένα αρχείο κειμένου για να δείτε το περιεχόμενό του.",
+      "资源包哈希": "Hash πακέτου πόρων",
+      "图片": "Εικόνες",
+      "文本文件": "Αρχεία κειμένου",
+      "其它文件": "Άλλα αρχεία"
     },
     "sv": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API-ändringsövervakare",
@@ -5626,7 +5829,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript är avstängt: tider visas som det ursprungliga Peking-tidsvärdet.",
       "资源包装饰符号": "Dekorativa symboler från resurspaketet",
       "包内字体": "Typsnitt i paketet",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikoner från resurspaketets bitmap-typsnitt (SkyBlock använder det för att rita symboler för egenskaper, färdigheter, monster, väder etc.). Varje ikon motsvarar en teckenkodpunkt och kan ses vid hover; sidan använder CSS-sprites för att exakt återge pixelerna i originalbilden."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikoner från resurspaketets bitmap-typsnitt (SkyBlock använder det för att rita symboler för egenskaper, färdigheter, monster, väder etc.). Varje ikon motsvarar en teckenkodpunkt och kan ses vid hover; sidan använder CSS-sprites för att exakt återge pixelerna i originalbilden.",
+      "材质包查看": "Visa resurspaket",
+      "除版本文件外，其余文件均为一致": "Alla filer är identiska förutom versionsfilerna.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Här visas alla filer i det senaste resurspaketet; klicka på en bild för att se originalet eller på en textfil för att se innehållet.",
+      "资源包哈希": "Hash för resurspaket",
+      "图片": "Bilder",
+      "文本文件": "Textfiler",
+      "其它文件": "Övriga filer"
     },
     "no": {
       "Hypixel SkyBlock API 变更监控台": "Overvåking av Hypixel SkyBlock API-endringer",
@@ -5810,7 +6020,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript er avslått: tid vises som den opprinnelige Beijing-tiden.",
       "资源包装饰符号": "Dekorative symboler fra ressurspakken",
       "包内字体": "Skrifter i pakken",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikoner fra bitmap-skriften i ressurspakken (SkyBlock bruker den til å tegne symboler for egenskaper, ferdigheter, monstre, vær osv.). Hvert ikon tilsvarer ett tegnkodepunkt og vises ved hover; siden bruker CSS-sprites for å gjengi pikslene i originalbildet nøyaktig."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikoner fra bitmap-skriften i ressurspakken (SkyBlock bruker den til å tegne symboler for egenskaper, ferdigheter, monstre, vær osv.). Hvert ikon tilsvarer ett tegnkodepunkt og vises ved hover; siden bruker CSS-sprites for å gjengi pikslene i originalbildet nøyaktig.",
+      "材质包查看": "Vis ressurspakker",
+      "除版本文件外，其余文件均为一致": "Alle filer er identiske bortsett fra versjonsfilene.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Her vises alle filene i den nyeste ressurspakken; klikk på et bilde for å se originalen eller på en tekstfil for å se innholdet.",
+      "资源包哈希": "Hash for ressurspakken",
+      "图片": "Bilder",
+      "文本文件": "Tekstfiler",
+      "其它文件": "Andre filer"
     },
     "da": {
       "Hypixel SkyBlock API 变更监控台": "Overvågning af Hypixel SkyBlock API-ændringer",
@@ -5994,7 +6211,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript er slået fra: tider vises som råværdier i Beijing-tid.",
       "资源包装饰符号": "Dekorative symboler fra ressourcepakken",
       "包内字体": "Skrifttyper i pakken",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikoner fra ressourcepakkens bitmap-skrifttype (SkyBlock bruger den til at tegne symboler for egenskaber, færdigheder, monstre, vejr osv.). Hvert ikon svarer til et tegnkodepunkt og kan ses ved hover; siden bruger CSS-sprites til at gengive pikslerne i det originale billede præcist."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikoner fra ressourcepakkens bitmap-skrifttype (SkyBlock bruger den til at tegne symboler for egenskaber, færdigheder, monstre, vejr osv.). Hvert ikon svarer til et tegnkodepunkt og kan ses ved hover; siden bruger CSS-sprites til at gengive pikslerne i det originale billede præcist.",
+      "材质包查看": "Vis ressourcepakke",
+      "除版本文件外，其余文件均为一致": "Alle filer er identiske bortset fra versionsfilerne.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Her vises alle filer i den seneste ressourcepakke; klik på et billede for at se originalen eller på en tekstfil for at se indholdet.",
+      "资源包哈希": "Hash af ressourcepakken",
+      "图片": "Billeder",
+      "文本文件": "Tekstfiler",
+      "其它文件": "Andre filer"
     },
     "fi": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API -muutosten seuranta",
@@ -6178,7 +6402,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript on pois käytöstä: ajat näytetään Pekingin ajan raaka-arvoina.",
       "资源包装饰符号": "Koristeelliset symbolit resurssipaketista",
       "包内字体": "Paketin fontit",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikonit resurssipaketin bitmap-fontista (SkyBlock käyttää sitä ominaisuuksien, taitojen, hirviöiden, sään ym. symbolien piirtämiseen). Jokainen ikoni vastaa yhtä merkkikoodipistettä ja näkyy hiiren osoittaessa; sivu käyttää CSS-spriteä alkuperäisen kuvan pikselien tarkkaan toistamiseen."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikonit resurssipaketin bitmap-fontista (SkyBlock käyttää sitä ominaisuuksien, taitojen, hirviöiden, sään ym. symbolien piirtämiseen). Jokainen ikoni vastaa yhtä merkkikoodipistettä ja näkyy hiiren osoittaessa; sivu käyttää CSS-spriteä alkuperäisen kuvan pikselien tarkkaan toistamiseen.",
+      "材质包查看": "Resurssipaketin katselu",
+      "除版本文件外，其余文件均为一致": "Kaikki tiedostot ovat samoja lukuun ottamatta versiotiedostoja.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Tässä näytetään kaikki viimeisimmän resurssipaketin tiedostot; napsauta kuvaa nähdäksesi alkuperäisen tai tekstitiedostoa nähdäksesi sen sisällön.",
+      "资源包哈希": "Resurssipaketin hash",
+      "图片": "Kuvat",
+      "文本文件": "Tekstitiedostot",
+      "其它文件": "Muut tiedostot"
     },
     "is": {
       "Hypixel SkyBlock API 变更监控台": "Vöktun á breytingum í Hypixel SkyBlock API",
@@ -6362,7 +6593,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript er slökkt: tímar birtast sem hrá gildi að Peking-tíma.",
       "资源包装饰符号": "Skrautleg tákn úr auðlindapakkanum",
       "包内字体": "Leturgerðir í pakkanum",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Tákn úr bitmap-letturgerð auðlindapakkans (SkyBlock notar hana til að teikna tákn fyrir eiginleika, færni, skrímsli, veður o.s.frv.). Hvert tákn svarar til eins stafkóðapunkts og sést þegar músin er yfir því; síðan notar CSS-sprite til að endurskapa pixla upprunalegu myndarinnar nákvæmlega."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Tákn úr bitmap-letturgerð auðlindapakkans (SkyBlock notar hana til að teikna tákn fyrir eiginleika, færni, skrímsli, veður o.s.frv.). Hvert tákn svarar til eins stafkóðapunkts og sést þegar músin er yfir því; síðan notar CSS-sprite til að endurskapa pixla upprunalegu myndarinnar nákvæmlega.",
+      "材质包查看": "Skoða auðlindapakka",
+      "除版本文件外，其余文件均为一致": "Allar skrár eru eins, nema útgáfuskrárnar.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Hér eru allar skrár síðasta auðlindapakka sýndar; smelltu á mynd til að sjá upprunalegu myndina eða á textaskrá til að sjá innihaldið.",
+      "资源包哈希": "Hash auðlindapakka",
+      "图片": "Myndir",
+      "文本文件": "Textaskrár",
+      "其它文件": "Aðrar skrár"
     },
     "fy": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API-wizigingsmonitor",
@@ -6546,7 +6784,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript is út: tiden wurde as rûwe Pekingtiid werjûn.",
       "资源包装饰符号": "Dekorative symboalen út it resourcepak",
       "包内字体": "Lettertypen yn it pak",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikoanen út it bitmap-lettertype fan it resourcepak (SkyBlock brûkt it om symbolen foar eigenskippen, feardichheden, meunsters, waar ensfh. te tekenjen). Elke ikoan komt oerien mei ien tekenkoadepunt en is te sjen by hoverjen; de side brûkt CSS-sprites om de piksels fan 'e oarspronklike ôfbylding krekt te reprodusearjen."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikoanen út it bitmap-lettertype fan it resourcepak (SkyBlock brûkt it om symbolen foar eigenskippen, feardichheden, meunsters, waar ensfh. te tekenjen). Elke ikoan komt oerien mei ien tekenkoadepunt en is te sjen by hoverjen; de side brûkt CSS-sprites om de piksels fan 'e oarspronklike ôfbylding krekt te reprodusearjen.",
+      "材质包查看": "Resourcepak besjen",
+      "除版本文件外，其余文件均为一致": "Alle bestannen bin itselde útsein de ferzjebestannen.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Hjir wurde alle bestannen fan it lêste resourcepak toand; klik op in ôfbylding om it orizjineel te sjen of op in tekstbestân om de ynhâld te sjen.",
+      "资源包哈希": "Hash fan resourcepak",
+      "图片": "Ôfbyldings",
+      "文本文件": "Tekstbestannen",
+      "其它文件": "Oare bestannen"
     },
     "lb": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API-Ännerungsmonitor",
@@ -6730,7 +6975,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ass aus: d'Zäit gëtt als Originalwäert vun der Peking-Zäit ugewisen.",
       "资源包装饰符号": "Dekorativ Symboler aus dem Ressourcepaketen",
       "包内字体": "Schrëften am Pak",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikonen aus der Bitmap-Schrëft vum Ressourcepaketen (SkyBlock benotzt se fir Symboler fir Eegeschaften, Fäegkeeten, Monstere, Wieder asw. ze zeechnen). All Ikon entsprécht engem Zeechencodepunkt a ka beim Hover gewise ginn; d'Säit benotzt CSS-Sprites fir d'Pixel vum Originalbild genee ze reproduzéieren."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikonen aus der Bitmap-Schrëft vum Ressourcepaketen (SkyBlock benotzt se fir Symboler fir Eegeschaften, Fäegkeeten, Monstere, Wieder asw. ze zeechnen). All Ikon entsprécht engem Zeechencodepunkt a ka beim Hover gewise ginn; d'Säit benotzt CSS-Sprites fir d'Pixel vum Originalbild genee ze reproduzéieren.",
+      "材质包查看": "Ressourcepaketen ukucken",
+      "除版本文件外，其余文件均为一致": "All Dateie sinn identesch ausser de Versiounsdateien.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Hei ginn all Dateie vum leschte Ressourcepak gewisen; klickt op e Bild fir d'Original ze gesinn oder op eng Textdatei fir hiren Inhalt ze gesinn.",
+      "资源包哈希": "Hash vum Ressourcepak",
+      "图片": "Biller",
+      "文本文件": "Textdateien",
+      "其它文件": "Ander Dateien"
     },
     "af": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API-veranderingsmonitor",
@@ -6914,7 +7166,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript is afgeskakel: tye word as rou Beijing-tyd gewys.",
       "资源包装饰符号": "Dekoratiewe simbole uit die hulpbronpakket",
       "包内字体": "Fonts in die pakket",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikone uit die bitmap-font van die hulpbronpakket (SkyBlock gebruik dit om simbole vir eienskappe, vaardighede, monsters, weer, ens. te teken). Elke ikoon stem ooreen met een karakterkodepunt en kan by swewing gesien word; die bladsy gebruik CSS-sprites om die pixels van die oorspronklike beeld presies te herskep."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikone uit die bitmap-font van die hulpbronpakket (SkyBlock gebruik dit om simbole vir eienskappe, vaardighede, monsters, weer, ens. te teken). Elke ikoon stem ooreen met een karakterkodepunt en kan by swewing gesien word; die bladsy gebruik CSS-sprites om die pixels van die oorspronklike beeld presies te herskep.",
+      "材质包查看": "Hulpbronpakket kyk",
+      "除版本文件外，其余文件均为一致": "Alle lêers is identies behalwe weergawelêers.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Hier word alle lêers van die nuutste hulpbronpakket gewys; klik op 'n prent om die oorspronklike te sien of op 'n tekslêer om die inhoud te sien.",
+      "资源包哈希": "Hash van hulpbronpakket",
+      "图片": "Prente",
+      "文本文件": "Tekslêers",
+      "其它文件": "Ander lêers"
     },
     "et": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API muudatuste monitor",
@@ -7098,7 +7357,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript on välja lülitatud: ajad kuvatakse Pekingi aja toorväärtustena.",
       "资源包装饰符号": "Dekoratiivsümbolid ressursipakist",
       "包内字体": "Fondid pakis",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikoonid ressursipaki bitmap-fondist (SkyBlock kasutab seda omaduste, oskuste, koletiste, ilma jms sümbolite joonistamiseks). Iga ikoon vastab ühele märgikoodipunktile ja on nähtav hiirele osutamisel; leht kasutab CSS-sprite'i, et täpselt taastada originaalpildi pikslid."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikoonid ressursipaki bitmap-fondist (SkyBlock kasutab seda omaduste, oskuste, koletiste, ilma jms sümbolite joonistamiseks). Iga ikoon vastab ühele märgikoodipunktile ja on nähtav hiirele osutamisel; leht kasutab CSS-sprite'i, et täpselt taastada originaalpildi pikslid.",
+      "材质包查看": "Ressursipaki vaatamine",
+      "除版本文件外，其余文件均为一致": "Kõik failid on identsed, välja arvatud versioonifailid.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Siin kuvatakse kõik viimase ressursipaki failid; klõpsake pildil, et näha originaali, või tekstifailil, et näha selle sisu.",
+      "资源包哈希": "Ressursipaki hash",
+      "图片": "Pildid",
+      "文本文件": "Tekstifailid",
+      "其它文件": "Muud failid"
     },
     "lv": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API izmaiņu monitors",
@@ -7282,7 +7548,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ir izslēgts: laiks tiek rādīts Pekinas laika sākotnējā vērtībā.",
       "资源包装饰符号": "Dekoratīvie simboli no resursu pakotnes",
       "包内字体": "Fonti pakotnē",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikonas no resursu pakotnes bitmap fonta (SkyBlock izmanto to, lai zīmētu atribūtu, prasmju, briesmoņu, laikapstākļu u.c. simbolus). Katra ikona atbilst vienam rakstzīmes koda punktam un ir apskatāma, novietojot peli virs tās; lapa izmanto CSS sprite, lai precīzi atjaunotu oriģinālattēla pikseļus."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikonas no resursu pakotnes bitmap fonta (SkyBlock izmanto to, lai zīmētu atribūtu, prasmju, briesmoņu, laikapstākļu u.c. simbolus). Katra ikona atbilst vienam rakstzīmes koda punktam un ir apskatāma, novietojot peli virs tās; lapa izmanto CSS sprite, lai precīzi atjaunotu oriģinālattēla pikseļus.",
+      "材质包查看": "Resursu pakotnes skatīšana",
+      "除版本文件外，其余文件均为一致": "Visi faili ir identiski, izņemot versijas failus.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Šeit tiek rādīti visi jaunākās resursu pakotnes faili; noklikšķiniet uz attēla, lai redzētu oriģinālu, vai uz teksta faila, lai redzētu tā saturu.",
+      "资源包哈希": "Resursu pakotnes hešs",
+      "图片": "Attēli",
+      "文本文件": "Teksta faili",
+      "其它文件": "Citi faili"
     },
     "lt": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API pakeitimų stebėjimas",
@@ -7466,7 +7739,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "„JavaScript“ išjungtas: laikas rodomas pradine Pekino laiko reikšme.",
       "资源包装饰符号": "Dekoratyviniai simboliai iš išteklių paketo",
       "包内字体": "Šriftai pakete",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Piktogramos iš išteklių paketo bitmap šrifto (SkyBlock jį naudoja savybių, įgūdžių, pabaisų, oro ir kt. simboliams piešti). Kiekviena piktograma atitinka vieną simbolio kodo tašką ir yra matoma užvedus pelę; puslapis naudoja CSS sprite, kad tiksliai atkurtų originalaus vaizdo pikselius."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Piktogramos iš išteklių paketo bitmap šrifto (SkyBlock jį naudoja savybių, įgūdžių, pabaisų, oro ir kt. simboliams piešti). Kiekviena piktograma atitinka vieną simbolio kodo tašką ir yra matoma užvedus pelę; puslapis naudoja CSS sprite, kad tiksliai atkurtų originalaus vaizdo pikselius.",
+      "材质包查看": "Išteklių paketo peržiūra",
+      "除版本文件外，其余文件均为一致": "Visi failai yra vienodi, išskyrus versijos failus.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Čia rodomi visi naujausio išteklių paketo failai; spustelėkite vaizdą, kad pamatytumėte originalą, arba tekstinį failą, kad pamatytumėte jo turinį.",
+      "资源包哈希": "Išteklių paketo maiša",
+      "图片": "Vaizdai",
+      "文本文件": "Tekstiniai failai",
+      "其它文件": "Kiti failai"
     },
     "sk": {
       "Hypixel SkyBlock API 变更监控台": "Monitor zmien Hypixel SkyBlock API",
@@ -7650,7 +7930,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript je vypnutý: čas sa zobrazuje ako pôvodná hodnota pekinského času.",
       "资源包装饰符号": "Ozdobné symboly z balíka zdrojov",
       "包内字体": "Fonty v balíku",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikony z bitmapového fontu v balíku zdrojov (SkyBlock ho používa na kreslenie symbolov vlastností, zručností, príšer, počasia atď.). Každá ikona zodpovedá jednému kódovému bodu znaku a zobrazí sa po prejatí myšou; stránka používa CSS sprite na verné obnovenie pixelov pôvodného obrázka."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikony z bitmapového fontu v balíku zdrojov (SkyBlock ho používa na kreslenie symbolov vlastností, zručností, príšer, počasia atď.). Každá ikona zodpovedá jednému kódovému bodu znaku a zobrazí sa po prejatí myšou; stránka používa CSS sprite na verné obnovenie pixelov pôvodného obrázka.",
+      "材质包查看": "Zobrazenie balíka zdrojov",
+      "除版本文件外，其余文件均为一致": "Všetky súbory sú rovnaké okrem súborov verzie.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Tu sú zobrazené všetky súbory najnovšieho balíka zdrojov; kliknutím na obrázok zobrazíte originál, kliknutím na textový súbor zobrazíte jeho obsah.",
+      "资源包哈希": "Hash balíka zdrojov",
+      "图片": "Obrázky",
+      "文本文件": "Textové súbory",
+      "其它文件": "Ostatné súbory"
     },
     "sl": {
       "Hypixel SkyBlock API 变更监控台": "Nadzor sprememb Hypixel SkyBlock API",
@@ -7834,7 +8121,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript je izklopljen: čas se prikazuje kot prvotna vrednost pekinškega časa.",
       "资源包装饰符号": "Okrasni simboli iz paketa virov",
       "包内字体": "Pisave v paketu",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikone iz bitmap pisave paketa virov (SkyBlock jo uporablja za risanje simbolov lastnosti, spretnosti, pošasti, vremena itd.). Vsaka ikona ustreza eni kodni točki znaka in se prikaže ob prehodu miške; stran uporablja CSS sprite za natančno obnovitev slikovnih pik originalne slike."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikone iz bitmap pisave paketa virov (SkyBlock jo uporablja za risanje simbolov lastnosti, spretnosti, pošasti, vremena itd.). Vsaka ikona ustreza eni kodni točki znaka in se prikaže ob prehodu miške; stran uporablja CSS sprite za natančno obnovitev slikovnih pik originalne slike.",
+      "材质包查看": "Ogled paketa virov",
+      "除版本文件外，其余文件均为一致": "Vse datoteke so enake, razen datotek različice.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Tukaj so prikazane vse datoteke najnovejšega paketa virov; kliknite na sliko, da si ogledate izvirnik, ali na besedilno datoteko, da si ogledate vsebino.",
+      "资源包哈希": "Zgoščena vrednost paketa virov",
+      "图片": "Slike",
+      "文本文件": "Besedilne datoteke",
+      "其它文件": "Druge datoteke"
     },
     "hr": {
       "Hypixel SkyBlock API 变更监控台": "Nadzor promjena Hypixel SkyBlock API-ja",
@@ -8018,7 +8312,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript je isključen: vremena se prikazuju kao sirove vrijednosti pekinškog vremena.",
       "资源包装饰符号": "Ukrasni simboli iz resursnog paketa",
       "包内字体": "Fontovi u paketu",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikone iz bitmap fonta resursnog paketa (SkyBlock ga koristi za crtanje simbola atributa, vještina, čudovišta, vremena itd.). Svaka ikona odgovara jednoj kodnoj točki znaka i vidi se po prelasku miša; stranica koristi CSS sprite za točno obnavljanje piksela izvorne slike."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikone iz bitmap fonta resursnog paketa (SkyBlock ga koristi za crtanje simbola atributa, vještina, čudovišta, vremena itd.). Svaka ikona odgovara jednoj kodnoj točki znaka i vidi se po prelasku miša; stranica koristi CSS sprite za točno obnavljanje piksela izvorne slike.",
+      "材质包查看": "Pregled resursnog paketa",
+      "除版本文件外，其余文件均为一致": "Sve datoteke su identične osim datoteka verzije.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Ovdje su prikazane sve datoteke najnovijeg resursnog paketa; kliknite na sliku za prikaz izvornika ili na tekstualnu datoteku za prikaz njenog sadržaja.",
+      "资源包哈希": "Hash resursnog paketa",
+      "图片": "Slike",
+      "文本文件": "Tekstualne datoteke",
+      "其它文件": "Ostale datoteke"
     },
     "sr": {
       "Hypixel SkyBlock API 变更监控台": "Надгледна табла промена Hypixel SkyBlock API",
@@ -8202,7 +8503,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript је искључен: време се приказује као изворна вредност пекиншког времена.",
       "资源包装饰符号": "Декоративни симболи из пакета ресурса",
       "包内字体": "Фонтови у пакету",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Иконе из bitmap фонта пакета ресурса (SkyBlock га користи за цртање симбола атрибута, вештина, чудовишта, времена итд.). Свака икона одговара једној кодној тачки знака и приказује се при преласку миша; страница користи CSS sprite за тачно обнављање пиксела оригиналне слике."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Иконе из bitmap фонта пакета ресурса (SkyBlock га користи за цртање симбола атрибута, вештина, чудовишта, времена итд.). Свака икона одговара једној кодној тачки знака и приказује се при преласку миша; страница користи CSS sprite за тачно обнављање пиксела оригиналне слике.",
+      "材质包查看": "Приказ пакета ресурса",
+      "除版本文件外，其余文件均为一致": "Све датотеке су исте, осим датотека верзије.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Овде су приказане све датотеке најновијег пакета ресурса; кликните на слику да видите оригинал или на текстуалну датотеку да видите њен садржај.",
+      "资源包哈希": "Хеш пакета ресурса",
+      "图片": "Слике",
+      "文本文件": "Текстуалне датотеке",
+      "其它文件": "Остале датотеке"
     },
     "bs": {
       "Hypixel SkyBlock API 变更监控台": "Monitor promjena Hypixel SkyBlock API",
@@ -8386,7 +8694,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript je isključen: vremena se prikazuju kao sirove vrijednosti pekinškog vremena.",
       "资源包装饰符号": "Dekorativni simboli iz paketa resursa",
       "包内字体": "Fontovi u paketu",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikone iz bitmap fonta paketa resursa (SkyBlock ga koristi za crtanje simbola atributa, vještina, čudovišta, vremena itd.). Svaka ikona odgovara jednoj kodnoj tački znaka i vidi se prelaskom miša; stranica koristi CSS sprite za tačno obnavljanje piksela originalne slike."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikone iz bitmap fonta paketa resursa (SkyBlock ga koristi za crtanje simbola atributa, vještina, čudovišta, vremena itd.). Svaka ikona odgovara jednoj kodnoj tački znaka i vidi se prelaskom miša; stranica koristi CSS sprite za tačno obnavljanje piksela originalne slike.",
+      "材质包查看": "Pregled paketa resursa",
+      "除版本文件外，其余文件均为一致": "Sve datoteke su identične osim datoteka verzije.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Ovdje su prikazane sve datoteke najnovijeg paketa resursa; kliknite na sliku da vidite original ili na tekstualnu datoteku da vidite njen sadržaj.",
+      "资源包哈希": "Hash paketa resursa",
+      "图片": "Slike",
+      "文本文件": "Tekstualne datoteke",
+      "其它文件": "Ostale datoteke"
     },
     "mk": {
       "Hypixel SkyBlock API 变更监控台": "Монитор за промени на Hypixel SkyBlock API",
@@ -8570,7 +8885,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript е исклучен: времето се прикажува во изворната вредност на пекиншкото време.",
       "资源包装饰符号": "Декоративни симболи од ресурсните пакети",
       "包内字体": "Фонтови во пакетот",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Икони од bitmap фонтот на ресурсните пакети (SkyBlock го користи за цртање симболи на атрибути, вештини, чудовишта, време итн.). Секоја икона одговара на една кодна точка на знак и се гледа при премин на глувчето; страницата користи CSS sprite за точно обновување на пикселите на оригиналната слика."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Икони од bitmap фонтот на ресурсните пакети (SkyBlock го користи за цртање симболи на атрибути, вештини, чудовишта, време итн.). Секоја икона одговара на една кодна точка на знак и се гледа при премин на глувчето; страницата користи CSS sprite за точно обновување на пикселите на оригиналната слика.",
+      "材质包查看": "Приказ на ресурсниот пакет",
+      "除版本文件外，其余文件均为一致": "Сите датотеки се идентични, освен датотеките за верзија.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Тука се прикажани сите датотеки од најновиот ресурсен пакет; кликнете на слика за да го видите оригиналот или на текстуална датотека за да ја видите нејзината содржина.",
+      "资源包哈希": "Хаш на ресурсниот пакет",
+      "图片": "Слики",
+      "文本文件": "Текстуални датотеки",
+      "其它文件": "Други датотеки"
     },
     "bg": {
       "Hypixel SkyBlock API 变更监控台": "Табло за промени на Hypixel SkyBlock API",
@@ -8754,7 +9076,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript е изключен: времената се показват като сурови стойности по пекинско време.",
       "资源包装饰符号": "Декоративни символи от ресурсния пакет",
       "包内字体": "Шрифтове в пакета",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Икони от bitmap шрифта на ресурсния пакет (SkyBlock го използва за изчертаване на символи за атрибути, умения, чудовища, време и др.). Всяка икона съответства на една кодова точка на символ и се вижда при задържане на курсора; страницата използва CSS sprite, за да възпроизведе точно пикселите на оригиналното изображение."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Икони от bitmap шрифта на ресурсния пакет (SkyBlock го използва за изчертаване на символи за атрибути, умения, чудовища, време и др.). Всяка икона съответства на една кодова точка на символ и се вижда при задържане на курсора; страницата използва CSS sprite, за да възпроизведе точно пикселите на оригиналното изображение.",
+      "材质包查看": "Преглед на ресурсния пакет",
+      "除版本文件外，其余文件均为一致": "Всички файлове са еднакви, с изключение на файловете за версия.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Тук са показани всички файлове на най-новия ресурсен пакет; щракнете върху изображение, за да видите оригинала, или върху текстов файл, за да видите съдържанието му.",
+      "资源包哈希": "Хеш на ресурсния пакет",
+      "图片": "Изображения",
+      "文本文件": "Текстови файлове",
+      "其它文件": "Други файлове"
     },
     "be": {
       "Hypixel SkyBlock API 变更监控台": "Манітор змен Hypixel SkyBlock API",
@@ -8938,7 +9267,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript адключаны: час паказваецца як зыходнае значэнне па пекінскім часе.",
       "资源包装饰符号": "Дэкаратыўныя сімвалы з пакета рэсурсаў",
       "包内字体": "Шрыфты ў пакеце",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Іконкі з bitmap-шрыфту пакета рэсурсаў (SkyBlock выкарыстоўвае яго для малявання сімвалаў характарыстык, навыкаў, монстраў, надвор'я і г.д.). Кожная іконка адпавядае адной кодавай кропцы сімвала і паказваецца пры навядзенні курсора; старонка выкарыстоўвае CSS-спрайт для дакладнага аднаўлення пікселяў зыходнага малюнка."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Іконкі з bitmap-шрыфту пакета рэсурсаў (SkyBlock выкарыстоўвае яго для малявання сімвалаў характарыстык, навыкаў, монстраў, надвор'я і г.д.). Кожная іконка адпавядае адной кодавай кропцы сімвала і паказваецца пры навядзенні курсора; старонка выкарыстоўвае CSS-спрайт для дакладнага аднаўлення пікселяў зыходнага малюнка.",
+      "材质包查看": "Прагляд пакета рэсурсаў",
+      "除版本文件外，其余文件均为一致": "Усе файлы аднолькавыя, акрамя файлаў версіі.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Тут паказаны ўсе файлы апошняга пакета рэсурсаў; націсніце на выяву, каб убачыць арыгінал, або на тэкставы файл, каб убачыць яго змест.",
+      "资源包哈希": "Хэш пакета рэсурсаў",
+      "图片": "Выявы",
+      "文本文件": "Тэкставыя файлы",
+      "其它文件": "Іншыя файлы"
     },
     "sq": {
       "Hypixel SkyBlock API 变更监控台": "Paneli i monitorimit të ndryshimeve të Hypixel SkyBlock API",
@@ -9122,7 +9458,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript është i fikur: ora shfaqet me vlerën origjinale të orës së Pekinit.",
       "资源包装饰符号": "Simbole dekorative nga paketi i burimeve",
       "包内字体": "Fontet brenda paketit",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikona nga fonti bitmap i paketit të burimeve (SkyBlock e përdor atë për të vizatuar simbole të atributeve, aftësive, përbindëshave, motit etj.). Çdo ikonë korrespondon me një pikë kodi të karakterit dhe shihet kur kalon miushi mbi të; faqja përdor CSS sprite për të rikrijuar me saktësi pikselat e imazhit origjinal."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikona nga fonti bitmap i paketit të burimeve (SkyBlock e përdor atë për të vizatuar simbole të atributeve, aftësive, përbindëshave, motit etj.). Çdo ikonë korrespondon me një pikë kodi të karakterit dhe shihet kur kalon miushi mbi të; faqja përdor CSS sprite për të rikrijuar me saktësi pikselat e imazhit origjinal.",
+      "材质包查看": "Shikimi i paketës së burimeve",
+      "除版本文件外，其余文件均为一致": "Të gjithë skedarët janë identikë, përveç skedarëve të versionit.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Këtu shfaqen të gjithë skedarët e paketës së fundit të burimeve; klikoni mbi një imazh për të parë origjinalin ose mbi një skedar teksti për të parë përmbajtjen e tij.",
+      "资源包哈希": "Hash-i i paketës së burimeve",
+      "图片": "Imazhe",
+      "文本文件": "Skedarë teksti",
+      "其它文件": "Skedarë të tjerë"
     },
     "ga": {
       "Hypixel SkyBlock API 变更监控台": "Monatóir athruithe Hypixel SkyBlock API",
@@ -9306,7 +9649,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "Tá JavaScript múchta: taispeántar amanna mar amhluachanna de réir am Bhéising.",
       "资源包装饰符号": "Siombailí maisiúla ón bpacáiste acmhainní",
       "包内字体": "Clófhorainn sa phacáiste",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Deilbhíní ó chló bitmap an phacáiste acmhainní (úsáideann SkyBlock é chun siombailí tréithe, scileanna, arrachtaí, aimsire etc. a tharraingt). Freagraíonn gach deilbhín do phointe cód carachtair amháin agus feictear é nuair a bhíonn an luchag air; úsáideann an leathanach CSS sprite chun picteilíní an íomhá bhunaidh a atáirgeadh go cruinn."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Deilbhíní ó chló bitmap an phacáiste acmhainní (úsáideann SkyBlock é chun siombailí tréithe, scileanna, arrachtaí, aimsire etc. a tharraingt). Freagraíonn gach deilbhín do phointe cód carachtair amháin agus feictear é nuair a bhíonn an luchag air; úsáideann an leathanach CSS sprite chun picteilíní an íomhá bhunaidh a atáirgeadh go cruinn.",
+      "材质包查看": "Pacáiste acmhainní a fheiceáil",
+      "除版本文件外，其余文件均为一致": "Tá na comhaid go léir comhionann, seachas comhaid an leagan.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Anseo taispeántar gach comhad den phacáiste acmhainní is déanaí; cliceáil ar íomhá chun an bunchóip a fheiceáil nó ar chomhad téacs chun a bhfuil ann a fheiceáil.",
+      "资源包哈希": "Hash an phacáiste acmhainní",
+      "图片": "Íomhánna",
+      "文本文件": "Comhaid téacs",
+      "其它文件": "Comhaid eile"
     },
     "cy": {
       "Hypixel SkyBlock API 变更监控台": "Monitr newidiadau Hypixel SkyBlock API",
@@ -9490,7 +9840,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "Mae JavaScript wedi'i analluogi: dangosir amseroedd fel gwerthoedd crai amser Beijing.",
       "资源包装饰符号": "Symbolau addurnol o'r pecyn adnoddau",
       "包内字体": "Ffontiau yn y pecyn",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Eiconau o ffont bitmap y pecyn adnoddau (mae SkyBlock yn ei ddefnyddio i dynnu symbolau priodoleddau, sgiliau, anghenfilod, tywydd ac ati). Mae pob eicon yn cyfateb i un pwynt cod nod ac yn weladwy wrth hofran; mae'r dudalen yn defnyddio CSS sprite i atgynhyrchu picseli'r ddelwedd wreiddiol yn gywir."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Eiconau o ffont bitmap y pecyn adnoddau (mae SkyBlock yn ei ddefnyddio i dynnu symbolau priodoleddau, sgiliau, anghenfilod, tywydd ac ati). Mae pob eicon yn cyfateb i un pwynt cod nod ac yn weladwy wrth hofran; mae'r dudalen yn defnyddio CSS sprite i atgynhyrchu picseli'r ddelwedd wreiddiol yn gywir.",
+      "材质包查看": "Gweld pecyn adnoddau",
+      "除版本文件外，其余文件均为一致": "Mae pob ffeil yn unfath, ac eithrio ffeiliau'r fersiwn.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Dyma holl ffeiliau'r pecyn adnoddau diweddaraf; cliciwch ar ddelwedd i weld y gwreiddiol neu ar ffeil destun i weld ei chynnwys.",
+      "资源包哈希": "Hash y pecyn adnoddau",
+      "图片": "Delweddau",
+      "文本文件": "Ffeiliau testun",
+      "其它文件": "Ffeiliau eraill"
     },
     "mt": {
       "Hypixel SkyBlock API 变更监控台": "Pannell tal-monitoraġġ tal-bidliet ta' Hypixel SkyBlock API",
@@ -9674,7 +10031,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript mitfi: il-ħin jintwera bil-valur oriġinali tal-ħin ta' Beijing.",
       "资源包装饰符号": "Simboli dekorattivi mill-pakkett tar-riżorsi",
       "包内字体": "Fonti ġewwa l-pakkett",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikoni mill-font bitmap tal-pakkett tar-riżorsi (SkyBlock jużah biex jiġbed simboli ta' attributi, ħiliet, mostri, temp eċċ). Kull ikona tikkorrispondi għal punt ta' kodiċi ta' karattru wieħed u tidher meta tgħaddi l-mouse fuqha; il-paġna tuża CSS sprite biex tirripproduċi eżatt il-pixels tal-immaġni oriġinali."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikoni mill-font bitmap tal-pakkett tar-riżorsi (SkyBlock jużah biex jiġbed simboli ta' attributi, ħiliet, mostri, temp eċċ). Kull ikona tikkorrispondi għal punt ta' kodiċi ta' karattru wieħed u tidher meta tgħaddi l-mouse fuqha; il-paġna tuża CSS sprite biex tirripproduċi eżatt il-pixels tal-immaġni oriġinali.",
+      "材质包查看": "Ara l-pakkett tar-riżorsi",
+      "除版本文件外，其余文件均为一致": "Il-fajls kollha huma identiċi, ħlief il-fajls tal-verżjoni.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Hawn jintwerew il-fajls kollha tal-aktar pakkett tar-riżorsi reċenti; ikklikkja fuq immaġni biex tara l-original jew fuq fajl tat-test biex tara l-kontenut tiegħu.",
+      "资源包哈希": "Hash tal-pakkett tar-riżorsi",
+      "图片": "Immaġnijiet",
+      "文本文件": "Fajls tat-test",
+      "其它文件": "Fajls oħra"
     },
     "ca": {
       "Hypixel SkyBlock API 变更监控台": "Monitor de canvis de l'API de Hypixel SkyBlock",
@@ -9858,7 +10222,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript està desactivat: les hores es mostren com a valors bruts de l'hora de Pequín.",
       "资源包装饰符号": "Símbols decoratius del paquet de recursos",
       "包内字体": "Fonts dins del paquet",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Icones de la font bitmap del paquet de recursos (SkyBlock l'utilitza per dibuixar símbols d'atributs, habilitats, monstres, temps, etc.). Cada icona correspon a un punt de codi de caràcter i es mostra en passar el cursor; la pàgina fa servir CSS sprite per reproduir fidelment els píxels de la imatge original."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Icones de la font bitmap del paquet de recursos (SkyBlock l'utilitza per dibuixar símbols d'atributs, habilitats, monstres, temps, etc.). Cada icona correspon a un punt de codi de caràcter i es mostra en passar el cursor; la pàgina fa servir CSS sprite per reproduir fidelment els píxels de la imatge original.",
+      "材质包查看": "Veure el paquet de recursos",
+      "除版本文件外，其余文件均为一致": "Tots els fitxers són idèntics, excepte els fitxers de versió.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Aquí es mostren tots els fitxers del paquet de recursos més recent; feu clic en una imatge per veure l'original o en un fitxer de text per veure'n el contingut.",
+      "资源包哈希": "Hash del paquet de recursos",
+      "图片": "Imatges",
+      "文本文件": "Fitxers de text",
+      "其它文件": "Altres fitxers"
     },
     "gl": {
       "Hypixel SkyBlock API 变更监控台": "Monitor de cambios da API de Hypixel SkyBlock",
@@ -10042,7 +10413,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript está desactivado: as horas amósanse como valores sen procesar da hora de Pequín.",
       "资源包装饰符号": "Símbolos decorativos do paquete de recursos",
       "包内字体": "Fontes dentro do paquete",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Iconas da fonte bitmap do paquete de recursos (SkyBlock úsaa para debuxar símbolos de atributos, habilidades, monstros, tempo etc.). Cada icona corresponde a un punto de código de carácter e vese ao pasar o cursor; a páxina usa CSS sprite para reproducir con exactitude os píxeles da imaxe orixinal."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Iconas da fonte bitmap do paquete de recursos (SkyBlock úsaa para debuxar símbolos de atributos, habilidades, monstros, tempo etc.). Cada icona corresponde a un punto de código de carácter e vese ao pasar o cursor; a páxina usa CSS sprite para reproducir con exactitude os píxeles da imaxe orixinal.",
+      "材质包查看": "Ver o paquete de recursos",
+      "除版本文件外，其余文件均为一致": "Todos os ficheiros son idénticos, agás os ficheiros de versión.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Aquí amósanse todos os ficheiros do paquete de recursos máis recente; fai clic nunha imaxe para ver o orixinal ou nun ficheiro de texto para ver o seu contido.",
+      "资源包哈希": "Hash do paquete de recursos",
+      "图片": "Imaxes",
+      "文本文件": "Ficheiros de texto",
+      "其它文件": "Outros ficheiros"
     },
     "eu": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API aldaketen monitorea",
@@ -10226,7 +10604,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript desgaituta dago: orduak Beijingo ordu gordin gisa erakusten dira.",
       "资源包装饰符号": "Baliabide-paketeko apaingarri-sinboloak",
       "包内字体": "Paketeko letra-tipoak",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Baliabide-paketeko bitmap letra-tipotik datozen ikonoak (SkyBlock-ek atributu, trebetasun, munstro, eguraldi etab.-en sinboloak marrazteko erabiltzen du). Ikono bakoitzak karaktere-kode puntu bati dagokio eta pasatzean ikus daiteke; orriak CSS sprite erabiltzen du jatorrizko irudiaren pixelak zehatz-mehatz birsortzeko."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Baliabide-paketeko bitmap letra-tipotik datozen ikonoak (SkyBlock-ek atributu, trebetasun, munstro, eguraldi etab.-en sinboloak marrazteko erabiltzen du). Ikono bakoitzak karaktere-kode puntu bati dagokio eta pasatzean ikus daiteke; orriak CSS sprite erabiltzen du jatorrizko irudiaren pixelak zehatz-mehatz birsortzeko.",
+      "材质包查看": "Baliabide-paketea ikusi",
+      "除版本文件外，其余文件均为一致": "Fitxategi guztiak berdinak dira, bertsio-fitxategiak izan ezik.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Hemen erakusten da baliabide-pakete berrienaren fitxategi guztia; egin klik irudi batean jatorrizkoa ikusteko edo testu-fitxategi batean haren edukia ikusteko.",
+      "资源包哈希": "Baliabide-paketearen hash-a",
+      "图片": "Irudiak",
+      "文本文件": "Testu-fitxategiak",
+      "其它文件": "Bestelako fitxategiak"
     },
     "br": {
       "Hypixel SkyBlock API 变更监控台": "Monitour kemmoù Hypixel SkyBlock API",
@@ -10410,7 +10795,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript zo lazhet: an eurioù a vez diskouezet evel eurioù Beijing diaoz.",
       "资源包装饰符号": "Arouezioù kinklañ eus ar pakad mammennoù",
       "包内字体": "Fontennoù e-barzh ar pakad",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikonoù eus font bitmap ar pakad mammennoù (SkyBlock en implij evit tresañ arouezioù perzhioù, barregezhioù, euzhviled, amzer h.a.). Pep ikon a gengoue gant ur poent kod un nod hag a vez gwelet pa vez ar logod warnezhañ; ar bajenn a implij CSS sprite evit adober resis pixeloù ar skeudenn orin."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikonoù eus font bitmap ar pakad mammennoù (SkyBlock en implij evit tresañ arouezioù perzhioù, barregezhioù, euzhviled, amzer h.a.). Pep ikon a gengoue gant ur poent kod un nod hag a vez gwelet pa vez ar logod warnezhañ; ar bajenn a implij CSS sprite evit adober resis pixeloù ar skeudenn orin.",
+      "材质包查看": "Gwelet ar pakad mammennoù",
+      "除版本文件外，其余文件均为一致": "An holl restroù zo heñvel, nemet ar restroù stumm.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Amañ e vez diskouezet holl restroù ar pakad mammennoù diwezhañ; klikit war ur skeudenn da welet an orin, pe war ur restr test da welet e endo.",
+      "资源包哈希": "Hash ar pakad mammennoù",
+      "图片": "Skeudennoù",
+      "文本文件": "Restroù test",
+      "其它文件": "Restroù all"
     },
     "my": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API အပြောင်းအလဲ စောင့်ကြည့်ရေးစနစ်",
@@ -10594,7 +10986,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ပိတ်ထားသည်- အချိန်ကို ပေကျင်းအချိန် မူရင်းတန်ဖိုးဖြင့် ပြသသည်။",
       "资源包装饰符号": "resource pack အလှဆင်သင်္ကေတများ",
       "包内字体": "ပက်ထဲက ဖောင့်များ",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "resource pack ရဲ့ bitmap ဖောင့်က လာတဲ့ အိုင်ကွန်တွေ (SkyBlock က ဂုဏ်သတ္တိ၊ ကျွမ်းကျင်မှု၊ မင်းမဲ့သတ္တဝါ၊ ရာသီဥတု စတဲ့ သင်္ကေတတွေ ရေးဆွဲဖို့ သုံးပါတယ်)။ အိုင်ကွန်တစ်ခုစီဟာ စာလုံးကုဒ်အမှတ်တစ်ခုနဲ့ ကိုက်ညီပြီး မောက်စ်တက်တဲ့အခါ မြင်နိုင်ပါတယ်။ စာမျက်နှာက မူရင်းပုံရဲ့ pixels တွေကို တိကျစွာ ပြန်ဖန်တီးဖို့ CSS sprite ကို သုံးပါတယ်။"
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "resource pack ရဲ့ bitmap ဖောင့်က လာတဲ့ အိုင်ကွန်တွေ (SkyBlock က ဂုဏ်သတ္တိ၊ ကျွမ်းကျင်မှု၊ မင်းမဲ့သတ္တဝါ၊ ရာသီဥတု စတဲ့ သင်္ကေတတွေ ရေးဆွဲဖို့ သုံးပါတယ်)။ အိုင်ကွန်တစ်ခုစီဟာ စာလုံးကုဒ်အမှတ်တစ်ခုနဲ့ ကိုက်ညီပြီး မောက်စ်တက်တဲ့အခါ မြင်နိုင်ပါတယ်။ စာမျက်နှာက မူရင်းပုံရဲ့ pixels တွေကို တိကျစွာ ပြန်ဖန်တီးဖို့ CSS sprite ကို သုံးပါတယ်။",
+      "材质包查看": "resource pack ကြည့်ရန်",
+      "除版本文件外，其余文件均为一致": "ဗားရှင်းဖိုင်များမှအပ ကျန်ဖိုင်အားလုံး တူညီပါသည်။",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "ဤနေရာတွင် နောက်ဆုံး resource pack ၏ ဖိုင်အားလုံးကို ပြထားပါသည်။ မူရင်းပုံကိုကြည့်ရန် ပုံကိုနှိပ်ပါ၊ အကြောင်းအရာကိုကြည့်ရန် စာသားဖိုင်ကိုနှိပ်ပါ။",
+      "资源包哈希": "resource pack ဟက်ရှ်",
+      "图片": "ပုံများ",
+      "文本文件": "စာသားဖိုင်များ",
+      "其它文件": "အခြားဖိုင်များ"
     },
     "km": {
       "Hypixel SkyBlock API 变更监控台": "ផ្ទាំងត្រួតពិនិត្យការផ្លាស់ប្តូរ Hypixel SkyBlock API",
@@ -10778,7 +11177,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ត្រូវបានបិទ៖ ពេលវេលាត្រូវបានបង្ហាញជាតម្លៃដើមតាមម៉ោងប៉េកាំង។",
       "资源包装饰符号": "និមិត្តសញ្ញាតុបតែងពីកញ្ចប់ធនធាន",
       "包内字体": "ពុម្ពអក្សរនៅក្នុងកញ្ចប់",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "រូបតំណាងពីពុម្ពអក្សរ bitmap ក្នុងកញ្ចប់ធនធាន (SkyBlock ប្រើវាដើម្បីគូរនិមិត្តសញ្ញាលក្ខណៈសម្បត្តិ ជំនាញ សត្វចម្លែក អាកាសធាតុ ជាដើម)។ រូបតំណាងនីមួយៗ ត្រូវគ្នាទៅនឹងចំណុចកូដអក្សរមួយ ហើយអាចមើលបានពេលដាក់កណ្ដុរលើវា។ ទំព័រប្រើ CSS sprite ដើម្បីបង្កើតឡើងវិញនូវភីកសែលនៃរូបភាពដើមដោយជាក់លាក់។"
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "រូបតំណាងពីពុម្ពអក្សរ bitmap ក្នុងកញ្ចប់ធនធាន (SkyBlock ប្រើវាដើម្បីគូរនិមិត្តសញ្ញាលក្ខណៈសម្បត្តិ ជំនាញ សត្វចម្លែក អាកាសធាតុ ជាដើម)។ រូបតំណាងនីមួយៗ ត្រូវគ្នាទៅនឹងចំណុចកូដអក្សរមួយ ហើយអាចមើលបានពេលដាក់កណ្ដុរលើវា។ ទំព័រប្រើ CSS sprite ដើម្បីបង្កើតឡើងវិញនូវភីកសែលនៃរូបភាពដើមដោយជាក់លាក់។",
+      "材质包查看": "មើលកញ្ចប់ធនធាន",
+      "除版本文件外，其余文件均为一致": "ឯកសារទាំងអស់ដូចគ្នា លើកលែងតែឯកសារជំនាន់។",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "នៅទីនេះបង្ហាញឯកសារទាំងអស់នៃកញ្ចប់ធនធានចុងក្រោយបំផុត។ ចុចលើរូបភាពដើម្បីមើលរូបដើម ឬចុចលើឯកសារអត្ថបទដើម្បីមើលមាតិកា។",
+      "资源包哈希": "ហេសកញ្ចប់ធនធាន",
+      "图片": "រូបភាព",
+      "文本文件": "ឯកសារអត្ថបទ",
+      "其它文件": "ឯកសារផ្សេងទៀត"
     },
     "lo": {
       "Hypixel SkyBlock API 变更监控台": "ແຜງຕິດຕາມການປ່ຽນແປງ Hypixel SkyBlock API",
@@ -10962,7 +11368,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ປິດຢູ່: ເວລາຈະສະແດງເປັນຄ່າເດີມຂອງເວລາປັກກິ່ງ.",
       "资源包装饰符号": "ສັນຍາລັກຕົບແຕ່ງຈາກແພັກຊັບພະຍາກອນ",
       "包内字体": "ຟອນພາຍໃນແພັກ",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ໄອຄອນຈາກຟອນ bitmap ໃນແພັກຊັບພະຍາກອນ (SkyBlock ໃຊ້ມັນເພື່ອແຕ້ມສັນຍາລັກຄຸນສົມບັດ ທັກສະ ສັດປະຫຼາດ ສະພາບອາກາດ ຯລຯ) ແຕ່ລະໄອຄອນສອດຄ່ອງກັບຈຸດໂຄດອັກສອນໜຶ່ງ ແລະເບິ່ງໄດ້ເມື່ອວາງເມົາສ໌ເທິງ ໜ້າເວັບໃຊ້ CSS sprite ເພື່ອສ້າງພິກເຊວຂອງຮູບຕົ້ນສະບັບຄືນໃໝ່ຢ່າງແມ່ນຍຳ"
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ໄອຄອນຈາກຟອນ bitmap ໃນແພັກຊັບພະຍາກອນ (SkyBlock ໃຊ້ມັນເພື່ອແຕ້ມສັນຍາລັກຄຸນສົມບັດ ທັກສະ ສັດປະຫຼາດ ສະພາບອາກາດ ຯລຯ) ແຕ່ລະໄອຄອນສອດຄ່ອງກັບຈຸດໂຄດອັກສອນໜຶ່ງ ແລະເບິ່ງໄດ້ເມື່ອວາງເມົາສ໌ເທິງ ໜ້າເວັບໃຊ້ CSS sprite ເພື່ອສ້າງພິກເຊວຂອງຮູບຕົ້ນສະບັບຄືນໃໝ່ຢ່າງແມ່ນຍຳ",
+      "材质包查看": "ເບິ່ງແພັກຊັບພະຍາກອນ",
+      "除版本文件外，其余文件均为一致": "ໄຟລ໌ທັງໝົດຄືກັນ ຍົກເວັ້ນໄຟລ໌ເວີຊັນ.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "ທີ່ນີ້ສະແດງໄຟລ໌ທັງໝົດຂອງແພັກຊັບພະຍາກອນຫຼ້າສຸດ; ຄລິກໃສ່ຮູບເພື່ອເບິ່ງຕົ້ນສະບັບ ຫຼືຄລິກໃສ່ໄຟລ໌ຂໍ້ຄວາມເພື່ອເບິ່ງເນື້ອໃນ.",
+      "资源包哈希": "ແຮດຂອງແພັກຊັບພະຍາກອນ",
+      "图片": "ຮູບພາບ",
+      "文本文件": "ໄຟລ໌ຂໍ້ຄວາມ",
+      "其它文件": "ໄຟລ໌ອື່ນໆ"
     },
     "ne": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API परिवर्तन अनुगमन",
@@ -11146,7 +11559,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript बन्द छ: समय बेइजिङ समयको मूल मानमा देखाइन्छ।",
       "资源包装饰符号": "स्रोत प्याकका सजावटी प्रतीकहरू",
       "包内字体": "प्याकभित्रका फन्टहरू",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "स्रोत प्याकको bitmap फन्टबाट आएका आइकनहरू (SkyBlock ले यसलाई विशेषता, सीप, राक्षस, मौसम आदिका प्रतीक कोर्न प्रयोग गर्दछ)। प्रत्येक आइकन एक अक्षर कोड बिन्दुसँग मेल खान्छ र होभर गर्दा हेर्न सकिन्छ; पृष्ठले मूल छविका पिक्सेललाई सटीक रूपमा पुन: उत्पन्न गर्न CSS sprite प्रयोग गर्दछ।"
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "स्रोत प्याकको bitmap फन्टबाट आएका आइकनहरू (SkyBlock ले यसलाई विशेषता, सीप, राक्षस, मौसम आदिका प्रतीक कोर्न प्रयोग गर्दछ)। प्रत्येक आइकन एक अक्षर कोड बिन्दुसँग मेल खान्छ र होभर गर्दा हेर्न सकिन्छ; पृष्ठले मूल छविका पिक्सेललाई सटीक रूपमा पुन: उत्पन्न गर्न CSS sprite प्रयोग गर्दछ।",
+      "材质包查看": "स्रोत प्याक हेर्नुहोस्",
+      "除版本文件外，其余文件均为一致": "संस्करण फाइल बाहेक सबै फाइलहरू समान छन्।",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "यहाँ नयाँ स्रोत प्याकका सबै फाइलहरू देखाइएका छन्; मूल छवि हेर्न छविमा र सामग्री हेर्न टेक्स्ट फाइलमा क्लिक गर्नुहोस्।",
+      "资源包哈希": "स्रोत प्याक ह्यास",
+      "图片": "छविहरू",
+      "文本文件": "टेक्स्ट फाइलहरू",
+      "其它文件": "अन्य फाइलहरू"
     },
     "si": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API වෙනස්කම් නිරීක්ෂණ පුවරුව",
@@ -11330,7 +11750,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript වසා ඇත: වේලාව බීජිං වේලාවේ මුල් අගයෙන් පෙන්වයි.",
       "资源包装饰符号": "සම්පත් පැකේජයේ සැරසිලි සංකේත",
       "包内字体": "පැකේජය තුළ ඇති ෆොන්ට්",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "සම්පත් පැකේජයේ bitmap ෆොන්ට් එකෙන් එන අයිකන (ගුණාංග, කුසලතා, රාක්ෂයන්, කාලගුණය ආදී සංකේත ඇඳීමට SkyBlock එය භාවිත කරයි) සෑම අයිකනයක්ම එක් අකුරු කේත ලක්ෂ්‍යයකට අනුරූප වන අතර මවුසය උඩින් තැබීමේදී දැකිය හැකිය; පිටුව මුල් රූපයේ පික්සල නිවැරදිව ප්‍රතිනිර්මාණය කිරීමට CSS sprite භාවිත කරයි."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "සම්පත් පැකේජයේ bitmap ෆොන්ට් එකෙන් එන අයිකන (ගුණාංග, කුසලතා, රාක්ෂයන්, කාලගුණය ආදී සංකේත ඇඳීමට SkyBlock එය භාවිත කරයි) සෑම අයිකනයක්ම එක් අකුරු කේත ලක්ෂ්‍යයකට අනුරූප වන අතර මවුසය උඩින් තැබීමේදී දැකිය හැකිය; පිටුව මුල් රූපයේ පික්සල නිවැරදිව ප්‍රතිනිර්මාණය කිරීමට CSS sprite භාවිත කරයි.",
+      "材质包查看": "සම්පත් පැකේජය බලන්න",
+      "除版本文件外，其余文件均为一致": "අනුවාද ගොනු හැර අනෙකුත් සියලුම ගොනු එකම වේ.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "මෙහි නවතම සම්පත් පැකේජයේ සියලුම ගොනු පෙන්වයි; මුල් රූපය බැලීමට රූපයක් ද, අන්තර්ගතය බැලීමට පාඨ ගොනුවක් ද ක්ලික් කරන්න.",
+      "资源包哈希": "සම්පත් පැකේජයේ හැෂ් අගය",
+      "图片": "රූප",
+      "文本文件": "පාඨ ගොනු",
+      "其它文件": "වෙනත් ගොනු"
     },
     "ta": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API மாற்றம் கண்காணிப்பு பலகை",
@@ -11514,7 +11941,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript அணைக்கப்பட்டுள்ளது: நேரம் பெய்ஜிங் நேரத்தின் அசல் மதிப்பாகக் காட்டப்படும்.",
       "资源包装饰符号": "ஆதாரத் தொகுப்பில் அலங்காரச் சின்னங்கள்",
       "包内字体": "தொகுப்பிலுள்ள எழுத்துருக்கள்",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ஆதாரத் தொகுப்பின் bitmap எழுத்துருவிலிருந்து வரும் ஐகான்கள் (பண்புகள், திறன்கள், பேய்கள், வானிலை முதலிய சின்னங்களை வரைய SkyBlock இதைப் பயன்படுத்துகிறது). ஒவ்வொரு ஐகானும் ஒரு எழுத்தக் குறியீட்டுப் புள்ளிக்கு ஒத்திருக்கும், மவுஸ் மேலே செல்லும்போது காணலாம்; பக்கம் CSS sprite ஐப் பயன்படுத்தி அசல் படத்தின் பிக்சல்களைத் துல்லியமாக மீண்டும் உருவாக்குகிறது."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ஆதாரத் தொகுப்பின் bitmap எழுத்துருவிலிருந்து வரும் ஐகான்கள் (பண்புகள், திறன்கள், பேய்கள், வானிலை முதலிய சின்னங்களை வரைய SkyBlock இதைப் பயன்படுத்துகிறது). ஒவ்வொரு ஐகானும் ஒரு எழுத்தக் குறியீட்டுப் புள்ளிக்கு ஒத்திருக்கும், மவுஸ் மேலே செல்லும்போது காணலாம்; பக்கம் CSS sprite ஐப் பயன்படுத்தி அசல் படத்தின் பிக்சல்களைத் துல்லியமாக மீண்டும் உருவாக்குகிறது.",
+      "材质包查看": "ஆதாரத் தொகுப்பைப் பார்",
+      "除版本文件外，其余文件均为一致": "பதிப்பு கோப்புகளைத் தவிர மற்ற அனைத்து கோப்புகளும் ஒரே மாதிரியாக உள்ளன.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "இங்கு சமீபத்திய ஆதாரத் தொகுப்பின் அனைத்து கோப்புகளும் காட்டப்படுகின்றன; அசல் படத்தைக் காண படத்தையும், உள்ளடக்கத்தைக் காண உரைக் கோப்பையும் கிளிக் செய்யவும்.",
+      "资源包哈希": "ஆதாரத் தொகுப்பு ஹாஷ்",
+      "图片": "படங்கள்",
+      "文本文件": "உரைக் கோப்புகள்",
+      "其它文件": "மற்ற கோப்புகள்"
     },
     "te": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API మార్పుల పర్యవేక్షణ డాష్‌బోర్డ్",
@@ -11698,7 +12132,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ఆఫ్‌లో ఉంది: సమయం బీజింగ్ సమయం అసలు విలువలో చూపబడుతుంది.",
       "资源包装饰符号": "రిసోర్స్ ప్యాక్ అలంకార చిహ్నాలు",
       "包内字体": "ప్యాక్ లోని ఫాంట్లు",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "రిసోర్స్ ప్యాక్ యొక్క bitmap ఫాంట్ నుంచి వచ్చే చిహ్నాలు (లక్షణాలు, నైపుణ్యాలు, రాక్షసులు, వాతావరణం మొదలైన వాటి చిహ్నాలను గీయడానికి SkyBlock దీన్ని ఉపయోగిస్తుంది). ప్రతి చిహ్నం ఒక అక్షర కోడ్ పాయింట్ కు సరిపోతుంది మరియు హోవర్ చేసినప్పుడు కనిపిస్తుంది; పేజీ CSS sprite ని ఉపయోగించి అసలు చిత్రం పిక్సెల్స్ ను ఖచ్చితంగా పునరుత్పత్తి చేస్తుంది."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "రిసోర్స్ ప్యాక్ యొక్క bitmap ఫాంట్ నుంచి వచ్చే చిహ్నాలు (లక్షణాలు, నైపుణ్యాలు, రాక్షసులు, వాతావరణం మొదలైన వాటి చిహ్నాలను గీయడానికి SkyBlock దీన్ని ఉపయోగిస్తుంది). ప్రతి చిహ్నం ఒక అక్షర కోడ్ పాయింట్ కు సరిపోతుంది మరియు హోవర్ చేసినప్పుడు కనిపిస్తుంది; పేజీ CSS sprite ని ఉపయోగించి అసలు చిత్రం పిక్సెల్స్ ను ఖచ్చితంగా పునరుత్పత్తి చేస్తుంది.",
+      "材质包查看": "resource pack చూడండి",
+      "除版本文件外，其余文件均为一致": "వెర్షన్ ఫైళ్లు తప్ప మిగిలిన అన్ని ఫైళ్లు ఒకేలా ఉంటాయి.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "ఇక్కడ తాజా resource pack లోని అన్ని ఫైళ్లు చూపబడతాయి; అసలు చిత్రాన్ని చూడటానికి చిత్రంపైనూ, విషయాన్ని చూడటానికి టెక్స్ట్ ఫైల్పైనూ క్లిక్ చేయండి.",
+      "资源包哈希": "resource pack హాష్",
+      "图片": "చిత్రాలు",
+      "文本文件": "టెక్స్ట్ ఫైళ్లు",
+      "其它文件": "ఇతర ఫైళ్లు"
     },
     "ml": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API മാറ്റ നിരീക്ഷണ ഡാഷ്ബോർഡ്",
@@ -11882,7 +12323,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ഓഫാണ്: സമയം ബെയ്ജിംഗ് സമയത്തിന്റെ അടിസ്ഥാന മൂല്യത്തിൽ കാണിക്കുന്നു.",
       "资源包装饰符号": "റിസോഴ്സ് പാക്കിലെ അലങ്കാര ചിഹ്നങ്ങൾ",
       "包内字体": "പാക്കിനുള്ളിലെ ഫോണ്ടുകൾ",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "റിസോഴ്സ് പാക്കിന്റെ bitmap ഫോണ്ടിൽ നിന്നുള്ള ഐക്കണുകൾ (ഗുണങ്ങൾ, കഴിവുകൾ, ഭൂതങ്ങൾ, കാലാവസ്ഥ എന്നിവയുടെ ചിഹ്നങ്ങൾ വരയ്ക്കാൻ SkyBlock ഇത് ഉപയോഗിക്കുന്നു). ഓരോ ഐക്കണും ഒരു അക്ഷര കോഡ് പോയിന്റുമായി യോജിക്കുകയും ഹോവർ ചെയ്യുമ്പോൾ കാണുകയും ചെയ്യുന്നു; പേജ് CSS sprite ഉപയോഗിച്ച് യഥാർത്ഥ ചിത്രത്തിന്റെ പിക്സലുകൾ കൃത്യമായി പുനർനിർമ്മിക്കുന്നു."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "റിസോഴ്സ് പാക്കിന്റെ bitmap ഫോണ്ടിൽ നിന്നുള്ള ഐക്കണുകൾ (ഗുണങ്ങൾ, കഴിവുകൾ, ഭൂതങ്ങൾ, കാലാവസ്ഥ എന്നിവയുടെ ചിഹ്നങ്ങൾ വരയ്ക്കാൻ SkyBlock ഇത് ഉപയോഗിക്കുന്നു). ഓരോ ഐക്കണും ഒരു അക്ഷര കോഡ് പോയിന്റുമായി യോജിക്കുകയും ഹോവർ ചെയ്യുമ്പോൾ കാണുകയും ചെയ്യുന്നു; പേജ് CSS sprite ഉപയോഗിച്ച് യഥാർത്ഥ ചിത്രത്തിന്റെ പിക്സലുകൾ കൃത്യമായി പുനർനിർമ്മിക്കുന്നു.",
+      "材质包查看": "റിസോഴ്സ് പാക്ക് കാണുക",
+      "除版本文件外，其余文件均为一致": "പതിപ്പ് ഫയലുകൾ ഒഴികെ ബാക്കിയെല്ലാം ഫയലുകൾ ഒരുപോലെയാണ്.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "ഏറ്റവും പുതിയ റിസോഴ്സ് പാക്കിലെ എല്ലാ ഫയലുകളും ഇവിടെ കാണിക്കുന്നു; ഒറിജിനൽ ചിത്രം കാണാൻ ചിത്രത്തിലും ഉള്ളടക്കം കാണാൻ ടെക്സ്റ്റ് ഫയലിലും ക്ലിക്ക് ചെയ്യുക.",
+      "资源包哈希": "റിസോഴ്സ് പാക്ക് ഹാഷ്",
+      "图片": "ചിത്രങ്ങൾ",
+      "文本文件": "ടെക്സ്റ്റ് ഫയലുകൾ",
+      "其它文件": "മറ്റ് ഫയലുകൾ"
     },
     "kn": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API ಬದಲಾವಣೆ ಮೇಲ್ವಿಚಾರಣಾ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
@@ -12066,7 +12514,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ನಿಷ್ಕ್ರಿಯವಾಗಿದೆ: ಸಮಯಗಳನ್ನು ಬೀಜಿಂಗ್ ಸಮಯದ ಮೂಲ ಮೌಲ್ಯಗಳಾಗಿ ತೋರಿಸಲಾಗಿದೆ.",
       "资源包装饰符号": "ಸಂಪನ್ಮೂಲ ಪ್ಯಾಕ್‍ನ ಅಲಂಕಾರಿಕ ಚಿಹ್ನೆಗಳು",
       "包内字体": "ಪ್ಯಾಕ್‍ನೊಳಗಿನ ಫಾಂಟ್‍ಗಳು",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ಸಂಪನ್ಮೂಲ ಪ್ಯಾಕ್‍ನ bitmap ಫಾಂಟ್‍ನಿಂದ ಬಂದ ಐಕಾನ್‍ಗಳು (ಗುಣಲಕ್ಷಣಗಳು, ಕೌಶಲ್ಯಗಳು, ರಾಕ್ಷಸರು, ಹವಾಮಾನ ಇತ್ಯಾದಿಗಳ ಚಿಹ್ನೆಗಳನ್ನು ಚಿತ್ರಿಸಲು SkyBlock ಇದನ್ನು ಬಳಸುತ್ತದೆ). ಪ್ರತಿ ಐಕಾನ್ ಒಂದು ಅಕ್ಷರ ಕೋಡ್ ಬಿಂದುವಿಗೆ ಅನುಗುಣವಾಗಿದೆ ಮತ್ತು ಹೋವರ್ ಮಾಡಿದಾಗ ಕಾಣಬಹುದು; ಪುಟವು CSS sprite ಬಳಸಿ ಮೂಲ ಚಿತ್ರದ ಪಿಕ್ಸೆಲ್‍ಗಳನ್ನು ನಿಖರವಾಗಿ ಪುನರುತ್ಪಾದಿಸುತ್ತದೆ."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ಸಂಪನ್ಮೂಲ ಪ್ಯಾಕ್‍ನ bitmap ಫಾಂಟ್‍ನಿಂದ ಬಂದ ಐಕಾನ್‍ಗಳು (ಗುಣಲಕ್ಷಣಗಳು, ಕೌಶಲ್ಯಗಳು, ರಾಕ್ಷಸರು, ಹವಾಮಾನ ಇತ್ಯಾದಿಗಳ ಚಿಹ್ನೆಗಳನ್ನು ಚಿತ್ರಿಸಲು SkyBlock ಇದನ್ನು ಬಳಸುತ್ತದೆ). ಪ್ರತಿ ಐಕಾನ್ ಒಂದು ಅಕ್ಷರ ಕೋಡ್ ಬಿಂದುವಿಗೆ ಅನುಗುಣವಾಗಿದೆ ಮತ್ತು ಹೋವರ್ ಮಾಡಿದಾಗ ಕಾಣಬಹುದು; ಪುಟವು CSS sprite ಬಳಸಿ ಮೂಲ ಚಿತ್ರದ ಪಿಕ್ಸೆಲ್‍ಗಳನ್ನು ನಿಖರವಾಗಿ ಪುನರುತ್ಪಾದಿಸುತ್ತದೆ.",
+      "材质包查看": "ಸಂಪನ್ಮೂಲ ಪ್ಯಾಕ್ ನೋಡಿ",
+      "除版本文件外，其余文件均为一致": "ಆವೃತ್ತಿ ಫೈಲ್‍ಗಳನ್ನು ಹೊರತುಪಡಿಸಿ ಉಳಿದ ಎಲ್ಲಾ ಫೈಲ್‍ಗಳು ಒಂದೇ ಆಗಿವೆ.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "ಇಲ್ಲಿ ಇತ್ತೀಚಿನ ಸಂಪನ್ಮೂಲ ಪ್ಯಾಕ್‍ನ ಎಲ್ಲಾ ಫೈಲ್‍ಗಳನ್ನು ತೋರಿಸಲಾಗಿದೆ; ಮೂಲ ಚಿತ್ರವನ್ನು ನೋಡಲು ಚಿತ್ರದ ಮೇಲೆ ಮತ್ತು ವಿಷಯವನ್ನು ನೋಡಲು ಪಠ್ಯ ಫೈಲ್‍ನ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ.",
+      "资源包哈希": "ಸಂಪನ್ಮೂಲ ಪ್ಯಾಕ್ ಹ್ಯಾಶ್",
+      "图片": "ಚಿತ್ರಗಳು",
+      "文本文件": "ಪಠ್ಯ ಫೈಲ್‍ಗಳು",
+      "其它文件": "ಇತರ ಫೈಲ್‍ಗಳು"
     },
     "gu": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API ફેરફાર મોનિટર ડેશબોર્ડ",
@@ -12250,7 +12705,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript બંધ છે: સમય બીજિંગ સમયના મૂળ મૂલ્યો તરીકે બતાવવામાં આવે છે.",
       "资源包装饰符号": "સ્રોત પેકના શણગારત્મક પ્રતીકો",
       "包内字体": "પેકની અંદરના ફોન્ટ્સ",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "સ્રોત પેકના bitmap ફોન્ટમાંથી આવેલા આઇકન (ગુણધર્મો, કૌશલ્યો, રાક્ષસો, હવામાન વગેરેના પ્રતીક દોરવા SkyBlock તેનો ઉપયોગ કરે છે). દરેક આઇકન એક અક્ષર કોડ બિંદુ સાથે મેળ ખાય છે અને હોવર પર જોઈ શકાય છે; પૃષ્ઠ CSS sprite વડે મૂળ છબીના પિક્સેલને ચોક્કસ રીતે ફરીથી બનાવે છે."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "સ્રોત પેકના bitmap ફોન્ટમાંથી આવેલા આઇકન (ગુણધર્મો, કૌશલ્યો, રાક્ષસો, હવામાન વગેરેના પ્રતીક દોરવા SkyBlock તેનો ઉપયોગ કરે છે). દરેક આઇકન એક અક્ષર કોડ બિંદુ સાથે મેળ ખાય છે અને હોવર પર જોઈ શકાય છે; પૃષ્ઠ CSS sprite વડે મૂળ છબીના પિક્સેલને ચોક્કસ રીતે ફરીથી બનાવે છે.",
+      "材质包查看": "સ્રોત પેક જુઓ",
+      "除版本文件外，其余文件均为一致": "સંસ્કરણ ફાઇલો સિવાય બધી ફાઇલો સમાન છે.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "અહીં નવીનતમ સ્રોત પેકની બધી ફાઇલો દેખાડવામાં આવી છે; મૂળ છબી જોવા છબી પર અને સામગ્રી જોવા ટેક્સ્ટ ફાઇલ પર ક્લિક કરો.",
+      "资源包哈希": "સ્રોત પેક હેશ",
+      "图片": "છબીઓ",
+      "文本文件": "ટેક્સ્ટ ફાઇલો",
+      "其它文件": "અન્ય ફાઇલો"
     },
     "mr": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API बदल देखरेख डॅशबोर्ड",
@@ -12434,7 +12896,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript बंद आहे: वेळ बीजिंग वेळेच्या मूळ मूल्यात दाखवली जाते.",
       "资源包装饰符号": "संसाधन पॅकेजमधील सजावटी चिन्हे",
       "包内字体": "पॅकेजमधील फॉन्ट",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "संसाधन पॅकेजच्या bitmap फॉन्टमधून आलेली चिन्हे (गुणधर्म, कौशल्ये, राक्षस, हवामान इत्यादींची चिन्हे काढण्यासाठी SkyBlock त्याचा वापर करते). प्रत्येक चिन्ह एका अक्षर कोड बिंदूशी जुळते आणि होवर केल्यावर दिसते; पृष्ठ मूळ प्रतिमेच्या पिक्सेलची अचूक पुनर्रचना करण्यासाठी CSS sprite वापरते."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "संसाधन पॅकेजच्या bitmap फॉन्टमधून आलेली चिन्हे (गुणधर्म, कौशल्ये, राक्षस, हवामान इत्यादींची चिन्हे काढण्यासाठी SkyBlock त्याचा वापर करते). प्रत्येक चिन्ह एका अक्षर कोड बिंदूशी जुळते आणि होवर केल्यावर दिसते; पृष्ठ मूळ प्रतिमेच्या पिक्सेलची अचूक पुनर्रचना करण्यासाठी CSS sprite वापरते.",
+      "材质包查看": "संसाधन पॅकेज पहा",
+      "除版本文件外，其余文件均为一致": "आवृत्ती फाइली वगळता सर्व फाइली सारख्याच आहेत.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "येथे नवीनतम संसाधन पॅकेजमधील सर्व फाइली दाखवल्या आहेत; मूळ प्रतिमा पाहण्यासाठी प्रतिमेवर किंवा सामग्री पाहण्यासाठी मजकूर फाइलवर क्लिक करा.",
+      "资源包哈希": "संसाधन पॅकेज हॅश",
+      "图片": "प्रतिमा",
+      "文本文件": "मजकूर फाइली",
+      "其它文件": "इतर फाइली"
     },
     "pa": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API ਤਬਦੀਲੀ ਨਿਗਰਾਨੀ ਡੈਸ਼ਬੋਰਡ",
@@ -12618,7 +13087,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ਬੰਦ ਹੈ: ਸਮਾਂ ਬੀਜਿੰਗ ਸਮੇਂ ਦੇ ਮੂਲ ਮੁੱਲ ਵਜੋਂ ਦਿਖਾਇਆ ਜਾਂਦਾ ਹੈ।",
       "资源包装饰符号": "ਸਰੋਤ ਪੈਕ ਦੇ ਸਜਾਵਟੀ ਚਿੰਨ੍ਹ",
       "包内字体": "ਪੈਕ ਦੇ ਅੰਦਰ ਫ਼ੌਂਟ",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ਸਰੋਤ ਪੈਕ ਦੇ bitmap ਫ਼ੌਂਟ ਤੋਂ ਆਏ ਆਈਕਨ (ਗੁਣ, ਹੁਨਰ, ਰਾਖਸ਼, ਮੌਸਮ ਆਦਿ ਦੇ ਚਿੰਨ੍ਹ ਬਣਾਉਣ ਲਈ SkyBlock ਇਸਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ)। ਹਰ ਆਈਕਨ ਇੱਕ ਅੱਖਰ ਕੋਡ ਬਿੰਦੂ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੈ ਅਤੇ ਹੋਵਰ ਕਰਨ 'ਤੇ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ; ਪੰਨਾ CSS sprite ਨਾਲ ਮੂਲ ਚਿੱਤਰ ਦੇ ਪਿਕਸਲ ਨੂੰ ਸਹੀ ਢੰਗ ਨਾਲ ਦੁਬਾਰਾ ਬਣਾਉਂਦਾ ਹੈ।"
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ਸਰੋਤ ਪੈਕ ਦੇ bitmap ਫ਼ੌਂਟ ਤੋਂ ਆਏ ਆਈਕਨ (ਗੁਣ, ਹੁਨਰ, ਰਾਖਸ਼, ਮੌਸਮ ਆਦਿ ਦੇ ਚਿੰਨ੍ਹ ਬਣਾਉਣ ਲਈ SkyBlock ਇਸਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ)। ਹਰ ਆਈਕਨ ਇੱਕ ਅੱਖਰ ਕੋਡ ਬਿੰਦੂ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੈ ਅਤੇ ਹੋਵਰ ਕਰਨ 'ਤੇ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ; ਪੰਨਾ CSS sprite ਨਾਲ ਮੂਲ ਚਿੱਤਰ ਦੇ ਪਿਕਸਲ ਨੂੰ ਸਹੀ ਢੰਗ ਨਾਲ ਦੁਬਾਰਾ ਬਣਾਉਂਦਾ ਹੈ।",
+      "材质包查看": "ਸਰੋਤ ਪੈਕ ਵੇਖੋ",
+      "除版本文件外，其余文件均为一致": "ਵਰਜਨ ਫਾਈਲਾਂ ਨੂੰ ਛੱਡ ਕੇ ਸਾਰੀਆਂ ਫਾਈਲਾਂ ਇਕੋ ਜਿਹੀਆਂ ਹਨ।",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "ਇੱਥੇ ਨਵੀਨਤਮ ਸਰੋਤ ਪੈਕ ਦੀਆਂ ਸਾਰੀਆਂ ਫਾਈਲਾਂ ਦਿਖਾਈਆਂ ਗਈਆਂ ਹਨ; ਅਸਲੀ ਚਿੱਤਰ ਵੇਖਣ ਲਈ ਚਿੱਤਰ 'ਤੇ ਅਤੇ ਸਮੱਗਰੀ ਵੇਖਣ ਲਈ ਟੈਕਸਟ ਫਾਈਲ 'ਤੇ ਕਲਿੱਕ ਕਰੋ।",
+      "资源包哈希": "ਸਰੋਤ ਪੈਕ ਹੈਸ਼",
+      "图片": "ਚਿੱਤਰ",
+      "文本文件": "ਟੈਕਸਟ ਫਾਈਲਾਂ",
+      "其它文件": "ਹੋਰ ਫਾਈਲਾਂ"
     },
     "sd": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API تبديلين مانيٽر",
@@ -12802,7 +13278,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript بند آهي: وقت بيجنگ وقت جي اصل قيمت ۾ ڏيکاريو ويندو.",
       "资源包装饰符号": "ريسورس پيڪ جا سينگاريل نشان",
       "包内字体": "پيڪ اندر فونٽس",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ريسورس پيڪ جي bitmap فونٽ مان آيل آئيڪن (خاصيتون، صلاحيتون، راکشس، موسم وغيره جا نشان ٺاهڻ لاءِ SkyBlock ان کي استعمال ڪري ٿو). هر آئيڪن هڪ اکري ڪوڊ پوائنٽ سان ملندو آهي ۽ هاور تي ڏسي سگهجي ٿو؛ صفحو اصل تصوير جي پکسلز کي درست طور تي ٻيهر ٺاهڻ لاءِ CSS sprite استعمال ڪري ٿو."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ريسورس پيڪ جي bitmap فونٽ مان آيل آئيڪن (خاصيتون، صلاحيتون، راکشس، موسم وغيره جا نشان ٺاهڻ لاءِ SkyBlock ان کي استعمال ڪري ٿو). هر آئيڪن هڪ اکري ڪوڊ پوائنٽ سان ملندو آهي ۽ هاور تي ڏسي سگهجي ٿو؛ صفحو اصل تصوير جي پکسلز کي درست طور تي ٻيهر ٺاهڻ لاءِ CSS sprite استعمال ڪري ٿو.",
+      "材质包查看": "resource pack ڏسو",
+      "除版本文件外，其余文件均为一致": "ورژن فائلن کان سواءِ باقي سڀ فائلون هڪجهڙيون آهن.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "هتي تازي resource pack جون سڀ فائلون ڏيکاريون ويون آهن؛ اصل تصوير ڏسڻ لاءِ تصوير تي ۽ مواد ڏسڻ لاءِ ٽيڪسٽ فائل تي ڪلڪ ڪريو.",
+      "资源包哈希": "resource pack هيش",
+      "图片": "تصويرون",
+      "文本文件": "ٽيڪسٽ فائلون",
+      "其它文件": "ٻيون فائلون"
     },
     "ps": {
       "Hypixel SkyBlock API 变更监控台": "د Hypixel SkyBlock API د بدلونونو څارګر",
@@ -12986,7 +13469,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript بند دی: وخت د بیجینګ وخت په اصلي ارزښت ښودل کیږي.",
       "资源包装饰符号": "د سرچینو بنډل سینګاریز نښې",
       "包内字体": "د بنډل دننه فونټونه",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "د سرچینو بنډل له bitmap فونټ څخه راغلي انځورونه (SkyBlock دا د ځانګړتیاوو، مهارتونو، شیطانانو، هوا او نورو نښو د رسمولو لپاره کاروي). هر انځور د یو کرکټر کوډ ټکي سره مطابقت لري او د موږک په پورته کولو سره لیدل کیږي؛ پاڼه د اصلي انځور پکسلونه په دقیق ډول د بیا رغونې لپاره CSS sprite کاروي."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "د سرچینو بنډل له bitmap فونټ څخه راغلي انځورونه (SkyBlock دا د ځانګړتیاوو، مهارتونو، شیطانانو، هوا او نورو نښو د رسمولو لپاره کاروي). هر انځور د یو کرکټر کوډ ټکي سره مطابقت لري او د موږک په پورته کولو سره لیدل کیږي؛ پاڼه د اصلي انځور پکسلونه په دقیق ډول د بیا رغونې لپاره CSS sprite کاروي.",
+      "材质包查看": "د سرچینو بنډل وګوره",
+      "除版本文件外，其余文件均为一致": "د نسخې فایلونو پرته نور ټول فایلونه یو شان دي.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "دلته د وروستي سرچینو بنډل ټول فایلونه ښودل شوي؛ د اصلي انځور لیدلو لپاره په انځور کلیک وکړه او د منځپانګې لیدلو لپاره په متني فایل کلیک وکړه.",
+      "资源包哈希": "د سرچینو بنډل هش",
+      "图片": "انځورونه",
+      "文本文件": "متني فایلونه",
+      "其它文件": "نور فایلونه"
     },
     "ku": {
       "Hypixel SkyBlock API 变更监控台": "Panela şopandina guhertinên Hypixel SkyBlock API",
@@ -13170,7 +13660,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript girtî ye: dem wek nirxa xweya demjimêra Pekînê tê nîşandan.",
       "资源包装饰符号": "Sembolên xemilandî yên pakêta çavkaniyê",
       "包内字体": "Fontên di nav pakêtê de",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Îkonên ji fonta bitmap a pakêta çavkaniyê (SkyBlock wê ji bo xêzkirina sembolên taybetmendî, jêhatîbûn, cinawer, hewa hwd. bikar tîne). Her îkon bi xalek koda karakterê re têkildar e û dema mişk li ser tê xuyang dibe; rûpel CSS sprite bikar tîne da ku pîkselên wêneya orîjînal bi rastî ji nû ve çêbike."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Îkonên ji fonta bitmap a pakêta çavkaniyê (SkyBlock wê ji bo xêzkirina sembolên taybetmendî, jêhatîbûn, cinawer, hewa hwd. bikar tîne). Her îkon bi xalek koda karakterê re têkildar e û dema mişk li ser tê xuyang dibe; rûpel CSS sprite bikar tîne da ku pîkselên wêneya orîjînal bi rastî ji nû ve çêbike.",
+      "材质包查看": "Pakêta çavkaniyê bibîne",
+      "除版本文件外，其余文件均为一致": "Ji bilî pelên guhertoyê, hemî pel yek in.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Li vir hemî pelên pakêta çavkaniyê ya herî nû têne nîşandan; ji bo dîtina orîjînalê li wêneyekê, ji bo dîtina naverokê jî li pelek nivîsê bikirtînin.",
+      "资源包哈希": "Hashê pakêta çavkaniyê",
+      "图片": "Wêne",
+      "文本文件": "Pelên nivîsê",
+      "其它文件": "Pelên din"
     },
     "az": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API dəyişiklik izləyicisi",
@@ -13354,7 +13851,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript deaktiv edilib: vaxtlar xam Pekin vaxtı kimi göstərilir.",
       "资源包装饰符号": "Resurs paketindən dekorativ simvollar",
       "包内字体": "Paketin içindəki şriftlər",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Resurs paketinin bitmap şriftindən gələn ikonlar (SkyBlock bunu xüsusiyyətlər, bacarıqlar, canavarlar, hava və s. simvollarını çəkmək üçün istifadə edir). Hər ikon bir simvol kodu nöqtəsinə uyğundur və üzərinə gəldikdə görünür; səhifə orijinal şəklin piksellərini dəqiq bərpa etmək üçün CSS sprite istifadə edir."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Resurs paketinin bitmap şriftindən gələn ikonlar (SkyBlock bunu xüsusiyyətlər, bacarıqlar, canavarlar, hava və s. simvollarını çəkmək üçün istifadə edir). Hər ikon bir simvol kodu nöqtəsinə uyğundur və üzərinə gəldikdə görünür; səhifə orijinal şəklin piksellərini dəqiq bərpa etmək üçün CSS sprite istifadə edir.",
+      "材质包查看": "Resurs paketlərinə baxış",
+      "除版本文件外，其余文件均为一致": "Versiya faylları istisna olmaqla, bütün fayllar eynidir.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Burada ən son resurs paketinin bütün faylları göstərilir; orijinal şəkli görmək üçün şəklə, məzmunu görmək üçün isə mətn faylına kliklayın.",
+      "资源包哈希": "Resurs paketinin heşi",
+      "图片": "Şəkillər",
+      "文本文件": "Mətn faylları",
+      "其它文件": "Digər fayllar"
     },
     "hy": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API փոփոխությունների մոնիտոր",
@@ -13538,7 +14042,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript-ը անջատված է․ ժամերը ցուցադրվում են Պեկինի ժամանակի չմշակված արժեքով։",
       "资源包装饰符号": "Ռեսուրսային փաթեթի դեկորատիվ նշաններ",
       "包内字体": "Տառատեսակները փաթեթի ներսում",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ռեսուրսային փաթեթի bitmap տառատեսակից ստացված պատկերակներ (SkyBlock-ն այն օգտագործում է հատկությունների, հմտությունների, հրեշների, եղանակի և այլ նշաններ նկարելու համար)։ Յուրաքանչյուր պատկերակ համապատասխանում է նիշի կոդի մեկ կետի և երևում է մկանը վրա պահելիս։ Էջն օգտագործում է CSS sprite՝ սկզբնական պատկերի պիքսելները ճշգրիտ վերարտադրելու համար։"
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ռեսուրսային փաթեթի bitmap տառատեսակից ստացված պատկերակներ (SkyBlock-ն այն օգտագործում է հատկությունների, հմտությունների, հրեշների, եղանակի և այլ նշաններ նկարելու համար)։ Յուրաքանչյուր պատկերակ համապատասխանում է նիշի կոդի մեկ կետի և երևում է մկանը վրա պահելիս։ Էջն օգտագործում է CSS sprite՝ սկզբնական պատկերի պիքսելները ճշգրիտ վերարտադրելու համար։",
+      "材质包查看": "Ռեսուրսային փաթեթի դիտում",
+      "除版本文件外，其余文件均为一致": "Բացի տարբերակի ֆայլերից, մյուս բոլոր ֆայլերը նույնն են:",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Այստեղ ցուցադրվում են վերջին ռեսուրսային փաթեթի բոլոր ֆայլերը. սկզբնական պատկերը տեսնելու համար սեղմեք պատկերի վրա, իսկ բովանդակությունը տեսնելու համար՝ տեքստային ֆայլի վրա:",
+      "资源包哈希": "Ռեսուրսային փաթեթի hash",
+      "图片": "Պատկերներ",
+      "文本文件": "Տեքստային ֆայլեր",
+      "其它文件": "Այլ ֆայլեր"
     },
     "ka": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API ცვლილებების მონიტორი",
@@ -13722,7 +14233,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript გამორთულია: დროები ნაჩვენებია პეკინის დროის ნედლი მნიშვნელობებით.",
       "资源包装饰符号": "რესურსების პაკეტის დეკორატიული სიმბოლოები",
       "包内字体": "შრიფტები პაკეტში",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "რესურსების პაკეტის bitmap შრიფტიდან მომდინარე ხატულები (SkyBlock მას იყენებს მახასიათებლების, უნარების, მონსტრების, ამინდის და სხვა სიმბოლოების დასახატავად). თითოეული ხატული შეესაბამება ერთ სიმბოლოს კოდის წერტილს და ჩანს კურსორის მიტანისას; გვერდი იყენებს CSS sprite-ს ორიგინალური გამოსახულების პიქსელების ზუსტად აღდგენისთვის."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "რესურსების პაკეტის bitmap შრიფტიდან მომდინარე ხატულები (SkyBlock მას იყენებს მახასიათებლების, უნარების, მონსტრების, ამინდის და სხვა სიმბოლოების დასახატავად). თითოეული ხატული შეესაბამება ერთ სიმბოლოს კოდის წერტილს და ჩანს კურსორის მიტანისას; გვერდი იყენებს CSS sprite-ს ორიგინალური გამოსახულების პიქსელების ზუსტად აღდგენისთვის.",
+      "材质包查看": "რესურსების პაკეტის ნახვა",
+      "除版本文件外，其余文件均为一致": "ვერსიის ფაილების გარდა, ყველა ფაილი ერთნაირია.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "აქ ნაჩვენებია უახლესი რესურსების პაკეტის ყველა ფაილი; ორიგინალური სურათის სანახავად დააჭირეთ სურათს, ხოლო შინაარსის სანახავად — ტექსტურ ფაილს.",
+      "资源包哈希": "რესურსების პაკეტის ჰეში",
+      "图片": "სურათები",
+      "文本文件": "ტექსტური ფაილები",
+      "其它文件": "სხვა ფაილები"
     },
     "kk": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API өзгерістер мониторы",
@@ -13906,7 +14424,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript өшірілген: уақыттар Пекин уақытының бастапқы мәні түрінде көрсетіледі.",
       "资源包装饰符号": "Ресурс бумасындағы безендіру белгілері",
       "包内字体": "Пакет ішіндегі қарпілер",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ресурс бумасының bitmap қарпінен шыққан белгішелер (SkyBlock оны қасиеттер, дағдылар, құбыжықтар, ауа райы және т.б. белгілерін салу үшін пайдаланады). Әрбір белгіше бір таңба коды нүктесіне сәйкес келеді және тышқанды үстіне апарғанда көрінеді; бет CSS sprite арқылы түпнұсқа суреттің пиксельдерін дәл қалпына келтіреді."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ресурс бумасының bitmap қарпінен шыққан белгішелер (SkyBlock оны қасиеттер, дағдылар, құбыжықтар, ауа райы және т.б. белгілерін салу үшін пайдаланады). Әрбір белгіше бір таңба коды нүктесіне сәйкес келеді және тышқанды үстіне апарғанда көрінеді; бет CSS sprite арқылы түпнұсқа суреттің пиксельдерін дәл қалпына келтіреді.",
+      "材质包查看": "Ресурс бумасын қарау",
+      "除版本文件外，其余文件均为一致": "Нұсқа файлдарынан басқа барлық файлдар бірдей.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Мұнда ең соңғы ресурс бумасының барлық файлдары көрсетілген; түпнұсқа суретті көру үшін суретке, мазмұнын көру үшін мәтіндік файлға басыңыз.",
+      "资源包哈希": "Ресурс бумасының хэші",
+      "图片": "Суреттер",
+      "文本文件": "Мәтіндік файлдар",
+      "其它文件": "Басқа файлдар"
     },
     "ky": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API өзгөрүүлөр монитору",
@@ -14090,7 +14615,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript өчүк: убакыт Пекин убактысынын баштапкы маанисинде көрсөтүлөт.",
       "资源包装饰符号": "Ресурстук пакеттеги жасалгалык белгилер",
       "包内字体": "Пакеттин ичиндеги шрифттер",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ресурстук пакеттин bitmap шрифтинен келген иконкалар (SkyBlock аны касиеттер, көндүмдөр, желмогуздар, аба ырайы ж.б. белгилерин тарту үчүн колдонот). Ар бир иконка бир белги кодунун чекитине туура келет жана чычкан үстүнө келгенде көрүнөт; барак CSS sprite менен түп нуска сүрөттүн пикселдерин так калыбына келтирет."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ресурстук пакеттин bitmap шрифтинен келген иконкалар (SkyBlock аны касиеттер, көндүмдөр, желмогуздар, аба ырайы ж.б. белгилерин тарту үчүн колдонот). Ар бир иконка бир белги кодунун чекитине туура келет жана чычкан үстүнө келгенде көрүнөт; барак CSS sprite менен түп нуска сүрөттүн пикселдерин так калыбына келтирет.",
+      "材质包查看": "Ресурстык пакетти көрүү",
+      "除版本文件外，其余文件均为一致": "Версия файлдарынан тышкары, бардык файлдар бирдей.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Бу жерде эң акыркы ресурстык пакеттин бардык файлдары көрсөтүлдү; түпнуска сүрөттү көрүү үчүн сүрөткө, мазмунун көрүү үчүн текст файлына чыкылдатыңыз.",
+      "资源包哈希": "Ресурстык пакеттин хэши",
+      "图片": "Сүрөттөр",
+      "文本文件": "Текст файлдары",
+      "其它文件": "Башка файлдар"
     },
     "uz": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API o‘zgarishlar monitori",
@@ -14274,7 +14806,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript oʻchirilgan: vaqt Pekin vaqtining asl qiymatida koʻrsatiladi.",
       "资源包装饰符号": "Resurs paketidagi bezak belgilari",
       "包内字体": "Paket ichidagi shriftlar",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Resurs paketining bitmap shriftidan kelgan ikonkalar (SkyBlock uni xususiyatlar, ko'nikmalar, maxluqlar, ob-havo va boshqalar belgilarini chizish uchun ishlatadi). Har bir ikonka bitta belgi kodi nuqtasiga mos keladi va ustiga keltirilganda ko'rinadi; sahifa CSS sprite yordamida asl rasm piksellarini aniq tiklaydi."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Resurs paketining bitmap shriftidan kelgan ikonkalar (SkyBlock uni xususiyatlar, ko'nikmalar, maxluqlar, ob-havo va boshqalar belgilarini chizish uchun ishlatadi). Har bir ikonka bitta belgi kodi nuqtasiga mos keladi va ustiga keltirilganda ko'rinadi; sahifa CSS sprite yordamida asl rasm piksellarini aniq tiklaydi.",
+      "材质包查看": "Resurs paketini ko'rish",
+      "除版本文件外，其余文件均为一致": "Versiya fayllaridan tashqari, barcha fayllar bir xil.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Bu yerda eng so'nggi resurs paketining barcha fayllari ko'rsatilgan; asl rasmni ko'rish uchun rasmga, mazmunini ko'rish uchun matn fayliga bosing.",
+      "资源包哈希": "Resurs paketining heshi",
+      "图片": "Rasmlar",
+      "文本文件": "Matn fayllari",
+      "其它文件": "Boshqa fayllar"
     },
     "tk": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API üýtgeşme gözegçisi",
@@ -14458,7 +14997,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript öçük: wagt Pekin wagtynyň asyl bahasynda görkezilýär.",
       "资源包装饰符号": "Resurs paketindäki bezeg nyşanlary",
       "包内字体": "Paketiň içindäki şriftler",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Resurs paketiniň bitmap şriftinden gelen ikonkalar (SkyBlock ony häsiýetler, ukyplar, mahluklar, howa we ş.m. nyşanlary çyzmak üçin ulanýar). Her ikonka bir harp kody nokadyna laýyk gelýär we üstüne getirilende görünýär; sahypa CSS sprite bilen asyl suratyň piksellerini takyk dikeldýär."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Resurs paketiniň bitmap şriftinden gelen ikonkalar (SkyBlock ony häsiýetler, ukyplar, mahluklar, howa we ş.m. nyşanlary çyzmak üçin ulanýar). Her ikonka bir harp kody nokadyna laýyk gelýär we üstüne getirilende görünýär; sahypa CSS sprite bilen asyl suratyň piksellerini takyk dikeldýär.",
+      "材质包查看": "Resurs paketlerini görmek",
+      "除版本文件外，其余文件均为一致": "Wersiýa faýllaryndan başga, ähli faýllar deňdir.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Bu ýerde iň soňky resurs paketiniň ähli faýllary görkezilýär; asyl suraty görmek üçin surata, mazmunyny görmek üçin bolsa tekst faýlyna basyň.",
+      "资源包哈希": "Resurs paketiniň heşi",
+      "图片": "Suratlar",
+      "文本文件": "Tekst faýllary",
+      "其它文件": "Beýleki faýllar"
     },
     "tg": {
       "Hypixel SkyBlock API 变更监控台": "Мониторинги тағйироти Hypixel SkyBlock API",
@@ -14642,7 +15188,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript хомӯш аст: вақт бо арзиши аслии вақти Пекин нишон дода мешавад.",
       "资源包装饰符号": "Аломатҳои ороишии бастаҳои захираҳо",
       "包内字体": "Хатҳо дар дохили баста",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Нишонаҳо аз ҳарфи bitmapи бастаи захираҳо (SkyBlock онро барои кашидани аломатҳои хислатҳо, малакаҳо, ҳаюлоҳо, обу ҳаво ва ғайра истифода мебарад). Ҳар нишона ба як нуқтаи коди ҳарф мувофиқат мекунад ва ҳангоми наздик кардани муш намоён мешавад; саҳифа CSS sprite-ро барои дақиқ барқарор кардани пикселҳои тасвири аслӣ истифода мебарад."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Нишонаҳо аз ҳарфи bitmapи бастаи захираҳо (SkyBlock онро барои кашидани аломатҳои хислатҳо, малакаҳо, ҳаюлоҳо, обу ҳаво ва ғайра истифода мебарад). Ҳар нишона ба як нуқтаи коди ҳарф мувофиқат мекунад ва ҳангоми наздик кардани муш намоён мешавад; саҳифа CSS sprite-ро барои дақиқ барқарор кардани пикселҳои тасвири аслӣ истифода мебарад.",
+      "材质包查看": "Дидани бастаи захираҳо",
+      "除版本文件外，其余文件均为一致": "Ғайр аз файлҳои нусха, ҳамаи файлҳо яксонанд.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Дар ин ҷо ҳамаи файлҳои охирин бастаи захираҳо нишон дода шудаанд; барои дидани асл ба расм ва барои дидани мундариҷа ба файли матнӣ клик кунед.",
+      "资源包哈希": "Хэши бастаи захираҳо",
+      "图片": "Расмҳо",
+      "文本文件": "Файлҳои матнӣ",
+      "其它文件": "Файлҳои дигар"
     },
     "mn": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API өөрчлөлтийн хяналт",
@@ -14826,7 +15379,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript унтраалттай: цаг нь Бээжингийн цагийн анхны утгаар харагдана.",
       "资源包装饰符号": "Нөөцийн багцын чимэглэлийн тэмдэг",
       "包内字体": "Багц дахь үсгийн хэлбэрүүд",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Нөөцийн багцын bitmap үсгээс гарагдсан дүрсүүд (SkyBlock үүнийг шинж чанар, ур чадвар, мангас, цаг агаар зэргийн тэмдэг зурахад ашигладаг). Дүрс бүр нэг тэмдгийн кодын цэгтэй тохирч, хулгана дээр ирэхэд харагдана; хуудас CSS sprite ашиглан анхны зургийн пикселийг нарийвчлалтай сэргээнэ."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Нөөцийн багцын bitmap үсгээс гарагдсан дүрсүүд (SkyBlock үүнийг шинж чанар, ур чадвар, мангас, цаг агаар зэргийн тэмдэг зурахад ашигладаг). Дүрс бүр нэг тэмдгийн кодын цэгтэй тохирч, хулгана дээр ирэхэд харагдана; хуудас CSS sprite ашиглан анхны зургийн пикселийг нарийвчлалтай сэргээнэ.",
+      "材质包查看": "Нөөцийн багцыг харах",
+      "除版本文件外，其余文件均为一致": "Хувилбарын файлуудаас бусад бүх файл ижил байна.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Энд хамгийн сүүлийн нөөцийн багцын бүх файлыг харуулж байна; эх зургийг харахын тулд зурган дээр, агуулгыг харахын тулд текст файл дээр дарна уу.",
+      "资源包哈希": "Нөөцийн багцын хэш",
+      "图片": "Зураг",
+      "文本文件": "Текст файл",
+      "其它文件": "Бусад файл"
     },
     "am": {
       "Hypixel SkyBlock API 变更监控台": "የHypixel SkyBlock API ለውጥ መከታተያ ሰሌዳ",
@@ -15010,7 +15570,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ተዘግቷል፦ ጊዜዎች እንደ ቤጂንግ ሰዓት ጥሬ እሴት ይታያሉ።",
       "资源包装饰符号": "የ resource pack ጌጣጌጥ ምልክቶች",
       "包内字体": "በፓኬጅ ውስጥ ያሉ ፎንቶች",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ከ resource pack bitmap ፎንት የመጡ ምስሎች (SkyBlock የባህሪያት፣ የክህሎቶች፣ የጭራቆች፣ የአየር ሁኔታ ወዘተ ምልክቶችን ለመሳል ይጠቀማል)። እያንዳንዱ ምስል ከአንድ የቁምፊ የኮድ ነጥብ ጋር ይዛመዳል እና ሊይዙት ሲቀርቡ ይታያል፤ ገጹ የመጀመሪያውን ምስል ፒክሰሎች በትክክል ለመመለስ CSS sprite ይጠቀማል።"
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ከ resource pack bitmap ፎንት የመጡ ምስሎች (SkyBlock የባህሪያት፣ የክህሎቶች፣ የጭራቆች፣ የአየር ሁኔታ ወዘተ ምልክቶችን ለመሳል ይጠቀማል)። እያንዳንዱ ምስል ከአንድ የቁምፊ የኮድ ነጥብ ጋር ይዛመዳል እና ሊይዙት ሲቀርቡ ይታያል፤ ገጹ የመጀመሪያውን ምስል ፒክሰሎች በትክክል ለመመለስ CSS sprite ይጠቀማል።",
+      "材质包查看": "resource pack ይመልከቱ",
+      "除版本文件外，其余文件均为一致": "ከስሪት ፋይሎች በስተቀር የቀሩት ሁሉም ፋይሎች ተመሳሳይ ናቸው።",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "እዚህ የመጨረሻው resource pack ሁሉም ፋይሎች ይታያሉ፤ ኦሪጅናሉን ምስል ለማየት ምስሉን፣ ይዘቱን ለማየት ደግሞ የጽሑፍ ፋይሉን ጠቅ ያድርጉ።",
+      "资源包哈希": "የresource pack ሃሽ",
+      "图片": "ምስሎች",
+      "文本文件": "የጽሑፍ ፋይሎች",
+      "其它文件": "ሌሎች ፋይሎች"
     },
     "ti": {
       "Hypixel SkyBlock API 变更监控台": "ናይ Hypixel SkyBlock API ለውጢ መከታተሊ",
@@ -15194,7 +15761,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ተዓጽዩ ኣሎ፦ ሰዓት ብናይ መጀመርታ ዋጋ ሰዓት ቤጂንግ ይርአ።",
       "资源包装饰符号": "ምልክታት ጌጣጌጥ ናይ resource pack",
       "包内字体": "ፎንቶች ኣብ ውሽጢ ፓኬጅ",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ምስሎች ካብ bitmap ፎንት ናይ resource pack (SkyBlock ንሱ ንምስልታት ባህሪታት፣ ክእለቶች፣ ጭራቆች፣ ኣየር ወዘተ ይጥቀስ።) ነፍሲ ወከፍ ምስል ምስ ሓደ ነጥቢ ኮድ ፊደል ይመሳሰል፣ ሊይካ ምስ ቀረበ ይርአይ፤ ገጹ ንፒክሰላት ናይ መጀመሪያ ምስል ብትኽክል ንምምላስ CSS sprite ይጥቀም።"
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ምስሎች ካብ bitmap ፎንት ናይ resource pack (SkyBlock ንሱ ንምስልታት ባህሪታት፣ ክእለቶች፣ ጭራቆች፣ ኣየር ወዘተ ይጥቀስ።) ነፍሲ ወከፍ ምስል ምስ ሓደ ነጥቢ ኮድ ፊደል ይመሳሰል፣ ሊይካ ምስ ቀረበ ይርአይ፤ ገጹ ንፒክሰላት ናይ መጀመሪያ ምስል ብትኽክል ንምምላስ CSS sprite ይጥቀም።",
+      "材质包查看": "ናይ ሃብቲ ፓኬጅ ምልከት",
+      "除版本文件外，其余文件均为一致": "ናይ ስሪት ፋይላት ካምስ ዝተረፉ ፋይላት ኩሎም ምሳኻውያን እዮም።",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "ኣብዚ ናይ መጨረሻ ናይ ሃብቲ ፓኬጅ ዝርከቡ ፋይላት ኩሎም ይርአዩ፤ ናይ ቀልጢ ምስል ንምራኣይ ነቲ ምስል፣ ናይ ይዘት ንምራኣይ ድማ ነቲ ናይ ጽሑፍ ፋይል ጠይቕ።",
+      "资源包哈希": "ሃሽ ናይ ሃብቲ ፓኬጅ",
+      "图片": "ምስላት",
+      "文本文件": "ናይ ጽሑፍ ፋይላት",
+      "其它文件": "ካልኦት ፋይላት"
     },
     "so": {
       "Hypixel SkyBlock API 变更监控台": "Kormeerka Isbeddelka Hypixel SkyBlock API",
@@ -15378,7 +15952,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript waa dammaan: waqtiga waxa loo muujinayaa qiimaha asalka ah ee waqtiga Beijing.",
       "资源包装饰符号": "Astaamaha qurxinta ee xirmada kheyraadka",
       "包内字体": "Fontooyinka ku jira xirmada",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Astaamo ka yimid font-ka bitmap ee xirmada kheyraadka (SkyBlock waxay u isticmaashaa inay ku sawirto astaamaha sifooyinka, xirfadaha, bahalada, cimilada iwm). Astaamo kasta waxay u dhigantaa hal dhibcood oo kood xaraf ah waxaana la arki karaa marka la dul saaro jiirka; bogu wuxuu isticmaalaa CSS sprite si uu si sax ah u soo celiyo pixels-ka sawirka asalka ah."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Astaamo ka yimid font-ka bitmap ee xirmada kheyraadka (SkyBlock waxay u isticmaashaa inay ku sawirto astaamaha sifooyinka, xirfadaha, bahalada, cimilada iwm). Astaamo kasta waxay u dhigantaa hal dhibcood oo kood xaraf ah waxaana la arki karaa marka la dul saaro jiirka; bogu wuxuu isticmaalaa CSS sprite si uu si sax ah u soo celiyo pixels-ka sawirka asalka ah.",
+      "材质包查看": "Eeg xirmada kheyraadka",
+      "除版本文件外，其余文件均为一致": "Dhammaan faylasha waa isku mid, marka laga reebo faylasha nooca.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Halkan waxaa lagu muujiyay dhammaan faylasha xirmada kheyraadka ee ugu dambeysay; dhagsii sawirka si aad u aragto kan asalka ah, ama faylka qoraalka si aad u aragto waxa ku jira.",
+      "资源包哈希": "Hashda xirmada kheyraadka",
+      "图片": "Sawirrada",
+      "文本文件": "Faylasha qoraalka",
+      "其它文件": "Faylasha kale"
     },
     "sw": {
       "Hypixel SkyBlock API 变更监控台": "Dashibodi ya Ufuatiliaji wa Mabadiliko ya Hypixel SkyBlock API",
@@ -15562,7 +16143,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript imezimwa: muda unaonyeshwa kwa thamani halisi ya saa za Beijing.",
       "资源包装饰符号": "Alama za mapambo kutoka kwenye pakiti za rasilimali",
       "包内字体": "Fonti ndani ya pakiti",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Aikoni kutoka kwenye fonti ya bitmap ya pakiti ya rasilimali (SkyBlock huitumia kuchora alama za sifa, ujuzi, wanyama wa kutisha, hali ya hewa, n.k.). Kila aikoni inalingana na nukta moja ya msimbo wa herufi na inaonekana unapoelekeza kipanya; ukurasa unatumia CSS sprite kuzalisha upya pikseli za picha asili kwa usahihi."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Aikoni kutoka kwenye fonti ya bitmap ya pakiti ya rasilimali (SkyBlock huitumia kuchora alama za sifa, ujuzi, wanyama wa kutisha, hali ya hewa, n.k.). Kila aikoni inalingana na nukta moja ya msimbo wa herufi na inaonekana unapoelekeza kipanya; ukurasa unatumia CSS sprite kuzalisha upya pikseli za picha asili kwa usahihi.",
+      "材质包查看": "Tazama pakiti za rasilimali",
+      "除版本文件外，其余文件均为一致": "Faili zote ni sawa, isipokuwa faili za toleo.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Hapa zinaonyeshwa faili zote za pakiti ya rasilimali ya hivi karibuni; bofya picha ili kuona asili, au faili ya maandishi ili kuona yaliyomo.",
+      "资源包哈希": "Hashi ya pakiti ya rasilimali",
+      "图片": "Picha",
+      "文本文件": "Faili za maandishi",
+      "其它文件": "Faili nyingine"
     },
     "rw": {
       "Hypixel SkyBlock API 变更监控台": "Ikigo cyo gukurikirana impinduka za Hypixel SkyBlock API",
@@ -15746,7 +16334,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript yafunze: igihe kigaragazwa nk'agaciro k'umwimerere k'igihe cya Beijing.",
       "资源包装饰符号": "Ibimenyetso byo gushushanya biva muri paki y'ibikoresho",
       "包内字体": "Imyandikire iri muri paki",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ibimenyetso biva muri imyandikire ya bitmap ya paki y'ibikoresho (SkyBlock ikoresha iyi kugirango ishushanye ibimenyetso by'ubushobozi, ubumenyi, ibinyabuzima biteye ubwoba, ikirere n'ibindi). Buri kimenyetso gihuje n'icyerekezo kimwe cy'ikode y'inyuguti kandi kiboneka muguhuza iperereza; urupapuro rukoresha CSS sprite kugirango rusubize neza pikseli z'ishusho y'umwimerere."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ibimenyetso biva muri imyandikire ya bitmap ya paki y'ibikoresho (SkyBlock ikoresha iyi kugirango ishushanye ibimenyetso by'ubushobozi, ubumenyi, ibinyabuzima biteye ubwoba, ikirere n'ibindi). Buri kimenyetso gihuje n'icyerekezo kimwe cy'ikode y'inyuguti kandi kiboneka muguhuza iperereza; urupapuro rukoresha CSS sprite kugirango rusubize neza pikseli z'ishusho y'umwimerere.",
+      "材质包查看": "Reba amapaki y'ibikoresho",
+      "除版本文件外，其余文件均为一致": "Inyandiko zose zirasa, usibye inyandiko z'ubwoko.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Hano hagaragazwa inyandiko zose za paki y'ibikoresho iheruka; kanda ku shusho kugira urebe iy'umwimerere, cyangwa ku nyandiko y'anditse kugira urebe ibirimo.",
+      "资源包哈希": "Hash ya paki y'ibikoresho",
+      "图片": "Amashusho",
+      "文本文件": "Inyandiko z'anditse",
+      "其它文件": "Zindi nyandiko"
     },
     "zu": {
       "Hypixel SkyBlock API 变更监控台": "Idashibhodi yokuqapha izinguquko ze-Hypixel SkyBlock API",
@@ -15930,7 +16525,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "I-JavaScript ivaliwe: isikhathi siboniswa ngenani lokuqala lesikhathi saseBeijing.",
       "资源包装饰符号": "Izimpawu zokuhlobisa ezivela kuphakethe lomthombo",
       "包内字体": "Amafonti ngaphakathi kwephakethe",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ama-icon avela kufonti ye-bitmap yephakethe lomthombo (i-SkyBlock iyisebenzisela ukudweba izimpawu zezimfanelo, amakhono, izilo, isimo sezulu, njll). I-icon ngayinye ihambisana nephuzu lekhodi yohlamvu elilodwa futhi ibonakala lapho igundane lilenga kuyo; ikhasi lisebenzisa i-CSS sprite ukuze likhiqize kabusha amaphikseli esithombe sokuqala ngokunembile."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ama-icon avela kufonti ye-bitmap yephakethe lomthombo (i-SkyBlock iyisebenzisela ukudweba izimpawu zezimfanelo, amakhono, izilo, isimo sezulu, njll). I-icon ngayinye ihambisana nephuzu lekhodi yohlamvu elilodwa futhi ibonakala lapho igundane lilenga kuyo; ikhasi lisebenzisa i-CSS sprite ukuze likhiqize kabusha amaphikseli esithombe sokuqala ngokunembile.",
+      "材质包查看": "Buka iphakethe lomthombo",
+      "除版本文件外，其余文件均为一致": "Wonke amafayela ayafana, ngaphandle kwamafayela enguqulo.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Lapha kukhonjiswa wonke amafayela ephakethe lomthombo lakamuva; chofoza isithombe ukuze ubone esokuqala, noma ifayela lombhalo ukuze ubone okuqukethwe kwalo.",
+      "资源包哈希": "I-hash yephakethe lomthombo",
+      "图片": "Izithombe",
+      "文本文件": "Amafayela ombhalo",
+      "其它文件": "Amanye amafayela"
     },
     "xh": {
       "Hypixel SkyBlock API 变更监控台": "Idashibhodi yokujonga utshintsho lwe-Hypixel SkyBlock API",
@@ -16114,7 +16716,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "I-JavaScript ivaliwe: ixesha liboniswa ngexabiso loqobo lexesha laseBeijing.",
       "资源包装饰符号": "Iimpawu zokuhombisa ezivela kwipakethi yemithombo",
       "包内字体": "Iifonti ngaphakathi kwepakethi",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ii-icon ezivela kufonti ye-bitmap yepakethi yemithombo (i-SkyBlock izisebenzisela ukuzoba iimpawu zeempawu, izakhono, izilwanyana ezoyikisayo, imozulu, njl). I-icon nganye ihambelana nenqaku elinye lekhowudi yoonobumba kwaye ibonakala xa imouse ijinga kuyo; iphepha lisebenzisa i-CSS sprite ukuvelisa kwakhona iipikseli zomfanekiso wokuqala ngokuchanekileyo."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ii-icon ezivela kufonti ye-bitmap yepakethi yemithombo (i-SkyBlock izisebenzisela ukuzoba iimpawu zeempawu, izakhono, izilwanyana ezoyikisayo, imozulu, njl). I-icon nganye ihambelana nenqaku elinye lekhowudi yoonobumba kwaye ibonakala xa imouse ijinga kuyo; iphepha lisebenzisa i-CSS sprite ukuvelisa kwakhona iipikseli zomfanekiso wokuqala ngokuchanekileyo.",
+      "材质包查看": "Jonga ipakethi yemithombo",
+      "除版本文件外，其余文件均为一致": "Zonke iifayili ziyafana, ngaphandle kweefayili zenguqulelo.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Apha kuboniswa zonke iifayili zepakethi yemithombo yamva nje; cofa kumfanekiso ukuze ubone owokuqala, okanye kwifayili yokubhala ukuze ubone umxholo wayo.",
+      "资源包哈希": "I-hash yepakethi yemithombo",
+      "图片": "Imifanekiso",
+      "文本文件": "Iifayili zokubhala",
+      "其它文件": "Ezinye iifayili"
     },
     "ha": {
       "Hypixel SkyBlock API 变更监控台": "Babban allo na sa ido kan canje-canjen Hypixel SkyBlock API",
@@ -16298,7 +16907,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "An kashe JavaScript: ana nuna lokuta a matsayin ainihin ƙimar lokacin Beijing.",
       "资源包装饰符号": "Alamomin ado daga fakitin albarkatu",
       "包内字体": "Fonts a cikin fakitin",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Alamomi daga font din bitmap na fakitin albarkatu (SkyBlock yana amfani da shi don zana alamomin halaye, basira, dodanni, yanayi, da sauransu). Kowace alama tana daidaita da wani batu na lambar harafi ɗaya kuma ana iya gani lokacin da aka ratsa linzamin kwamfuta a kanta; shafin yana amfani da CSS sprite don sake haifar da piksel na asalin hoton daidai."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Alamomi daga font din bitmap na fakitin albarkatu (SkyBlock yana amfani da shi don zana alamomin halaye, basira, dodanni, yanayi, da sauransu). Kowace alama tana daidaita da wani batu na lambar harafi ɗaya kuma ana iya gani lokacin da aka ratsa linzamin kwamfuta a kanta; shafin yana amfani da CSS sprite don sake haifar da piksel na asalin hoton daidai.",
+      "材质包查看": "Duba resource pack",
+      "除版本文件外，其余文件均为一致": "Duk da fayilolin sigar, sauran duk fayilolin iri ɗaya ne.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Anan an nuna dukkan fayilolin resource pack na kwanan nan; danna hoto don ganin ainihinsa, ko fayil ɗin rubutu don ganin abin da ke cikinsa.",
+      "资源包哈希": "Hash ɗin resource pack",
+      "图片": "Hotuna",
+      "文本文件": "Fayilolin rubutu",
+      "其它文件": "Sauran fayiloli"
     },
     "ig": {
       "Hypixel SkyBlock API 变更监控台": "Ebe nlekọta mgbanwe Hypixel SkyBlock API",
@@ -16482,7 +17098,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "Agbanyụrụ JavaScript: a na-egosi oge dịka uru mbụ nke oge Beijing.",
       "资源包装饰符号": "Akara mma sitere na ngwugwu akụrụngwa",
       "包内字体": "Font dị n'ime ngwugwu",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Akara sitere na font bitmap nke ngwugwu akụrụngwa (SkyBlock ji ya ese akara njirimara, nkà, anụ ọjọọ, ihu igwe, wdg). Akara ọ bụla kwekọrọ n'otu ebe koodu mkpụrụedemede ma a na-ahụ ya mgbe a na-efegharị oke òké na ya; ibe ahụ na-eji CSS sprite megharịa piksel nke onyonyo mbụ n'ụzọ ziri ezi."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Akara sitere na font bitmap nke ngwugwu akụrụngwa (SkyBlock ji ya ese akara njirimara, nkà, anụ ọjọọ, ihu igwe, wdg). Akara ọ bụla kwekọrọ n'otu ebe koodu mkpụrụedemede ma a na-ahụ ya mgbe a na-efegharị oke òké na ya; ibe ahụ na-eji CSS sprite megharịa piksel nke onyonyo mbụ n'ụzọ ziri ezi.",
+      "材质包查看": "Lee ngwugwu akụrụngwa",
+      "除版本文件外，其余文件均为一致": "Ewezuga faịlụ nsụgharị, faịlụ ndị ọzọ niile bụ otu.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Ebe a ka egosipụtara faịlụ niile nke ngwugwu akụrụngwa kachasị ọhụrụ; pịa na foto ka ị hụ nke mbụ, ma ọ bụ na faịlụ ederede ka ị hụ ihe dị na ya.",
+      "资源包哈希": "Hash nke ngwugwu akụrụngwa",
+      "图片": "Foto",
+      "文本文件": "Faịlụ ederede",
+      "其它文件": "Faịlụ ndị ọzọ"
     },
     "yo": {
       "Hypixel SkyBlock API 变更监控台": "Pátákó ìṣọ́ àwọn ìyípadà Hypixel SkyBlock API",
@@ -16666,7 +17289,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ti wa ni pipa: a ṣe àfihàn àkókò pẹ̀lú iye àkọ́kọ́ ti àkókò Beijing.",
       "资源包装饰符号": "Àwọn àmì ọ̀ṣọ́ láti inú pákì ohun àmúlò",
       "包内字体": "Àwọn fọ́ǹtì nínú pákì",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Àwọn àmì láti inú fọ́ǹtì bitmap ti pákì ohun àmúlò (SkyBlock ń lò ó láti yàwòrán àwọn àmì àbínibí, ọgbọ́n, ẹranko apanirun, ojú-ọjọ́, àti bẹ́ẹ̀ bẹ́ẹ̀ lọ). Àmì kọọkan bá koodu lẹ́tà kan mu, a sì lè rí i nígbà tí a bá gbe asẹ́wẹ̀ lé e; ojú-ìwé náà ń lo CSS sprite láti ṣe àtúnṣe pìksẹ̀lì àwòrán àtọ̀runwá náà ní pípè."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Àwọn àmì láti inú fọ́ǹtì bitmap ti pákì ohun àmúlò (SkyBlock ń lò ó láti yàwòrán àwọn àmì àbínibí, ọgbọ́n, ẹranko apanirun, ojú-ọjọ́, àti bẹ́ẹ̀ bẹ́ẹ̀ lọ). Àmì kọọkan bá koodu lẹ́tà kan mu, a sì lè rí i nígbà tí a bá gbe asẹ́wẹ̀ lé e; ojú-ìwé náà ń lo CSS sprite láti ṣe àtúnṣe pìksẹ̀lì àwòrán àtọ̀runwá náà ní pípè.",
+      "材质包查看": "Wo àwọn pákì ohun àmúlò",
+      "除版本文件外，其余文件均为一致": "Àyàfi àwọn fáìlì ẹ̀yà, gbogbo àwọn fáìlì yókù jọra.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Níbí ni a ti hàn gbogbo àwọn fáìlì pákì ohun àmúlò tuntun; tẹ àwòrán kí o le rí èyí àtọwọdá, tàbí tẹ fáìlì ọ̀rọ kí o le rí ohun tí ó wà nínú.",
+      "资源包哈希": "Háṣì pákì ohun àmúlò",
+      "图片": "Àwọn àwòrán",
+      "文本文件": "Àwọn fáìlì ọ̀rọ",
+      "其它文件": "Àwọn fáìlì mìíràn"
     },
     "mg": {
       "Hypixel SkyBlock API 变更监控台": "Tabilaon'ny fanaraha-maso ny fiovan'ny Hypixel SkyBlock API",
@@ -16850,7 +17480,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "Mihidy ny JavaScript: aseho amin'ny sandan'ny ora Beijing tany am-boalohany ny ora.",
       "资源包装饰符号": "Marika haingo avy amin'ny fonosana loharano",
       "包内字体": "Endri-tsoratra ao anatin'ny fonosana",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Kisary avy amin'ny endri-tsoratra bitmap an'ny fonosana loharano (SkyBlock mampiasa azy hanandratana ny mariky ny toetra, fahaiza-manao, biby, toetr'andro, sns). Ny kisary tsirairay dia mifanaraka amin'ny teboka kaody litera iray ary hita rehefa apetraka eo amboniny ny totozy; ny pejy dia mampiasa CSS sprite hamerenana tsara ny pikselin'ny sary tany am-boalohany."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Kisary avy amin'ny endri-tsoratra bitmap an'ny fonosana loharano (SkyBlock mampiasa azy hanandratana ny mariky ny toetra, fahaiza-manao, biby, toetr'andro, sns). Ny kisary tsirairay dia mifanaraka amin'ny teboka kaody litera iray ary hita rehefa apetraka eo amboniny ny totozy; ny pejy dia mampiasa CSS sprite hamerenana tsara ny pikselin'ny sary tany am-boalohany.",
+      "材质包查看": "Jery fonosana loharano",
+      "除版本文件外，其余文件均为一致": "Ny rakitra rehetra dia mitovy, afa-tsy ny rakitra dikan-teny.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Eto dia aseho ny rakitra rehetra amin'ny fonosana loharano farany indrindra; tsindrio ny sary hijerena ny tena izy, na ny rakitra lahatsoratra hijerena ny votoatiny.",
+      "资源包哈希": "Hash an'ny fonosana loharano",
+      "图片": "Sary",
+      "文本文件": "Rakitra lahatsoratra",
+      "其它文件": "Rakitra hafa"
     },
     "ht": {
       "Hypixel SkyBlock API 变更监控台": "Tablo siveyans chanjman API Hypixel SkyBlock",
@@ -17034,7 +17671,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript dezaktive: lè yo parèt kòm valè brit nan lè Beijing.",
       "资源包装饰符号": "Senbòl dekoratif ki soti nan pake resous yo",
       "包内字体": "Polis andedan pake a",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikon ki soti nan polis bitmap pake resous yo (SkyBlock sèvi ak li pou trase senbòl atribi, konpetans, monstr, move tan, elatriye). Chak ikon koresponn ak yon pwen kòd karaktè epi yo ka wè li lè ou pase sourit la sou li; paj la sèvi ak CSS sprite pou repwodui egzakteman piksèl yo nan imaj orijinal la."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikon ki soti nan polis bitmap pake resous yo (SkyBlock sèvi ak li pou trase senbòl atribi, konpetans, monstr, move tan, elatriye). Chak ikon koresponn ak yon pwen kòd karaktè epi yo ka wè li lè ou pase sourit la sou li; paj la sèvi ak CSS sprite pou repwodui egzakteman piksèl yo nan imaj orijinal la.",
+      "材质包查看": "Wè pake resous",
+      "除版本文件外，其余文件均为一致": "Tout fichye yo idantik, eksepte fichye vèsyon yo.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Isit la yo montre tout fichye yo nan pake resous ki pi resan an; klike sou yon imaj pou wè orijinal la, oswa sou yon fichye tèks pou wè sa ki ladan l.",
+      "资源包哈希": "Hash pake resous",
+      "图片": "Imaj",
+      "文本文件": "Fichye tèks",
+      "其它文件": "Lòt fichye"
     },
     "qu": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API hukmanyay qhawana",
@@ -17218,7 +17862,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript wichqasqa: pacha Beijing pachap qallariy chaninpi rikuchikun.",
       "资源包装饰符号": "Recurso paketmanta adorno sinp'akuna",
       "包内字体": "Paket ukhupi fontkuna",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Recurso paketpa bitmap fontninmanta hamuq ikonokuna (SkyBlock kaywan atributo, habilidad, monstruo, tiempo sinp'akunata dibujay). Sapa ikon huk caracter código puntuman tupan, hawapi qaway kuyta atin; p'anqa CSS spritewan ñawpaq rikch'aypa pikselninta allinlla kutichiy."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Recurso paketpa bitmap fontninmanta hamuq ikonokuna (SkyBlock kaywan atributo, habilidad, monstruo, tiempo sinp'akunata dibujay). Sapa ikon huk caracter código puntuman tupan, hawapi qaway kuyta atin; p'anqa CSS spritewan ñawpaq rikch'aypa pikselninta allinlla kutichiy.",
+      "材质包查看": "Recurso paket qhaway",
+      "除版本文件外，其余文件均为一致": "Versión archivukunata wanachaspa, llapan archivukunaqa kaqllam kanku.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Kaypiqa qhipa recurso paketpa llapan archivunkuna rikuchisqa kanku; siq'ita rikunaykipaq siq'ita, imayayta rikunaykipaqqa qillqa archivita ñit'iy.",
+      "资源包哈希": "Recurso paketpa hash",
+      "图片": "Siq'ikuna",
+      "文本文件": "Qillqa archivukuna",
+      "其它文件": "Wak archivukuna"
     },
     "gn": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API ñemoambue jehechaha",
@@ -17402,7 +18053,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript oĩmbýma: umi aravo ojekuaauka ijypyguáva ramo aravo Pekíng pegua.",
       "资源包装饰符号": "Adorno símbolos recurso paket pegua",
       "包内字体": "Fontkuna paket ryepýpe",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Íconos recurso paket bitmap font pegua (SkyBlock oipuru atributo, habilidad, monstruo, tiempo símbolos ombosako'i hag̃ua). Sapa ícono peteĩ carácter código puntu rehe ojogua, ojehecha haguã ojeheja jepi; kuatia heepy CSS sprite oipuru ta'ãnga ypy pegua píxeles omboguata porã haguã."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Íconos recurso paket bitmap font pegua (SkyBlock oipuru atributo, habilidad, monstruo, tiempo símbolos ombosako'i hag̃ua). Sapa ícono peteĩ carácter código puntu rehe ojogua, ojehecha haguã ojeheja jepi; kuatia heepy CSS sprite oipuru ta'ãnga ypy pegua píxeles omboguata porã haguã.",
+      "材质包查看": "Ehecha Resource pack",
+      "除版本文件外，其余文件均为一致": "Versión kuatia ni'ã, ambue kuatia oĩmbáva ojogua.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Akuã ojehechauka opaite kuatia Resource pack pahápegua; ehecha hag̃ua ta'ãnga orihinal, ejapó ta'ãngáre; ehecha hag̃ua hendápe, ejapó kuatia ñe'ẽme.",
+      "资源包哈希": "Resource pack hesha",
+      "图片": "Ta'ãnga",
+      "文本文件": "Kuatia ñe'ẽ",
+      "其它文件": "Kuatia ambue"
     },
     "mi": {
       "Hypixel SkyBlock API 变更监控台": "Aroturuki huringa API Hypixel SkyBlock",
@@ -17586,7 +18244,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "Kua monokia te JavaScript: ka whakaaturia te wā ki te uara taketake o te wā o Beijing.",
       "资源包装饰符号": "Ngā tohu whakapaipai mai i te pōkai rauemi",
       "包内字体": "Ngā momotuhi i roto i te pōkai",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ngā tohu mai i te momotuhi bitmap o te pōkai rauemi (ka whakamahia e SkyBlock ki te tuhi i ngā tohu mō ngā huatanga, pūkenga, taniwha, huarere, aha atu). Ka hāngai ia tohu ki tētahi waehere tohu kotahi, ka kitea i te whakairitanga o te kiore; ka whakamahia e te whārangi te CSS sprite hei whakaputa tika i ngā pika o te atahanga taketake."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ngā tohu mai i te momotuhi bitmap o te pōkai rauemi (ka whakamahia e SkyBlock ki te tuhi i ngā tohu mō ngā huatanga, pūkenga, taniwha, huarere, aha atu). Ka hāngai ia tohu ki tētahi waehere tohu kotahi, ka kitea i te whakairitanga o te kiore; ka whakamahia e te whārangi te CSS sprite hei whakaputa tika i ngā pika o te atahanga taketake.",
+      "材质包查看": "Tirohia te pōkai rauemi",
+      "除版本文件外，其余文件均为一致": "He rite ngā kōnae katoa, haunga ngā kōnae putanga.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Kei konei ngā kōnae katoa o te pōkai rauemi hou rawa; pāwhiritia te whakaahua kia kite i te mea taketake, te kōnae kupu rānei kia kite i ngā ihirangi.",
+      "资源包哈希": "Te hash o te pōkai rauemi",
+      "图片": "Ngā whakaahua",
+      "文本文件": "Ngā kōnae kupu",
+      "其它文件": "Ngā kōnae kē"
     },
     "sm": {
       "Hypixel SkyBlock API 变更监控台": "Va'aiga suiga API Hypixel SkyBlock",
@@ -17770,7 +18435,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "Ua tapē le JavaScript: e fa'aalia le taimi i le taua muamua o le taimi o Beijing.",
       "资源包装饰符号": "Fa'ailoga teuteu mai i le pōkai punaoa",
       "包内字体": "Fonga i totonu o le pōkai",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Aikona mai i le fonga bitmap o le pōkai punaoa (fa'aaoga e SkyBlock e tusia ai fa'ailoga o uiga, tomai, manu fe'ai, tau, ma isi). E fetaui lava aikona ta'itasi ma le tasi pona o le code o le mataitusi, ma e va'aia pe a tu'u le isu i luga; fa'aaoga e le itulau le CSS sprite e toe gaosia sa'o ai pika o le ata muamua."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Aikona mai i le fonga bitmap o le pōkai punaoa (fa'aaoga e SkyBlock e tusia ai fa'ailoga o uiga, tomai, manu fe'ai, tau, ma isi). E fetaui lava aikona ta'itasi ma le tasi pona o le code o le mataitusi, ma e va'aia pe a tu'u le isu i luga; fa'aaoga e le itulau le CSS sprite e toe gaosia sa'o ai pika o le ata muamua.",
+      "材质包查看": "Va'ai le pepa o punaoa",
+      "除版本文件外，其余文件均为一致": "E tutusa uma faila, se'i vagana ai faila o le lomiga.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "O iinei o lo'o fa'aalia uma ai faila o le pepa o punaoa lata mai; kiliki le ata e va'ai le uluai ata, po'o le faila tusitusi e va'ai le anotusi.",
+      "资源包哈希": "Le hash o le pepa o punaoa",
+      "图片": "Ata",
+      "文本文件": "Faila tusitusi",
+      "其它文件": "Isi faila"
     },
     "to": {
       "Hypixel SkyBlock API 变更监控台": "Sio ki he ngaahi liliu API Hypixel SkyBlock",
@@ -17954,7 +18626,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "ʻOku tapuni ʻa e JavaScript: ʻoku fakahā ʻa e taimi ʻi he mahuʻinga tupuʻi ʻo e taimi ʻo Beijing.",
       "资源包装饰符号": "Ngaahi faka'ilonga fakamasila mei he pakitī koloa",
       "包内字体": "Ngaahi fonti i loto he pakitī",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ngaahi aikoni mei he fonti bitmap ʻo e pakitī koloa (ʻoku fakaʻaongaʻi ʻe SkyBlock ke taʻofi ʻaki ʻa e ngaahi faka'ilonga ʻo e ʻulungaanga, poto, meisi, ʻeá mo e ala me'a). ʻOku fito ʻa e aikoni takitahi mo ha code point ʻe taha, pea ʻoku sio ki ai ʻi he fakalaka ʻa e kiore; ʻoku fakaʻaongaʻi ʻe he peesi ʻa e CSS sprite ke toe fakaʻatu tonu ʻa e pixels ʻo e ʻata fakamuimui."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ngaahi aikoni mei he fonti bitmap ʻo e pakitī koloa (ʻoku fakaʻaongaʻi ʻe SkyBlock ke taʻofi ʻaki ʻa e ngaahi faka'ilonga ʻo e ʻulungaanga, poto, meisi, ʻeá mo e ala me'a). ʻOku fito ʻa e aikoni takitahi mo ha code point ʻe taha, pea ʻoku sio ki ai ʻi he fakalaka ʻa e kiore; ʻoku fakaʻaongaʻi ʻe he peesi ʻa e CSS sprite ke toe fakaʻatu tonu ʻa e pixels ʻo e ʻata fakamuimui.",
+      "材质包查看": "Sio ki he pakitī koloa",
+      "除版本文件外，其余文件均为一致": "ʻOku tatau ʻa e ngaahi faile kotoa, tukukehe ʻa e ngaahi faile fakafika.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "ʻOku fakaʻaliʻali heni ʻa e ngaahi faile kotoa ʻo e pakitī koloa foʻou; sio ki he ʻimisi fakamuimui ʻaki e lomiʻi ʻa e ʻimisi, pe sio ki he kakano ʻaki e lomiʻi ʻa e faile tohi.",
+      "资源包哈希": "Ko e hash ʻo e pakitī koloa",
+      "图片": "Ngaahi ʻimisi",
+      "文本文件": "Ngaahi faile tohi",
+      "其它文件": "Ngaahi faile kehe"
     },
     "fj": {
       "Hypixel SkyBlock API 变更监控台": "Dikeva ni veisau API Hypixel SkyBlock",
@@ -18138,7 +18817,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "Sa sega ni vakayagataki na JavaScript: e vakaraitaki na gauna me vaka na ivakaraitaki dina ni gauna Beijing.",
       "资源包装饰符号": "Na ivakatakila vakaiyacayaca mai na pake ni iyaya",
       "包内字体": "Na fonti e loma na pake",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Na aikoni mai na fonti bitmap ni pake ni iyaya (SkyBlock e vakayagataka me kaciaka kina na ivakatakila ni cala, vuku, manumanu, draki, kecega). E dua ga na aikoni e veisau kei na dua na code point, e raici beka ni sa qai vakararavi na isu; e vakayagataka na tabana na CSS sprite me vakaduavatataka na pixels ni iyalayala taumada."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Na aikoni mai na fonti bitmap ni pake ni iyaya (SkyBlock e vakayagataka me kaciaka kina na ivakatakila ni cala, vuku, manumanu, draki, kecega). E dua ga na aikoni e veisau kei na dua na code point, e raici beka ni sa qai vakararavi na isu; e vakayagataka na tabana na CSS sprite me vakaduavatataka na pixels ni iyalayala taumada.",
+      "材质包查看": "Raica na pake ni iyaya",
+      "除版本文件外，其余文件均为一致": "Na faili kecega e tatau, ke sega na faili ni vakatulewa.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "E raica tiko eke na faili kecega ni pake ni iyaya vou duadua; raica na iyaloyalo taumada ni o raica na iyaloyalo, se raica na kena iwewe ni o raica na faili ni volavola.",
+      "资源包哈希": "Na hash ni pake ni iyaya",
+      "图片": "Na iyaloyalo",
+      "文本文件": "Na faili ni volavola",
+      "其它文件": "Na faili tale"
     },
     "haw": {
       "Hypixel SkyBlock API 变更监控台": "Kiaʻi hoʻololi API Hypixel SkyBlock",
@@ -18322,7 +19008,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "Ua pio ʻo JavaScript: hōʻike ʻia nā manawa ma ke ʻano o ka manawa Beijing maoli.",
       "资源包装饰符号": "Nā hōʻailona hoʻonani mai ka pūʻolo kumuwaiwai",
       "包内字体": "Nā palapala ma loko o ka pūʻolo",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Nā ikona mai ka palapala bitmap o ka pūʻolo kumuwaiwai (hoʻohana ʻo SkyBlock iā ia e kaha ai i nā hōʻailona o nā ʻano, nā mākau, nā holoholona weliweli, ke aniau, a pēlā aku). Hoʻokahi kiko koho ʻano e pili ai kēlā me kēia ikona, ʻike ʻia ia i ka wā e kau ai ka ʻiole ma luna; hoʻohana ka ʻaoʻao i ka CSS sprite e hana hou pono ai i nā pika o ke kiʻi kumu."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Nā ikona mai ka palapala bitmap o ka pūʻolo kumuwaiwai (hoʻohana ʻo SkyBlock iā ia e kaha ai i nā hōʻailona o nā ʻano, nā mākau, nā holoholona weliweli, ke aniau, a pēlā aku). Hoʻokahi kiko koho ʻano e pili ai kēlā me kēia ikona, ʻike ʻia ia i ka wā e kau ai ka ʻiole ma luna; hoʻohana ka ʻaoʻao i ka CSS sprite e hana hou pono ai i nā pika o ke kiʻi kumu.",
+      "材质包查看": "Nānā i ka pūʻolo kumuwaiwai",
+      "除版本文件外，其余文件均为一致": "Ua like nā faila a pau, koe wale nō nā faila mana.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Hōʻike ʻia ma ʻaneʻi nā faila a pau o ka pūʻolo kumuwaiwai hou loa; kaomi i ke kiʻi e ʻike i ke kumu, a i ka faila kikokikona e ʻike i kona ʻike.",
+      "资源包哈希": "Ka hash o ka pūʻolo kumuwaiwai",
+      "图片": "Nā kiʻi",
+      "文本文件": "Nā faila kikokikona",
+      "其它文件": "Nā faila ʻē aʻe"
     },
     "kl": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API allannguutinik nakkutilliineq",
@@ -18506,7 +19199,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript matuneqarpoq: nalunaaquttat Beijing nalunaaquttaannik takutinneqarput.",
       "资源包装饰符号": "Dekorativit symbolit resource-pakimeersut",
       "包内字体": "Fontit pakimi",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikonit resource-paki bitmap-fontist (SkyBlock atoraaq sajatuinermut, pikkorissarnermut, arfartunut, silap inuaanut il.il. sajatuinermut). Ikonit tamarmik ataatsimut code-punktiinut naleqquttut, musaraq qullermut isikkarlugu takuneqarsinnaapput; saddle CSS-sprite atorlugu pikselit nassiussaaq."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "Ikonit resource-paki bitmap-fontist (SkyBlock atoraaq sajatuinermut, pikkorissarnermut, arfartunut, silap inuaanut il.il. sajatuinermut). Ikonit tamarmik ataatsimut code-punktiinut naleqquttut, musaraq qullermut isikkarlugu takuneqarsinnaapput; saddle CSS-sprite atorlugu pikselit nassiussaaq.",
+      "材质包查看": "Resource pack takukkit",
+      "除版本文件外，其余文件均为一致": "Fiilit tamarmik assuuput, versio-fiilit kisiat assuungitsut.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "Uani takutinneqarput koersorsuaq resource pack-imi fiilit tamarmik; assilersuaq takujumallugu assilerit, imaluunniit tekst-fiili takujumallugu klikkit.",
+      "资源包哈希": "Hash resource pack-imi",
+      "图片": "Assilerit",
+      "文本文件": "Tekst-fiilit",
+      "其它文件": "Allat fiilit"
     },
     "iu": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API ᐊᓪᓚᖑᔾᔪᓂᒃ ᑕᑯᒥᓐᓂᐊᕈᑎ",
@@ -18690,7 +19390,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript ᓄᒃᑕᖅᑕᐅᓯᒪᔪᖅ: ᐃᑲᕐᕋᑦ ᑕᑯᑎᑕᐅᔪᑦ Beijing ᐃᑲᕐᕋᖓᓂ.",
       "资源包装饰符号": "ᕆᓴᐅᔭᔅ ᐹᒃᑦ ᑕᑯᓐᓇᕋᔭᒃᓯᒪᔪᑦ ᑕᐃᒃᓯᒋᔭᐅᔪᑦ",
       "包内字体": "ᐹᒃᑦ ᐅᖃᐅᓯᐅᑎᖏᑦ",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ᕆᓴᐅᔭᔅ ᐹᒃᑦ ᐱᒋᐊᖅᑕᐅᔪᑦ ᐅᖃᐅᓯᐅᑎᖏᓐᓂᑦ ᑕᑯᓕᒫᑦ (SkyBlock ᑕᐃᒃᓯᒋᐊᖅᐸᑦ ᐱᖁᑎᓂᑦ, ᖃᐅᔨᒪᔭᕐᓂᑦ, ᕙᓕᑎᑦ, ᑯᔭᐅᓯᑦ ᐃᓚᐅᓕᑦ). ᑕᑯᓕᒫᑦ ᐅᖃᐅᓯᐅᑎᐅᑉ ᑯᑦ ᑕᑕᕐᓇᖅᑕᐅᔪᑦ ᐊᑕᐅᓯᖅ ᑭᒡᒐᖅᑐᐃᔪᑦ, ᐊᒥᓱᑦᑕᐅᖅ ᑕᑯᔭᕆᐊᖃᖅᐸᑦ; ᑕᑕᕐᓇᖅᑕᐅᔪᑦ CSS sprite ᐊᑐᖅᑕᐅᕗᖅ ᐱᔭᕐᓂᑦ ᐱᒋᐊᖅᑕᐅᔪᑦ ᐱᖃᑎᖏᑦ ᑕᑯᔭᕆᐊᖃᖅᐸᑦ."
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ᕆᓴᐅᔭᔅ ᐹᒃᑦ ᐱᒋᐊᖅᑕᐅᔪᑦ ᐅᖃᐅᓯᐅᑎᖏᓐᓂᑦ ᑕᑯᓕᒫᑦ (SkyBlock ᑕᐃᒃᓯᒋᐊᖅᐸᑦ ᐱᖁᑎᓂᑦ, ᖃᐅᔨᒪᔭᕐᓂᑦ, ᕙᓕᑎᑦ, ᑯᔭᐅᓯᑦ ᐃᓚᐅᓕᑦ). ᑕᑯᓕᒫᑦ ᐅᖃᐅᓯᐅᑎᐅᑉ ᑯᑦ ᑕᑕᕐᓇᖅᑕᐅᔪᑦ ᐊᑕᐅᓯᖅ ᑭᒡᒐᖅᑐᐃᔪᑦ, ᐊᒥᓱᑦᑕᐅᖅ ᑕᑯᔭᕆᐊᖃᖅᐸᑦ; ᑕᑕᕐᓇᖅᑕᐅᔪᑦ CSS sprite ᐊᑐᖅᑕᐅᕗᖅ ᐱᔭᕐᓂᑦ ᐱᒋᐊᖅᑕᐅᔪᑦ ᐱᖃᑎᖏᑦ ᑕᑯᔭᕆᐊᖃᖅᐸᑦ.",
+      "材质包查看": "ᑐᓂᓯᓂᕐᒧᑦ ᐱᖁᑎᑦ ᑕᑯᓐᓇᖅᓯᒍᑎᒃ",
+      "除版本文件外，其余文件均为一致": "ᑎᑎᕋᐅᓯᑦ ᑕᒪᐃᓐᓄᑦ ᐅᑎᕐᕕᒋᔭᐅᔪᑦ, ᑭᓯᐊᓂ ᐊᓪᓚᖑᓂᐅᑎᑕᐅᓯᒪᔪᑦ ᑕᑯᒃᓴᐅᔪᑦ.",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "ᑕᒪᓐᓇ ᑕᑯᑦᑎᓐᓂᖅᑕᐅᕗᖅ ᐅᑯᐊ ᐱᖁᑎᑦ ᑎᑎᕋᐅᓯᖏᑦ ᓄᑕᐅᓯᒪᔪᑦ; ᑕᑯᒃᓴᐅᑎᓪᓗᒍ ᑕᑯᓐᓇᖅᓯᒍᒪᒍᑎᒃ, ᐊᓪᓚᒋᔭᐅᔪᓂᙵᑦ ᑕᑯᒃᓴᐅᑎᓪᓗᒍ.",
+      "资源包哈希": "ᐱᖁᑎᑦ ᐅᑎᕐᕕᒋᔭᐅᔪᑦ ᑭᒡᓕᖏᑦ",
+      "图片": "ᑕᑯᒃᓴᐅᑎᑦ",
+      "文本文件": "ᐊᓪᓚᒋᔭᐅᔪᑦ ᑎᑎᕋᐅᓯᑦ",
+      "其它文件": "ᐊᓯᐊᓗᓯᐊᕐᔪᑦ ᑎᑎᕋᐅᓯᑦ"
     },
     "bo": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API འགྱུར་ལྡོག་ལྟ་ཞིབ་སྒྲིག་ཆས།",
@@ -18874,7 +19581,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript བཀག་ཡོད། དུས་ཚོད་རྣམས་པེ་ཅིང་དུས་ཚོད་ཀྱི་རྩ་བའི་ཐོག་ནས་སྟོན་ཡི་ཡོད།",
       "资源包装饰符号": "ཐོན་ཁུངས་ཀྱི་ཕད་གོས་ཀྱི་རྒྱན་མཚོན།",
       "包内字体": "ཕད་གོས་ནང་གི་ཡིག་གཟུགས།",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ཐོན་ཁུངས་ཀྱི་ཕད་གོས་ཀྱི bitmap་ཡིག་གཟུགས་ལས་བྱུང་བའི་མཚོན་རྟགས། (SkyBlock་ཀྱིས་ཁྱད་གཞི། རྩལ། འདྲེ། གནམ་གཤིས་སོགས་ཀྱི་མཚོན་རྟགས་འབྲི་བར་བེད་སྤྱོད་ཀྱི་ཡོད།) མཚོན་རྟགས་རེ་རེ་ཡིག་ཕྲེང་གི་ཨང་ཀི་ཐིག་རེ་དང་མཚུངས་ལ། ལག་འཕུར་བྱས་ན་མཐོང་ཐུབ། དྲ་ངོས་ཀྱིས་CSS sprite་བཀོལ་ནས་མ་ཡིག་པར་འདྲ་བའི་པིཀ་སེལ་ཚད་མེད་བཟོ་ཐུབ།"
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ཐོན་ཁུངས་ཀྱི་ཕད་གོས་ཀྱི bitmap་ཡིག་གཟུགས་ལས་བྱུང་བའི་མཚོན་རྟགས། (SkyBlock་ཀྱིས་ཁྱད་གཞི། རྩལ། འདྲེ། གནམ་གཤིས་སོགས་ཀྱི་མཚོན་རྟགས་འབྲི་བར་བེད་སྤྱོད་ཀྱི་ཡོད།) མཚོན་རྟགས་རེ་རེ་ཡིག་ཕྲེང་གི་ཨང་ཀི་ཐིག་རེ་དང་མཚུངས་ལ། ལག་འཕུར་བྱས་ན་མཐོང་ཐུབ། དྲ་ངོས་ཀྱིས་CSS sprite་བཀོལ་ནས་མ་ཡིག་པར་འདྲ་བའི་པིཀ་སེལ་ཚད་མེད་བཟོ་ཐུབ།",
+      "材质包查看": "ཐོན་ཁུངས་ཕད་གོས་ལྟ་བ",
+      "除版本文件外，其余文件均为一致": "འགྱུར་ལྡོག་ཡིག་ཆ་མ་གཏོང་བའི་ཡིག་ཆ་གཞན་ཚང་མ་འདྲ་མཉམ་ཡོད།",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "འདིར་ཐོན་ཁུངས་ཕད་གོས་གསར་ཤོས་ཀྱི་ཡིག་ཆ་ཡོངས་རྫོགས་བསྟན་ཡོད། པར་རིས་ལ་གནོན་ན་ཡོངས་པའི་པར་རིས་མཐོང་ཐུབ་ལ་ཡིག་ཆའི་ནང་དོན་མཐོང་དགོས་ན་ཡིག་ཆའི་རིགས་ལ་གནོན་རོགས།",
+      "资源包哈希": "ཐོན་ཁུངས་ཕད་གོས་ཀྱི་མངོན་ཨང་",
+      "图片": "པར་རིས།",
+      "文本文件": "ཡིག་ཆའི་རིགས།",
+      "其它文件": "ཡིག་ཆ་གཞན་པ།"
     },
     "dz": {
       "Hypixel SkyBlock API 变更监控台": "Hypixel SkyBlock API བསྒྱུར་བཅོས་ལྟ་རྟོག་ལག་ཆ།",
@@ -19058,7 +19772,14 @@
       "JavaScript 已关闭：时间显示为北京时间原值。": "JavaScript བཀག་ཡོད། དུས་ཚོད་རྣམས་པེ་ཅིང་དུས་ཚོད་ཀྱི་རྩ་བའི་ཐོག་ནས་སྟོན་ཡི་ཡོད།",
       "资源包装饰符号": "ཐོན་ཁུངས་པེག་གི་རྒྱན་མཚོན",
       "包内字体": "པེག་ནང་གི་ཡིག་གཟུགས",
-      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ཐོན་ཁུངས་པེག་གི་bitmap་ཡིག་གཟུགས་ལས་བྱུང་བའི་མཚོན་རྟགས། (SkyBlock་གིས་སྤྱོད་ཡོད་པ་ནི་ཁྱད་གཞི་དང་། རྩལ། འདྲེ། གནམ་གཤིས་སོགས་ཀྱི་མཚོན་རྟགས་འབྲི་བའི་ཆེད་ཡིན།) མཚོན་རྟགས་རེ་རེ་ཡིག་ཀོད་ཐིག་རེ་དང་འདྲ་བ་ཡོད་པ་དང་། མཉམ་འཇོག་བྱས་ན་མཐོང་གི། ཤོག་ངོས་ཀྱིས་CSS sprite་བེད་སྤྱོད་ཀྱིས་དཔེ་གཞི་འདྲ་པའི་པིཀ་སེལ་ཚད་ལྡན་དུ་བཟོ་ཡི།"
+      "来自资源包 bitmap 字体的图标（SkyBlock 用它绘制属性、技能、怪物、天气等符号）。每个图标对应一个字符码点，悬停可查看；页面用 CSS sprite 精确还原原图像素。": "ཐོན་ཁུངས་པེག་གི་bitmap་ཡིག་གཟུགས་ལས་བྱུང་བའི་མཚོན་རྟགས། (SkyBlock་གིས་སྤྱོད་ཡོད་པ་ནི་ཁྱད་གཞི་དང་། རྩལ། འདྲེ། གནམ་གཤིས་སོགས་ཀྱི་མཚོན་རྟགས་འབྲི་བའི་ཆེད་ཡིན།) མཚོན་རྟགས་རེ་རེ་ཡིག་ཀོད་ཐིག་རེ་དང་འདྲ་བ་ཡོད་པ་དང་། མཉམ་འཇོག་བྱས་ན་མཐོང་གི། ཤོག་ངོས་ཀྱིས་CSS sprite་བེད་སྤྱོད་ཀྱིས་དཔེ་གཞི་འདྲ་པའི་པིཀ་སེལ་ཚད་ལྡན་དུ་བཟོ་ཡི།",
+      "材质包查看": "Resource Pack ལྟ་བ",
+      "除版本文件外，其余文件均为一致": "འགྱུར་ལྡོག་ཡིག་ཆ་མ་གཏོང་པའི་ཡིག་ཆ་གཞན་ཚང་མ་འདྲ་མཉམ་རེད།",
+      "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "འདིར་གསར་ཤོས་ཀྱི་ Resource Pack ཡིག་ཆ་ཡོངས་རྫོགས་བསྟན་ཡོད། པར་རིས་ལ་གནོན་ན་ཡོངས་པའི་པར་རིས་མཐོང་ཐུབ་ལ་ཡིག་ཆའི་ནང་དོན་མཐོང་དགོས་ན་ཡིག་ཆའི་རིགས་ལ་གནོན་རོགས།",
+      "资源包哈希": "Resource Pack གྱི་མངོན་ཨང་",
+      "图片": "པར་རིས།",
+      "文本文件": "ཡིག་ཆའི་རིགས།",
+      "其它文件": "ཡིག་ཆ་གཞན་པ།"
     }
   }
 }

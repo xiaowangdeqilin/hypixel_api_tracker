@@ -27,6 +27,7 @@ from .config import (
     APP_NAME,
     APP_VERSION,
     GLYPHS_CSS_URL,
+    PAGES_BASE_URL,
     RELEASES_PAGE,
     REPO_URL,
     Settings,
@@ -36,7 +37,14 @@ from .data_source import DataStore, DataUnavailable, HttpJsonClient
 from .i18n import LocaleStore
 from .languages import DEFAULT_LANGUAGE, language_list, normalize
 from .updates import UpdateChecker
-from .views import ENDPOINT_LABELS, TIMEZONES, endpoint_cards, recent_changes, total_changes
+from .views import (
+    ENDPOINT_LABELS,
+    TIMEZONES,
+    endpoint_cards,
+    pack_view_data,
+    recent_changes,
+    total_changes,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -240,6 +248,8 @@ def create_app(
             # 材质包 glyphs.css：data.json 含装饰符号时才引用（Pages 站点绝对路径）。
             # CSS 未加载时变更符号回退到文本 +/-/→，不影响离线/便携包使用。
             "glyph_css_url": GLYPHS_CSS_URL if payload.get("pack_glyphs") else None,
+            # 材质包查看器：图片/文本来自 Pages 的 assets/packview/
+            "pack_view": pack_view_data(payload, PAGES_BASE_URL),
         }
         response = TEMPLATES.TemplateResponse(request, "index.html", context)
         response.status_code = status_code

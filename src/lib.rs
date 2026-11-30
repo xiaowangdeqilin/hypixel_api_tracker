@@ -35,6 +35,7 @@ pub mod jsondiff;
 pub mod labels;
 pub mod mctext;
 pub mod packs;
+pub mod packview;
 pub mod render_site;
 pub mod retention;
 pub mod security;

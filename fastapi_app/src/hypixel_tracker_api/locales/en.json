@@ -180,5 +180,12 @@
   "（北京时间）": " (Beijing time)",
   "（无可见行变化）": "(no visible line changes)",
   "（该任务没有文案）": "(No lore for this goal)",
-  "🌙 深色": "🌙 Dark"
+  "🌙 深色": "🌙 Dark",
+  "材质包查看": "Resource pack viewer",
+  "除版本文件外，其余文件均为一致": "All files except version files are identical.",
+  "此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。": "All files from the latest resource pack are shown here; click an image to view the original, or a text file to view its contents.",
+  "资源包哈希": "Resource pack hash",
+  "图片": "Images",
+  "文本文件": "Text files",
+  "其它文件": "Other files"
 }

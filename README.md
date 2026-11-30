@@ -579,13 +579,14 @@ src/
   bin/build.rs                 # tracker-build（CI 数据管道）
   bin/server.rs                # tracker-server（本地服务）
   bin/locales_gen.rs           # locales-gen（语言包生成 + 三项校验）
+  bin/make_portable.rs         # make-portable（打 FastAPI 便携包，构建链纯 Rust 无 Python）
+  packview.rs                  # 材质包查看器数据通道（最新资源包的图片/文本落盘）
   crash.rs                     # 崩溃报告（panic hook、落盘、保留 20 份）
   updater.rs                   # 自更新（查 Release、SHA256 校验、原子替换、回滚）
   site_i18n.rs                 # 静态站构建期词条标注（data-k / data-p）
 tests/core.rs                  # 核心模块集成测试（diff/时间/i18n/保留期/词条完整性）
 fastapi_app/                   # Python FastAPI 版面板（pip 安装即用，读本仓库数据）
 packaging/                     # 安装器：windows/NSIS、macos/pkg+dmg、linux/deb+rpm、8 语言说明
-scripts/make_portable_api.py   # 数据更新后打 FastAPI 便携包
 build.rs                       # 注入目标三元组（自更新挑资产用）
 data/
   snapshots/                  # 持久化快照（提交到仓库）
@@ -593,6 +594,8 @@ data/
   version.json                # 版本一致性状态 + 切换历史（v1 的 runtime.json）
   pack_files.json              # 资源包文件哈希清单
   pack_texts.json              # 资源包文本文件缓存（用于变化片段）
+  packview.json                # 材质包查看器清单（只保留最新版本）
+  packview/                    # 材质包查看器 PNG（按哈希命名，旧版本自动清理）
   pack_changes.json            # 资源包文件变更记录
   bingo.json                   # 当前 Bingo 期次与全部任务
   firesales.json               # 限时特卖全部期次（每次构建重新抓取覆盖）

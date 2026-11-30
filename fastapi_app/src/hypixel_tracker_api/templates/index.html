@@ -129,6 +129,31 @@
     .field { flex: 1 1 160px; }
     .field select { width: 100%; }
   }
+  /* 材质包查看器 */
+  .pack-view .pv-meta { font-size: 12px; color: var(--muted); margin-bottom: 10px; overflow-wrap: anywhere; }
+  .pv-subhead { font-size: 12px; font-weight: 700; color: var(--text); margin: 10px 0 6px; }
+  .pv-image-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); gap: 8px; max-height: 460px; overflow: auto; padding: 4px; }
+  .pv-image { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 4px; background: var(--panel-2); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; color: var(--text); min-width: 0; }
+  .pv-image:hover { border-color: var(--accent); }
+  .pv-image img { width: 48px; height: 48px; object-fit: contain; image-rendering: pixelated; background: #1e1e2e; border-radius: 3px; }
+  .pv-image-name { font-size: 10px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); }
+  .pv-image-dim { font-size: 9px; color: var(--muted); }
+  .pv-group { margin-top: 10px; }
+  .pv-group summary { cursor: pointer; font-size: 12px; color: var(--text); font-weight: 600; padding: 4px 0; }
+  .pv-text-list, .pv-bin-list { list-style: none; margin: 6px 0 0; padding: 0; max-height: 300px; overflow: auto; }
+  .pv-text-list li, .pv-bin-list li { padding: 3px 0; font-size: 11px; overflow-wrap: anywhere; border-bottom: 1px solid var(--line); }
+  .pv-text { background: none; border: none; padding: 0; cursor: pointer; color: var(--accent); font: inherit; text-align: left; }
+  .pv-text:hover { text-decoration: underline; }
+  .pv-lightbox { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 20px; }
+  .pv-lightbox[hidden] { display: none; }
+  .pv-lightbox-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,.82); }
+  .pv-lightbox-panel { position: relative; max-width: 92vw; max-height: 92vh; display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .pv-lightbox-close { position: absolute; top: 6px; right: 10px; background: none; border: none; color: var(--text); font-size: 26px; line-height: 1; cursor: pointer; z-index: 2; }
+  .pv-lightbox-body { overflow: auto; padding: 16px; display: flex; align-items: center; justify-content: center; }
+  .pv-full-image { max-width: 88vw; max-height: 80vh; image-rendering: pixelated; background: #1e1e2e; }
+  .pv-full-text { margin: 0; font-size: 12px; line-height: 1.5; white-space: pre-wrap; word-break: break-all; max-width: 86vw; max-height: 78vh; overflow: auto; text-align: left; color: var(--text); }
+  .pv-loading { color: var(--muted); padding: 30px; }
+  .pv-lightbox-caption { padding: 8px 16px; font-size: 11px; color: var(--muted); border-top: 1px solid var(--line); overflow-wrap: anywhere; text-align: center; }
   /* 变更符号的材质包 glyph（glyphs.css 加载后用 sprite 替换文本符号） */
   .sign.mc-sign-add, .sign.mc-sign-del, .sign.mc-sign-mod { display: inline-block; }
 </style>
@@ -273,6 +298,34 @@
       </table>
     </div>
   </section>
+
+  {% if pack_view.available %}
+  <section class="panel pack-view">
+    <h2>{{ t("材质包查看") }}</h2>
+    <p class="hint">{{ t("除版本文件外，其余文件均为一致") }}。{{ t("此处展示最新一份资源包的全部文件，图片可点击查看原图，文本文件可点击查看内容。") }}</p>
+    <div class="pv-meta">{{ t("资源包哈希") }}：<code>{{ pack_view.hash }}</code></div>
+    <div class="pv-subhead">{{ t("图片") }}（{{ pack_view.images|length }}）</div>
+    <div class="pv-image-grid">
+      {% for img in pack_view.images %}
+      <button type="button" class="pv-image" data-pv-src="{{ img.src }}" data-pv-name="{{ img.name }}" title="{{ img.path }}"><img src="{{ img.src }}" alt="{{ img.name }}" loading="lazy"><span class="pv-image-name">{{ img.name }}</span><span class="pv-image-dim">{{ img.w }}×{{ img.h }}</span></button>
+      {% endfor %}
+    </div>
+    <details class="pv-group"><summary>{{ t("文本文件") }}（{{ pack_view.texts|length }}）</summary><ul class="pv-text-list">
+      {% for txt in pack_view.texts %}<li><button type="button" class="pv-text" data-pv-text="{{ txt.path }}" title="{{ txt.path }}"><code>{{ txt.path }}</code></button></li>{% endfor %}
+    </ul></details>
+    <details class="pv-group"><summary>{{ t("其它文件") }}（{{ pack_view.binaries|length }}）</summary><ul class="pv-bin-list">
+      {% for bn in pack_view.binaries %}<li><code>{{ bn.path }}</code></li>{% endfor %}
+    </ul></details>
+  </section>
+  <div class="pv-lightbox" data-pv-lightbox data-pv-texts-url="{{ pack_view.texts_url }}" hidden>
+    <div class="pv-lightbox-backdrop" data-pv-close></div>
+    <div class="pv-lightbox-panel">
+      <button type="button" class="pv-lightbox-close" data-pv-close aria-label="Close">×</button>
+      <div class="pv-lightbox-body" data-pv-body></div>
+      <div class="pv-lightbox-caption" data-pv-caption></div>
+    </div>
+  </div>
+  {% endif %}
 </main>
 
 <footer>
@@ -339,5 +392,55 @@
   render();
 })();
 </script>
+{% if pack_view.available %}
+<script>
+(function () {
+  'use strict';
+  var box = document.querySelector('[data-pv-lightbox]');
+  if (!box) return;
+  var body = box.querySelector('[data-pv-body]');
+  var caption = box.querySelector('[data-pv-caption]');
+  var textsUrl = box.getAttribute('data-pv-texts-url') || 'assets/packview/texts.json';
+  var textsPromise = null;
+  function loadTexts() {
+    if (!textsPromise) textsPromise = fetch(textsUrl).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
+    return textsPromise;
+  }
+  function open(html, label) {
+    body.innerHTML = html; caption.textContent = label || ''; box.hidden = false;
+    document.body.style.overflow = 'hidden';
+    var b = box.querySelector('.pv-lightbox-close'); if (b) b.focus();
+  }
+  function close() { box.hidden = true; body.innerHTML = ''; caption.textContent = ''; document.body.style.overflow = ''; }
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (t.closest && t.closest('[data-pv-close]')) { close(); return; }
+    var img = t.closest && t.closest('.pv-image');
+    if (img) {
+      var src = img.getAttribute('data-pv-src'), name = img.getAttribute('data-pv-name') || '';
+      open('<img class="pv-full-image" src="' + src + '" alt="' + name + '">', name);
+      var full = body.querySelector('.pv-full-image');
+      if (full) full.addEventListener('load', function () {
+        var nw = full.naturalWidth || 1, nh = full.naturalHeight || 1;
+        var s = Math.max(1, Math.min(16, Math.floor(320 / Math.max(nw, nh))));
+        full.style.width = (nw * s) + 'px'; full.style.height = (nh * s) + 'px';
+      });
+      return;
+    }
+    var txt = t.closest && t.closest('.pv-text');
+    if (txt) {
+      var path = txt.getAttribute('data-pv-text') || '';
+      open('<div class="pv-loading">…</div>', path);
+      loadTexts().then(function (all) {
+        var c = Object.prototype.hasOwnProperty.call(all, path) ? all[path] : '(无文本内容)';
+        var pre = document.createElement('pre'); pre.className = 'pv-full-text'; pre.textContent = c;
+        body.innerHTML = ''; body.appendChild(pre);
+      });
+    }
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !box.hidden) close(); });
+})();
+</script>
+{% endif %}
 </body>
 </html>

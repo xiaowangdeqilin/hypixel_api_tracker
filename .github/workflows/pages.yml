@@ -81,8 +81,8 @@ jobs:
           ref: main
           fetch-depth: 1
 
-      - name: 生成便携包
-        run: python3 scripts/make_portable_api.py
+      - name: 生成便携包（Rust，无需 Python 工具链）
+        run: cargo run --release --quiet --bin make-portable
 
       - name: 上传到滚动 release（data-latest）
         env:
