@@ -2,7 +2,7 @@
   "end": "2026-12-08 13:00:00",
   "end_ms": 1796706000000,
   "first_seen": "2026-11-28 14:02:01",
-  "generated_at": "2026-12-01 07:29:05",
+  "generated_at": "2026-12-01 10:17:09",
   "goal_count": 25,
   "goals": [
     {
@@ -440,8 +440,8 @@
   "id": 60,
   "modifier": "NORMAL",
   "name": "December 2026",
-  "published_at": "2026-12-01 07:27:39",
-  "remaining": "距开始还有 5 小时 30 分钟",
+  "published_at": "2026-12-01 10:12:39",
+  "remaining": "距开始还有 2 小时 42 分钟",
   "start": "2026-12-01 13:00:00",
   "start_ms": 1796101200000,
   "state": "upcoming",
