@@ -1,0 +1,68 @@
+name: Keep Alive
+
+# GitHub 会在仓库约 60 天没有任何活动后，自动停用其中的定时任务
+# （scheduled workflows）；一旦停用，页面数据构建 / 发布等 schedule 都不会再跑。
+# 本工作流定期制造一次「真实提交」来重置活跃计时，避免被停用。
+#
+# cron 语法只能按「每月第几天」排期，写不出「每 45 天」这种自然日间隔。
+# 做法：每 5 天检查一次（1/6/11/16/21/26 号），作业内部读取最近一次
+# keep-alive 提交的时间，满 45 天才真正提交。因为检查间隔最多 6 天，
+# 实际两次提交之间稳定落在 45~50 天，既符合节奏又留出 10 天以上安全余量。
+
+on:
+  schedule:
+    - cron: "23 3 1,6,11,16,21,26 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# 与自身串行：上一次还没跑完时新触发排队，避免并发 push 撞车。
+concurrency:
+  group: keep-alive
+  cancel-in-progress: false
+
+jobs:
+  keep-alive:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          ref: main
+          # 需要完整历史才能定位上一次 keep-alive 提交的时间
+          fetch-depth: 0
+
+      - name: 满 45 天则提交保活记录
+        run: |
+          set -euo pipefail
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # 以固定 commit message 作为保活提交标记
+          last_ts="$(git log --grep='chore: keep-alive' -1 --format=%ct || true)"
+          now="$(date +%s)"
+
+          if [ -n "$last_ts" ]; then
+            elapsed=$(( (now - last_ts) / 86400 ))
+            if [ "$elapsed" -lt 45 ]; then
+              echo "距上次保活提交 ${elapsed} 天，未满 45 天，本次跳过。"
+              exit 0
+            fi
+            echo "距上次保活提交 ${elapsed} 天，达到阈值，执行保活提交。"
+          else
+            echo "尚无保活提交历史，执行首次保活提交。"
+          fi
+
+          # 先同步远端，避免与其它定时提交（如 hourly 数据构建）撞车
+          git pull --rebase origin main
+
+          # 写入带 UTC 时间戳的标记文件，保证每次都产生真实的 diff
+          date -u '+%Y-%m-%dT%H:%M:%SZ' > .github/keep-alive
+          git add .github/keep-alive
+
+          # 即使标记内容碰巧相同也要产出提交：保活的目的是「有活动」，
+          # 而不是比较文件内容。--allow-empty 保证阈值一到必定留痕。
+          git commit --allow-empty -m "chore: keep-alive [skip ci]"
+          git push origin main
+          echo "保活提交已推送。"
