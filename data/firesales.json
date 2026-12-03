@@ -1,22 +1,8 @@
 {
-  "active_count": 1,
+  "active_count": 0,
   "ended_count": 0,
-  "generated_at": "2026-12-03 00:13:55",
-  "sales": [
-    {
-      "amount": 3000,
-      "end": "2026-12-03 01:00:00",
-      "end_ms": 1796230800000,
-      "item_id": "REAPER_MASK_TRIBAL_ORC",
-      "key": "REAPER_MASK_TRIBAL_ORC@1795885200000",
-      "name": "REAPER MASK TRIBAL ORC",
-      "price": 950,
-      "start": "2026-11-29 01:00:00",
-      "start_ms": 1795885200000,
-      "state": "active",
-      "state_label": "进行中"
-    }
-  ],
-  "total": 1,
+  "generated_at": "2026-12-03 13:02:05",
+  "sales": [],
+  "total": 0,
   "upcoming_count": 0
 }
