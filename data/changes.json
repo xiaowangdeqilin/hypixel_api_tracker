@@ -1,6 +1,16 @@
 [
   {
     "endpoint": "firesales",
+    "new": "新增特卖：PET SKIN ORCHID MANTIS PETAL ×3,000 @ 950 宝石（- → -）",
+    "new_full": "{\"amount\":3000,\"end\":\"-\",\"end_ms\":1796835600000,\"item_id\":\"PET_SKIN_ORCHID_MANTIS_PETAL\",\"name\":\"PET SKIN ORCHID MANTIS PETAL\",\"price\":950,\"start\":\"-\",\"start_ms\":1796490000000}",
+    "old": null,
+    "old_full": null,
+    "path": "sales.PET_SKIN_ORCHID_MANTIS_PETAL@1796490000000",
+    "time": "2026-12-04 02:16:56",
+    "type": "added"
+  },
+  {
+    "endpoint": "firesales",
     "new": null,
     "new_full": null,
     "old": "移除特卖：REAPER MASK TRIBAL ORC ×3,000 @ 950 宝石（- → -）",
