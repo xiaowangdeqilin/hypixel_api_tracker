@@ -2,7 +2,7 @@
   "end": "2026-12-08 13:00:00",
   "end_ms": 1796706000000,
   "first_seen": "2026-11-28 14:02:01",
-  "generated_at": "2026-12-04 17:45:09",
+  "generated_at": "2026-12-05 03:10:13",
   "goal_count": 25,
   "goals": [
     {
@@ -16,14 +16,14 @@
         "§7Kill §a2M Goblins§7."
       ],
       "name": "Goblin Slayer",
-      "progress": 777695,
+      "progress": 890876,
       "progress_info": {
         "is_maxed": false,
-        "percent": 38.9,
-        "progress": 777695.0,
-        "progress_text": "777.7K",
-        "ratio": 0.3888475,
-        "reached": 1,
+        "percent": 44.5,
+        "progress": 890876.0,
+        "progress_text": "890.88K",
+        "ratio": 0.445438,
+        "reached": 2,
         "top": 2000000.0,
         "top_text": "2M",
         "total": 5
@@ -116,13 +116,13 @@
         "§7Loot §e250k §7drops with a chance of §e1% §7or lower"
       ],
       "name": "Lucky Looter",
-      "progress": 202525,
+      "progress": 220448,
       "progress_info": {
         "is_maxed": false,
-        "percent": 81.0,
-        "progress": 202525.0,
-        "progress_text": "202.53K",
-        "ratio": 0.8101,
+        "percent": 88.2,
+        "progress": 220448.0,
+        "progress_text": "220.45K",
+        "ratio": 0.881792,
         "reached": 4,
         "top": 250000.0,
         "top_text": "250K",
@@ -215,11 +215,11 @@
         "§7Defeat §cScarf §a4,000 §7times."
       ],
       "name": "Scarf Offensive",
-      "progress": 5097,
+      "progress": 5947,
       "progress_info": {
         "is_maxed": true,
         "percent": 100.0,
-        "progress": 5097.0,
+        "progress": 5947.0,
         "progress_text": "4K",
         "ratio": 1.0,
         "reached": 5,
@@ -315,14 +315,14 @@
         "§7Kill §a2.5M Endermen§7."
       ],
       "name": "Enderman Slayer",
-      "progress": 1403713,
+      "progress": 1584877,
       "progress_info": {
         "is_maxed": false,
-        "percent": 56.1,
-        "progress": 1403713.0,
-        "progress_text": "1.4M",
-        "ratio": 0.5614852,
-        "reached": 2,
+        "percent": 63.4,
+        "progress": 1584877.0,
+        "progress_text": "1.58M",
+        "ratio": 0.6339508,
+        "reached": 3,
         "top": 2500000.0,
         "top_text": "2.5M",
         "total": 5
@@ -415,11 +415,11 @@
         "§7Collect §6100k Pelts§7."
       ],
       "name": "Hunter",
-      "progress": 139715,
+      "progress": 167532,
       "progress_info": {
         "is_maxed": true,
         "percent": 100.0,
-        "progress": 139715.0,
+        "progress": 167532.0,
         "progress_text": "100K",
         "ratio": 1.0,
         "reached": 5,
@@ -440,8 +440,8 @@
   "id": 60,
   "modifier": "NORMAL",
   "name": "December 2026",
-  "published_at": "2026-12-04 17:42:39",
-  "remaining": "剩余 3 天 19 小时",
+  "published_at": "2026-12-05 03:07:41",
+  "remaining": "剩余 3 天 9 小时",
   "start": "2026-12-01 13:00:00",
   "start_ms": 1796101200000,
   "state": "active",
