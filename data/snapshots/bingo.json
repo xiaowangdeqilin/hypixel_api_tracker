@@ -1,7 +1,7 @@
 {
   "checksum": "98c65b73350191a9724da8368abc62afbe98ab2fc59aa750fd8e400613d3ce40",
   "endpoint": "bingo",
-  "fetched_at": "2026-12-08 10:07:50",
+  "fetched_at": "2026-12-08 21:19:10",
   "payload": {
     "end": "2026-12-08 13:00:00",
     "goals": {
@@ -131,6 +131,6 @@
   "summary": {
     "bingo_goal_count": 25,
     "bingo_name": "December 2026",
-    "bingo_state": "进行中"
+    "bingo_state": "已结束"
   }
 }

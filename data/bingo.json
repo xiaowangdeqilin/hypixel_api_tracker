@@ -2,7 +2,7 @@
   "end": "2026-12-08 13:00:00",
   "end_ms": 1796706000000,
   "first_seen": "2026-11-28 14:02:01",
-  "generated_at": "2026-12-08 10:07:50",
+  "generated_at": "2026-12-08 21:19:10",
   "goal_count": 25,
   "goals": [
     {
@@ -16,11 +16,11 @@
         "§7Kill §a2M Goblins§7."
       ],
       "name": "Goblin Slayer",
-      "progress": 2012267,
+      "progress": 2012911,
       "progress_info": {
         "is_maxed": true,
         "percent": 100.0,
-        "progress": 2012267.0,
+        "progress": 2012911.0,
         "progress_text": "2M",
         "ratio": 1.0,
         "reached": 5,
@@ -116,11 +116,11 @@
         "§7Loot §e250k §7drops with a chance of §e1% §7or lower"
       ],
       "name": "Lucky Looter",
-      "progress": 347009,
+      "progress": 347046,
       "progress_info": {
         "is_maxed": true,
         "percent": 100.0,
-        "progress": 347009.0,
+        "progress": 347046.0,
         "progress_text": "250K",
         "ratio": 1.0,
         "reached": 5,
@@ -215,11 +215,11 @@
         "§7Defeat §cScarf §a4,000 §7times."
       ],
       "name": "Scarf Offensive",
-      "progress": 17173,
+      "progress": 17175,
       "progress_info": {
         "is_maxed": true,
         "percent": 100.0,
-        "progress": 17173.0,
+        "progress": 17175.0,
         "progress_text": "4K",
         "ratio": 1.0,
         "reached": 5,
@@ -315,11 +315,11 @@
         "§7Kill §a2.5M Endermen§7."
       ],
       "name": "Enderman Slayer",
-      "progress": 2919883,
+      "progress": 2920259,
       "progress_info": {
         "is_maxed": true,
         "percent": 100.0,
-        "progress": 2919883.0,
+        "progress": 2920259.0,
         "progress_text": "2.5M",
         "ratio": 1.0,
         "reached": 5,
@@ -415,11 +415,11 @@
         "§7Collect §6100k Pelts§7."
       ],
       "name": "Hunter",
-      "progress": 422429,
+      "progress": 422502,
       "progress_info": {
         "is_maxed": true,
         "percent": 100.0,
-        "progress": 422429.0,
+        "progress": 422502.0,
         "progress_text": "100K",
         "ratio": 1.0,
         "reached": 5,
@@ -440,10 +440,10 @@
   "id": 60,
   "modifier": "NORMAL",
   "name": "December 2026",
-  "published_at": "2026-12-08 10:03:32",
-  "remaining": "剩余 2 小时 52 分钟",
+  "published_at": "2026-12-08 21:18:32",
+  "remaining": "-",
   "start": "2026-12-01 13:00:00",
   "start_ms": 1796101200000,
-  "state": "active",
-  "state_label": "进行中"
+  "state": "ended",
+  "state_label": "已结束"
 }
