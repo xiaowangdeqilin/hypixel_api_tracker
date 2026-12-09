@@ -2,7 +2,7 @@
   "end": "2026-12-08 13:00:00",
   "end_ms": 1796706000000,
   "first_seen": "2026-11-28 14:02:01",
-  "generated_at": "2026-12-08 21:19:10",
+  "generated_at": "2026-12-09 08:46:54",
   "goal_count": 25,
   "goals": [
     {
@@ -16,11 +16,11 @@
         "§7Kill §a2M Goblins§7."
       ],
       "name": "Goblin Slayer",
-      "progress": 2012911,
+      "progress": 2203359,
       "progress_info": {
         "is_maxed": true,
         "percent": 100.0,
-        "progress": 2012911.0,
+        "progress": 2203359.0,
         "progress_text": "2M",
         "ratio": 1.0,
         "reached": 5,
@@ -116,11 +116,11 @@
         "§7Loot §e250k §7drops with a chance of §e1% §7or lower"
       ],
       "name": "Lucky Looter",
-      "progress": 347046,
+      "progress": 363025,
       "progress_info": {
         "is_maxed": true,
         "percent": 100.0,
-        "progress": 347046.0,
+        "progress": 363025.0,
         "progress_text": "250K",
         "ratio": 1.0,
         "reached": 5,
@@ -215,11 +215,11 @@
         "§7Defeat §cScarf §a4,000 §7times."
       ],
       "name": "Scarf Offensive",
-      "progress": 17175,
+      "progress": 18194,
       "progress_info": {
         "is_maxed": true,
         "percent": 100.0,
-        "progress": 17175.0,
+        "progress": 18194.0,
         "progress_text": "4K",
         "ratio": 1.0,
         "reached": 5,
@@ -238,13 +238,13 @@
     },
     {
       "fullLore": [
-        "§7Obtain an §6Amber Crystal §7in the §5Crystal Hollows§7."
+        "§7Obtain an §6Amber Crystal §7in the §7 §5Crystal Hollows§7."
       ],
       "id": "obtain_crystal",
       "is_community": false,
-      "lore": "§7Obtain an §6Amber Crystal §7in the §5Crystal Hollows§7.",
+      "lore": "§7Obtain an §6Amber Crystal §7in the §7 §5Crystal Hollows§7.",
       "lore_lines": [
-        "§7Obtain an §6Amber Crystal §7in the §5Crystal Hollows§7."
+        "§7Obtain an §6Amber Crystal §7in the §7 §5Crystal Hollows§7."
       ],
       "name": "Amber Crystal",
       "requirement_text": ""
@@ -292,13 +292,13 @@
     },
     {
       "fullLore": [
-        "§7Complete §e8 Commissions§7 in the §2Dwarven Mines§7, §5Crystal Hollows§7, or §bGlacite Tunnels§7."
+        "§7Complete §e8 Commissions§7 in the §7 §2Dwarven Mines§7, §7 §5Crystal Hollows§7, or §7 §bGlacite Tunnels§7."
       ],
       "id": "complete_commissions",
       "is_community": false,
-      "lore": "§7Complete §e8 Commissions§7 in the §2Dwarven Mines§7, §5Crystal Hollows§7, or §bGlacite Tunnels§7.",
+      "lore": "§7Complete §e8 Commissions§7 in the §7 §2Dwarven Mines§7, §7 §5Crystal Hollows§7, or §7 §bGlacite Tunnels§7.",
       "lore_lines": [
-        "§7Complete §e8 Commissions§7 in the §2Dwarven Mines§7, §5Crystal Hollows§7, or §bGlacite Tunnels§7."
+        "§7Complete §e8 Commissions§7 in the §7 §2Dwarven Mines§7, §7 §5Crystal Hollows§7, or §7 §bGlacite Tunnels§7."
       ],
       "name": "Commission Master",
       "requiredAmount": 8,
@@ -315,11 +315,11 @@
         "§7Kill §a2.5M Endermen§7."
       ],
       "name": "Enderman Slayer",
-      "progress": 2920259,
+      "progress": 3123167,
       "progress_info": {
         "is_maxed": true,
         "percent": 100.0,
-        "progress": 2920259.0,
+        "progress": 3123167.0,
         "progress_text": "2.5M",
         "ratio": 1.0,
         "reached": 5,
@@ -415,11 +415,11 @@
         "§7Collect §6100k Pelts§7."
       ],
       "name": "Hunter",
-      "progress": 422502,
+      "progress": 458556,
       "progress_info": {
         "is_maxed": true,
         "percent": 100.0,
-        "progress": 422502.0,
+        "progress": 458556.0,
         "progress_text": "100K",
         "ratio": 1.0,
         "reached": 5,
@@ -440,7 +440,7 @@
   "id": 60,
   "modifier": "NORMAL",
   "name": "December 2026",
-  "published_at": "2026-12-08 21:18:32",
+  "published_at": "2026-12-09 08:43:32",
   "remaining": "-",
   "start": "2026-12-01 13:00:00",
   "start_ms": 1796101200000,

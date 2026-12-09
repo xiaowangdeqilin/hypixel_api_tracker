@@ -1,7 +1,7 @@
 {
-  "checksum": "98c65b73350191a9724da8368abc62afbe98ab2fc59aa750fd8e400613d3ce40",
+  "checksum": "3b440928e022461d53e79e0f1196b9b8c7997c6ecc51af3285748398a515c268",
   "endpoint": "bingo",
-  "fetched_at": "2026-12-08 21:19:10",
+  "fetched_at": "2026-12-09 08:46:54",
   "payload": {
     "end": "2026-12-08 13:00:00",
     "goals": {
@@ -42,7 +42,7 @@
         "required_amount": 40000
       },
       "complete_commissions": {
-        "lore": "Complete 8 Commissions in the Dwarven Mines, Crystal Hollows, or Glacite Tunnels.",
+        "lore": "Complete 8 Commissions in the  Dwarven Mines,  Crystal Hollows, or  Glacite Tunnels.",
         "name": "Commission Master",
         "required_amount": 8
       },
@@ -76,7 +76,7 @@
         "tiers": "50K / 100K / 150K / 200K / 250K"
       },
       "obtain_crystal": {
-        "lore": "Obtain an Amber Crystal in the Crystal Hollows.",
+        "lore": "Obtain an Amber Crystal in the  Crystal Hollows.",
         "name": "Amber Crystal"
       },
       "obtain_item_cheetah_talisman": {
