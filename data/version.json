@@ -1,5 +1,5 @@
 {
-  "confirmed": true,
+  "confirmed": false,
   "history": [
     {
       "note": "两个接口版本一致，确认切换当前版本",
@@ -123,11 +123,11 @@
     }
   ],
   "note": "收藏与技能两个接口版本一致，已确认当前版本",
-  "previous_stable": "0.27.3.28",
+  "previous_stable": "0.28.0.2",
   "resource_version": "0.28.0.2",
   "stable_version": "0.28.0.2",
   "sync_status": "aligned",
-  "updated_at": "2026-12-09 08:46:54",
+  "updated_at": "2026-12-09 20:51:31",
   "versions": {
     "collections": {
       "observed_at": "2026-12-09 08:46:54",
