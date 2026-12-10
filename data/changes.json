@@ -1,5 +1,25 @@
 [
   {
+    "endpoint": "firesales",
+    "new": null,
+    "new_full": null,
+    "old": "移除特卖：PET SKIN ORCHID MANTIS PETAL ×3,000 @ 950 宝石（- → -）",
+    "old_full": "{\"amount\":3000,\"end\":\"-\",\"end_ms\":1796835600000,\"item_id\":\"PET_SKIN_ORCHID_MANTIS_PETAL\",\"name\":\"PET SKIN ORCHID MANTIS PETAL\",\"price\":950,\"start\":\"-\",\"start_ms\":1796490000000}",
+    "path": "sales.PET_SKIN_ORCHID_MANTIS_PETAL@1796490000000",
+    "time": "2026-12-10 12:13:14",
+    "type": "removed"
+  },
+  {
+    "endpoint": "skills",
+    "new": "[50 项]",
+    "new_full": "[{\"level\":1,\"totalExpRequired\":50.0,\"unlocks\":[\"Hub Sea Creatures\",\"Squid Sea Creature\",\"Frozen Steve Sea Creature\",\"Frosty Sea Creature\",\"Fast Fisher I   Grants +1  Fishing Speed.\",\"Trawler I   Deal 4% more damage to Sea Creatures.\",\"+2 Health\",\"+100 Coins\",\"+5 SkyBlock XP\"]},{\"level\":2,\"totalExpRequired\":175.0,\"unlocks\":[\"Fast Fisher II   Grants +1➜2  Fishing Speed.\",\"Trawler II   Deal 4➜8% more damage to Sea Creatures.\",\"+2 Health\",\"+250 Coins\",\"+5 SkyBlock XP\"]},{\"level\":3,\"totalExpRequired\":375.0,\"unlocks\":[\"Fast Fisher III   Grants +2➜3  Fishing Speed.\",\"Trawler III   Deal 8➜12% more damage to Sea Creatures.\",\"+2 Health\",\"+500 Coins\",\"+5 SkyBlock XP\"]},{\"level\":4,\"totalExpRequired\":675.0,\"unlocks\":[\"Fast Fisher IV   Grants +3➜4  Fishing Speed.\",\"Trawler IV   Deal 12➜16% more damage to Sea Creatures.\",\"+2 Health\",\"+750 Coins\",\"+5 SkyBlock XP\"]},{\"level\":5,\"totalExpRequired\":1175.0,\"unlocks\":[\"Bayou Sea Creatures\",\"Frog Man Sea Creature\",\"Bogged Sea Creature\",\"Nurse Shark Sea Creature\",\"Fast Fisher V   Grants +4➜5  Fishing Speed.\",\"Trawler V   Deal 16➜20% more damage to Sea Creatures.\",\"+2 Health\",\"+1,000 Coins\",\"+5 SkyBlock XP\"]},{\"level\":6,\"totalExpRequired\":1925.0,\"unlocks\":[\"Jumpin' Jack Sea Creature\",\"Medium Mithril Grubber Sea Creature\",\"Mithril Grubber Sea Creature\",\"Bloated Mithril Grubber Sea Creature\",\"Large Mithril Grubber Sea Creature\",\"Fast Fisher VI   Grants +5➜6  Fishing Speed.\",\"Trawler VI   Deal 20➜24% more damage to Sea Creatures.\",\"+2 Health…（已截断，共 12133 字符）",
+    "old": "[50 项]",
+    "old_full": "[{\"level\":1,\"totalExpRequired\":50.0,\"unlocks\":[\"Hub Sea Creatures\",\"Squid Sea Creature\",\"Frozen Steve Sea Creature\",\"Frosty Sea Creature\",\"Fast Fisher I   Grants +1  Fishing Speed.\",\"Trawler I   Deal 4% more damage to Sea Creatures.\",\"+2 Health\",\"+100 Coins\",\"+5 SkyBlock XP\"]},{\"level\":2,\"totalExpRequired\":175.0,\"unlocks\":[\"Fast Fisher II   Grants +1➜2  Fishing Speed.\",\"Trawler II   Deal 4➜8% more damage to Sea Creatures.\",\"+2 Health\",\"+250 Coins\",\"+5 SkyBlock XP\"]},{\"level\":3,\"totalExpRequired\":375.0,\"unlocks\":[\"Fast Fisher III   Grants +2➜3  Fishing Speed.\",\"Trawler III   Deal 8➜12% more damage to Sea Creatures.\",\"+2 Health\",\"+500 Coins\",\"+5 SkyBlock XP\"]},{\"level\":4,\"totalExpRequired\":675.0,\"unlocks\":[\"Fast Fisher IV   Grants +3➜4  Fishing Speed.\",\"Trawler IV   Deal 12➜16% more damage to Sea Creatures.\",\"+2 Health\",\"+750 Coins\",\"+5 SkyBlock XP\"]},{\"level\":5,\"totalExpRequired\":1175.0,\"unlocks\":[\"Bayou Sea Creatures\",\"Frog Man Sea Creature\",\"Bogged Sea Creature\",\"Nurse Shark Sea Creature\",\"Fast Fisher V   Grants +4➜5  Fishing Speed.\",\"Trawler V   Deal 16➜20% more damage to Sea Creatures.\",\"+2 Health\",\"+1,000 Coins\",\"+5 SkyBlock XP\"]},{\"level\":6,\"totalExpRequired\":1925.0,\"unlocks\":[\"Jumpin' Jack Sea Creature\",\"Medium Mithril Grubber Sea Creature\",\"Mithril Grubber Sea Creature\",\"Bloated Mithril Grubber Sea Creature\",\"Large Mithril Grubber Sea Creature\",\"Fast Fisher VI   Grants +5➜6  Fishing Speed.\",\"Trawler VI   Deal 20➜24% more damage to Sea Creatures.\",\"+2 Health…（已截断，共 12353 字符）",
+    "path": "skills.FISHING.levels",
+    "time": "2026-12-10 12:13:14",
+    "type": "modified"
+  },
+  {
     "endpoint": "bazaar",
     "new": "新增集市商品",
     "new_full": "BOWL_OF_FRESH_AIR",

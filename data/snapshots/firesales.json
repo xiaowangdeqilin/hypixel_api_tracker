@@ -1,24 +1,14 @@
 {
-  "checksum": "09774bed99b769f697342509daaf26b17542bd76b52978c7b20daa7c227381dd",
+  "checksum": "68e13fd9a650a16e5d0d3427cd32e95e93c6951dfb2a4507eb451e318cd94fab",
   "endpoint": "firesales",
-  "fetched_at": "2026-12-09 20:51:31",
+  "fetched_at": "2026-12-10 12:13:14",
   "payload": {
-    "sales": [
-      {
-        "amount": 3000,
-        "end": "2026-12-10 01:00:00",
-        "end_ms": 1796835600000,
-        "item_id": "PET_SKIN_ORCHID_MANTIS_PETAL",
-        "price": 950,
-        "start": "2026-12-06 01:00:00",
-        "start_ms": 1796490000000
-      }
-    ]
+    "sales": []
   },
   "status_code": 200,
   "summary": {
-    "firesale_active": 1,
-    "firesale_total": 1,
+    "firesale_active": 0,
+    "firesale_total": 0,
     "firesale_upcoming": 0
   }
 }

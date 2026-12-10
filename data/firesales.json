@@ -1,22 +1,8 @@
 {
-  "active_count": 1,
+  "active_count": 0,
   "ended_count": 0,
-  "generated_at": "2026-12-09 20:51:31",
-  "sales": [
-    {
-      "amount": 3000,
-      "end": "2026-12-10 01:00:00",
-      "end_ms": 1796835600000,
-      "item_id": "PET_SKIN_ORCHID_MANTIS_PETAL",
-      "key": "PET_SKIN_ORCHID_MANTIS_PETAL@1796490000000",
-      "name": "PET SKIN ORCHID MANTIS PETAL",
-      "price": 950,
-      "start": "2026-12-06 01:00:00",
-      "start_ms": 1796490000000,
-      "state": "active",
-      "state_label": "进行中"
-    }
-  ],
-  "total": 1,
+  "generated_at": "2026-12-10 12:13:14",
+  "sales": [],
+  "total": 0,
   "upcoming_count": 0
 }
