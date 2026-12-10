@@ -1,7 +1,7 @@
 {
-  "checksum": "45c19cd075966af478eb97c00ce4bd8e7dac65082f2cb48d3353dfa1e3ec86a1",
+  "checksum": "1139f77b14fef02b43dbc614fbad8d4ac3e497cde68cc3e584471d6875d8c13f",
   "endpoint": "skills",
-  "fetched_at": "2026-12-10 12:13:14",
+  "fetched_at": "2026-12-11 03:47:33",
   "payload": {
     "skills": {
       "ALCHEMY": {
@@ -3346,8 +3346,8 @@
             "level": 19,
             "totalExpRequired": 322425.0,
             "unlocks": [
-              "??? Sea Creature",
-              "??? Sea Creature",
+              "Manta Ray Sea Creature",
+              "Flaming Worm Sea Creature",
               "Fast Fisher XIX   Grants +18➜19  Fishing Speed.",
               "Trawler XIX   Deal 72➜76% more damage to Sea Creatures.",
               "+3 Health",
@@ -3359,8 +3359,8 @@
             "level": 20,
             "totalExpRequired": 522425.0,
             "unlocks": [
-              "??? Sea Creature",
-              "??? Sea Creature",
+              "Lava Blaze Sea Creature",
+              "The Loch Emperor Sea Creature",
               "Fast Fisher XX   Grants +19➜20  Fishing Speed.",
               "Trawler XX   Deal 76➜80% more damage to Sea Creatures.",
               "+4 Health",
@@ -3372,7 +3372,7 @@
             "level": 21,
             "totalExpRequired": 822425.0,
             "unlocks": [
-              "??? Sea Creature",
+              "Phantom Fisher Sea Creature",
               "Fast Fisher XXI   Grants +20➜21  Fishing Speed.",
               "Trawler XXI   Deal 80➜84% more damage to Sea Creatures.",
               "+4 Health",
@@ -3384,8 +3384,8 @@
             "level": 22,
             "totalExpRequired": 1222425.0,
             "unlocks": [
-              "??? Sea Creature",
-              "??? Sea Creature",
+              "Lava Pigman Sea Creature",
+              "Fireproof Witch Sea Creature",
               "Fast Fisher XXII   Grants +21➜22  Fishing Speed.",
               "Trawler XXII   Deal 84➜88% more damage to Sea Creatures.",
               "+4 Health",
@@ -3408,8 +3408,8 @@
             "level": 24,
             "totalExpRequired": 2322425.0,
             "unlocks": [
-              "??? Sea Creature",
-              "??? Sea Creature",
+              "Abyssal Miner Sea Creature",
+              "Great White Shark Sea Creature",
               "Fast Fisher XXIV   Grants +23➜24  Fishing Speed.",
               "Trawler XXIV   Deal 92➜96% more damage to Sea Creatures.",
               "+4 Health",
@@ -3421,8 +3421,8 @@
             "level": 25,
             "totalExpRequired": 3022425.0,
             "unlocks": [
-              "??? Sea Creature",
-              "??? Sea Creature",
+              "Yeti Sea Creature",
+              "Nessie Sea Creature",
               "Fast Fisher XXV   Grants +24➜25  Fishing Speed.",
               "Trawler XXV   Deal 96➜100% more damage to Sea Creatures.",
               "+4 Health",
@@ -3434,7 +3434,7 @@
             "level": 26,
             "totalExpRequired": 3822425.0,
             "unlocks": [
-              "??? Sea Creature",
+              "Grim Reaper Sea Creature",
               "Fast Fisher XXVI   Grants +25➜26  Fishing Speed.",
               "Trawler XXVI   Deal 100➜104% more damage to Sea Creatures.",
               "+5 Health",
@@ -3446,7 +3446,7 @@
             "level": 27,
             "totalExpRequired": 4722425.0,
             "unlocks": [
-              "??? Sea Creature",
+              "Magma Slug Sea Creature",
               "Fast Fisher XXVII   Grants +26➜27  Fishing Speed.",
               "Trawler XXVII   Deal 104➜108% more damage to Sea Creatures.",
               "+5 Health",
@@ -3458,7 +3458,7 @@
             "level": 28,
             "totalExpRequired": 5722425.0,
             "unlocks": [
-              "??? Sea Creature",
+              "Moogma Sea Creature",
               "Fast Fisher XXVIII   Grants +27➜28  Fishing Speed.",
               "Trawler XXVIII   Deal 108➜112% more damage to Sea Creatures.",
               "+5 Health",
@@ -3481,7 +3481,7 @@
             "level": 30,
             "totalExpRequired": 8022425.0,
             "unlocks": [
-              "??? Sea Creature",
+              "Lava Leech Sea Creature",
               "Fast Fisher XXX   Grants +29➜30  Fishing Speed.",
               "Trawler XXX   Deal 116➜120% more damage to Sea Creatures.",
               "+5 Health",
@@ -3493,8 +3493,8 @@
             "level": 31,
             "totalExpRequired": 9322425.0,
             "unlocks": [
-              "??? Sea Creature",
-              "??? Sea Creature",
+              "Magma Pillar Sea Creature",
+              "Pyroclastic Worm Sea Creature",
               "Fast Fisher XXXI   Grants +30➜31  Fishing Speed.",
               "Trawler XXXI   Deal 120➜124% more damage to Sea Creatures.",
               "+5 Health",
@@ -3517,7 +3517,7 @@
             "level": 33,
             "totalExpRequired": 12222425.0,
             "unlocks": [
-              "??? Sea Creature",
+              "Lava Flame Sea Creature",
               "Fast Fisher XXXIII   Grants +32➜33  Fishing Speed.",
               "Trawler XXXIII   Deal 128➜132% more damage to Sea Creatures.",
               "+5 Health",
@@ -3529,7 +3529,7 @@
             "level": 34,
             "totalExpRequired": 13822425.0,
             "unlocks": [
-              "??? Sea Creature",
+              "Fire Eel Sea Creature",
               "Fast Fisher XXXIV   Grants +33➜34  Fishing Speed.",
               "Trawler XXXIV   Deal 132➜136% more damage to Sea Creatures.",
               "+5 Health",
@@ -3541,9 +3541,9 @@
             "level": 35,
             "totalExpRequired": 15522425.0,
             "unlocks": [
-              "??? Sea Creature",
-              "??? Sea Creature",
-              "??? Sea Creature",
+              "Reindrake Sea Creature",
+              "Blue Ringed Octopus Sea Creature",
+              "Taurus Sea Creature",
               "Fast Fisher XXXV   Grants +34➜35  Fishing Speed.",
               "Trawler XXXV   Deal 136➜140% more damage to Sea Creatures.",
               "+5 Health",
@@ -3555,8 +3555,8 @@
             "level": 36,
             "totalExpRequired": 17322425.0,
             "unlocks": [
-              "??? Sea Creature",
-              "??? Sea Creature",
+              "Plhlegblast Sea Creature",
+              "Thunder Sea Creature",
               "Fast Fisher XXXVI   Grants +35➜36  Fishing Speed.",
               "Trawler XXXVI   Deal 140➜144% more damage to Sea Creatures.",
               "+5 Health",
@@ -3568,7 +3568,7 @@
             "level": 37,
             "totalExpRequired": 19222425.0,
             "unlocks": [
-              "??? Sea Creature",
+              "Fiery Scuttler Sea Creature",
               "Fast Fisher XXXVII   Grants +36➜37  Fishing Speed.",
               "Trawler XXXVII   Deal 144➜148% more damage to Sea Creatures.",
               "+5 Health",
@@ -3602,7 +3602,7 @@
             "level": 40,
             "totalExpRequired": 25522425.0,
             "unlocks": [
-              "??? Sea Creature",
+              "Wiki Tiki Sea Creature",
               "Fast Fisher XL   Grants +39➜40  Fishing Speed.",
               "Trawler XL   Deal 156➜160% more damage to Sea Creatures.",
               "+5 Health",
@@ -3658,7 +3658,7 @@
             "level": 45,
             "totalExpRequired": 38072425.0,
             "unlocks": [
-              "??? Sea Creature",
+              "Lord Jawbus Sea Creature",
               "Fast Fisher XLV   Grants +44➜45  Fishing Speed.",
               "Trawler XLV   Deal 176➜180% more damage to Sea Creatures.",
               "+5 Health",
@@ -3681,7 +3681,7 @@
             "level": 47,
             "totalExpRequired": 44072425.0,
             "unlocks": [
-              "??? Sea Creature",
+              "Ragnarok Sea Creature",
               "Fast Fisher XLVII   Grants +46➜47  Fishing Speed.",
               "Trawler XLVII   Deal 184➜188% more damage to Sea Creatures.",
               "+5 Health",
