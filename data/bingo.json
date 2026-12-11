@@ -2,7 +2,7 @@
   "end": "2026-12-08 13:00:00",
   "end_ms": 1796706000000,
   "first_seen": "2026-11-28 14:02:01",
-  "generated_at": "2026-12-11 03:47:33",
+  "generated_at": "2026-12-11 18:19:26",
   "goal_count": 25,
   "goals": [
     {
@@ -440,7 +440,7 @@
   "id": 60,
   "modifier": "NORMAL",
   "name": "December 2026",
-  "published_at": "2026-12-11 03:45:18",
+  "published_at": "2026-12-11 12:55:18",
   "remaining": "-",
   "start": "2026-12-01 13:00:00",
   "start_ms": 1796101200000,

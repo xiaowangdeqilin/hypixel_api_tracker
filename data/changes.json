@@ -1,5 +1,25 @@
 [
   {
+    "endpoint": "firesales",
+    "new": "新增特卖：PET SKIN PENGUIN SLED ×3,000 @ 950 宝石（- → -）",
+    "new_full": "{\"amount\":3000,\"end\":\"-\",\"end_ms\":1797440400000,\"item_id\":\"PET_SKIN_PENGUIN_SLED\",\"name\":\"PET SKIN PENGUIN SLED\",\"price\":950,\"start\":\"-\",\"start_ms\":1797094800000}",
+    "old": null,
+    "old_full": null,
+    "path": "sales.PET_SKIN_PENGUIN_SLED@1797094800000",
+    "time": "2026-12-11 18:19:26",
+    "type": "added"
+  },
+  {
+    "endpoint": "firesales",
+    "new": "新增特卖：SNOWGLOBE GREENHOUSE SKIN ×3,000 @ 950 宝石（- → -）",
+    "new_full": "{\"amount\":3000,\"end\":\"-\",\"end_ms\":1797440400000,\"item_id\":\"SNOWGLOBE_GREENHOUSE_SKIN\",\"name\":\"SNOWGLOBE GREENHOUSE SKIN\",\"price\":950,\"start\":\"-\",\"start_ms\":1797094800000}",
+    "old": null,
+    "old_full": null,
+    "path": "sales.SNOWGLOBE_GREENHOUSE_SKIN@1797094800000",
+    "time": "2026-12-11 18:19:26",
+    "type": "added"
+  },
+  {
     "endpoint": "items",
     "new": "{7}",
     "new_full": "{\"category\":\"COSMETIC\",\"durability\":3,\"id\":\"SNOWGLOBE_GREENHOUSE_SKIN\",\"material\":\"SKULL_ITEM\",\"name\":\"Snowglobe Greenhouse Skin\",\"skin\":{\"signature\":\"vtOcoXkh4Q/1zB3PrUlic89K/3Fl+s+W7jObvci/e7rpHuNUMOycQgOY+/Nfi/Z936+CCha+ypRh7hClaxFDglbghi7AIuYBAnizZrMehDLb6h7K4by2V4SLhxnjZ0u/Z4fY+CiWZn5fYbfG/sh3O0tnstcAcHtozulQZ3z9l0me52e+p59lcqJYYcsFR1AFch3tIYPfnw8VtF/1kn+/eL1wxNTx+TGc1VchI8k0vt2EzY+1MdObDUQSGTOzC0I6rf8gKYieMW4pmmIczYQyfPWQP99aEqGr+I12JBq0Op7jX1mE3cXhIF3AEjAa+gcClLVdM1Wq43rFc2Ne3qYuaRex1dL3t5Fqt1WR6pb2x1NLE//iFoanA42jcdlCy7zKdcHdZKwfYKLd1YiwfyXRfqUiSLUeXsfKcNbzQAeDeez9/KIlh5QKY/YTl1+EKZg/zv0vvnV4sN42XyOdAW7vk7vnqku80yHa/hsrCiO0kGL7nkP9O9l5A1wj+eLDhV+GVeR0aEulOt9Puqg/6meb7vsG6ODnl9GcEKTQOcgrtEKdi7top12RAfBivC7yt6jb/CYPsM5G+Kkl2kXvAUoytOhnVCyq8bpho1Hg0gF8Xd2ul7UHoL4GL+h0lfQ+0G/k1ZJEZ5J9N+Y0kdsYlhIgb6Qa3FWXN6vpBO1ibk+1BZI=\",\"value\":\"ewogICJ0aW1lc3RhbXAiIDogMTc5Njg1Njk0OTY4NiwKICAicHJvZmlsZUlkIiA6ICI4ZGQ5OWEzMDEwMDA0NTRiYmYwNGU5Mjk3NGIzYWNmMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJQeXIwdGVjaG5payIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lZWNhNjY4NTllNzBmZGJmOWM5MmM0NTNjYTY2Y2MyMjUyYTYxMjJlYjM5NTUzZWQ3MmU2ZmViZjU3MDFjNzUyIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"},\"tier\":\"LEGENDARY\"}",
