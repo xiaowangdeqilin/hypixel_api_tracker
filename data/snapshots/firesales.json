@@ -1,33 +1,14 @@
 {
-  "checksum": "95271bafe5450ea509655670409db6dff5f7c2818c3845c9d2dccfa9e6eed7c8",
+  "checksum": "68e13fd9a650a16e5d0d3427cd32e95e93c6951dfb2a4507eb451e318cd94fab",
   "endpoint": "firesales",
-  "fetched_at": "2026-12-16 14:36:39",
+  "fetched_at": "2026-12-17 02:00:10",
   "payload": {
-    "sales": [
-      {
-        "amount": 3000,
-        "end": "2026-12-17 01:00:00",
-        "end_ms": 1797440400000,
-        "item_id": "PET_SKIN_PENGUIN_SLED",
-        "price": 950,
-        "start": "2026-12-13 01:00:00",
-        "start_ms": 1797094800000
-      },
-      {
-        "amount": 3000,
-        "end": "2026-12-17 01:00:00",
-        "end_ms": 1797440400000,
-        "item_id": "SNOWGLOBE_GREENHOUSE_SKIN",
-        "price": 950,
-        "start": "2026-12-13 01:00:00",
-        "start_ms": 1797094800000
-      }
-    ]
+    "sales": []
   },
   "status_code": 200,
   "summary": {
-    "firesale_active": 2,
-    "firesale_total": 2,
+    "firesale_active": 0,
+    "firesale_total": 0,
     "firesale_upcoming": 0
   }
 }
