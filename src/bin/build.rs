@@ -469,16 +469,16 @@ fn summarize_payload(name: &str, payload: &Value) -> Value {
             "product_count": payload.get("products").and_then(|p| p.as_object()).map(|p| p.len()).unwrap_or(0)
         }),
         "packs" => {
+            // 只统计 SkyBlock；Ravengard 等其它游戏模式的资源包不参与本项目。
+            let skyblock_packs = hypixel_tracker::packs::skyblock_packs(payload);
             let versions = hypixel_tracker::packs::collect_pack_versions(payload);
             let selected = versions
                 .iter()
                 .filter_map(|v| v.get("pack_format").and_then(|f| f.as_i64()))
                 .max();
-            let packs = payload.get("packs").and_then(|p| p.as_array()).map(|a| a.len()).unwrap_or(0);
-            let first = payload
-                .get("packs")
-                .and_then(|p| p.as_array())
-                .and_then(|a| a.first())
+            let packs = skyblock_packs.len();
+            let first = skyblock_packs
+                .first()
                 .and_then(|p| p.get("deployId"))
                 .cloned()
                 .unwrap_or(json!("-"));

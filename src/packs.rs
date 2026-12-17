@@ -75,17 +75,43 @@ pub fn parse_pack_format(value: Option<&Value>) -> Option<i64> {
     }
 }
 
-/// 摊平 packs 响应中所有可用的资源包版本（含所属 pack 信息）。
+/// 只返回本项目关注的 SkyBlock 资源包。
+///
+/// Hypixel 的 packs 接口现在还会返回 Ravengard 等其它游戏模式的资源包；
+/// 本项目的数据、字体、装饰符号和变更记录都只服务 SkyBlock，必须在选包前过滤，
+/// 否则当两种资源包拥有相同（或更高）的 packFormat 时可能误选到 Ravengard。
+pub fn skyblock_packs(packs_payload: &Value) -> Vec<&Map<String, Value>> {
+    packs_payload
+        .get("packs")
+        .and_then(Value::as_array)
+        .into_iter()
+        .flatten()
+        .filter_map(Value::as_object)
+        .filter(|pack| {
+            pack.get("id")
+                .and_then(Value::as_str)
+                .map(|id| id.eq_ignore_ascii_case("SkyBlock"))
+                .unwrap_or(false)
+        })
+        .collect()
+}
+
+/// 摊平 SkyBlock 资源包中所有可用的版本（含所属 pack 信息）。
 pub fn collect_pack_versions(packs_payload: &Value) -> Vec<Map<String, Value>> {
     let mut versions = Vec::new();
-    let Some(packs) = packs_payload.get("packs").and_then(|p| p.as_array()) else {
-        return versions;
-    };
-    for pack in packs {
-        let Some(pobj) = pack.as_object() else { continue };
-        for version in pobj.get("versions").and_then(|v| v.as_array()).into_iter().flatten() {
-            let Some(vobj) = version.as_object() else { continue };
-            let Some(fmt) = parse_pack_format(vobj.get("packFormat")) else { continue };
+    for pobj in skyblock_packs(packs_payload) {
+        for version in pobj
+            .get("versions")
+            .and_then(|v| v.as_array())
+            .into_iter()
+            .flatten()
+        {
+            let Some(vobj) = version.as_object() else {
+                continue;
+            };
+            let Some(fmt) = parse_pack_format(vobj.get("packFormat")) else {
+                continue;
+            };
             let mut entry = Map::new();
             entry.insert(
                 "id".into(),
@@ -110,7 +136,7 @@ pub fn collect_pack_versions(packs_payload: &Value) -> Vec<Map<String, Value>> {
     versions
 }
 
-/// 选出 packFormat 数值最大的资源包版本（附带 candidates 供页面展示选取依据）。
+/// 在 SkyBlock 资源包中选出 packFormat 数值最大的版本（附带 candidates 供页面展示选取依据）。
 pub fn select_pack(packs_payload: &Value) -> Option<Map<String, Value>> {
     let versions = collect_pack_versions(packs_payload);
     let usable: Vec<&Map<String, Value>> = versions
@@ -136,7 +162,7 @@ pub fn select_pack(packs_payload: &Value) -> Option<Map<String, Value>> {
         "candidates".into(),
         Value::Array(candidates.into_iter().map(Value::from).collect()),
     );
-    let pack_count = packs_payload.get("packs").and_then(|p| p.as_array()).map(|a| a.len()).unwrap_or(0);
+    let pack_count = skyblock_packs(packs_payload).len();
     best.insert("pack_count".into(), Value::from(pack_count));
     Some(best)
 }
@@ -720,4 +746,77 @@ fn commit_glyph_sprites(
 /// 读取字体清单（data/pack_fonts.json）。页面渲染与构建部署共用。
 pub fn load_pack_fonts(data_dir: &std::path::Path) -> Value {
     load_json(&pack_fonts_path(data_dir)).unwrap_or_else(|| json!({}))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn mixed_payload() -> Value {
+        json!({
+            "packs": [
+                {
+                    "id": "Ravengard",
+                    "deployId": "rv-deploy",
+                    "versions": [
+                        {"packFormat": 999, "hash": "rv-hash", "url": "https://example.invalid/rv.zip"}
+                    ]
+                },
+                {
+                    "id": "SkyBlock",
+                    "deployId": "sb-deploy",
+                    "versions": [
+                        {"packFormat": 104, "hash": "sb-104", "url": "https://example.invalid/sb104.zip"},
+                        {"packFormat": 84, "hash": "sb-84", "url": "https://example.invalid/sb84.zip"}
+                    ]
+                }
+            ]
+        })
+    }
+
+    #[test]
+    fn ignores_ravengard_even_when_it_has_a_higher_format() {
+        let selected = select_pack(&mixed_payload()).expect("SkyBlock 应可选取");
+        assert_eq!(selected.get("id").and_then(Value::as_str), Some("SkyBlock"));
+        assert_eq!(
+            selected.get("deploy_id").and_then(Value::as_str),
+            Some("sb-deploy")
+        );
+        assert_eq!(
+            selected.get("pack_format").and_then(Value::as_i64),
+            Some(104)
+        );
+        assert_eq!(selected.get("pack_count").and_then(Value::as_i64), Some(1));
+        assert_eq!(
+            selected
+                .get("candidates")
+                .and_then(Value::as_array)
+                .map(|a| a.len()),
+            Some(2)
+        );
+    }
+
+    #[test]
+    fn skyblock_id_is_case_insensitive() {
+        let payload = json!({
+            "packs": [{
+                "id": "skyblock",
+                "versions": [{"packFormat": "97", "hash": "h", "url": "u"}]
+            }]
+        });
+        assert_eq!(collect_pack_versions(&payload).len(), 1);
+        assert_eq!(skyblock_packs(&payload).len(), 1);
+    }
+
+    #[test]
+    fn no_skyblock_means_no_pack_selected() {
+        let payload = json!({
+            "packs": [{
+                "id": "Ravengard",
+                "versions": [{"packFormat": 999, "hash": "h", "url": "u"}]
+            }]
+        });
+        assert!(collect_pack_versions(&payload).is_empty());
+        assert!(select_pack(&payload).is_none());
+    }
 }
