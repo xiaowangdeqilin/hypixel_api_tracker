@@ -1,14 +1,24 @@
 {
-  "checksum": "68e13fd9a650a16e5d0d3427cd32e95e93c6951dfb2a4507eb451e318cd94fab",
+  "checksum": "85786d98e7a50a9bbb9998c9fac6a351ab7f2c15663ed8e32f96636f0121afb5",
   "endpoint": "firesales",
-  "fetched_at": "2026-12-18 02:29:22",
+  "fetched_at": "2026-12-18 06:24:38",
   "payload": {
-    "sales": []
+    "sales": [
+      {
+        "amount": 3000,
+        "end": "2026-12-24 01:00:00",
+        "end_ms": 1798045200000,
+        "item_id": "SHADOW_ASSASSIN_HOT_HEAD",
+        "price": 950,
+        "start": "2026-12-20 01:00:00",
+        "start_ms": 1797699600000
+      }
+    ]
   },
   "status_code": 200,
   "summary": {
     "firesale_active": 0,
-    "firesale_total": 0,
-    "firesale_upcoming": 0
+    "firesale_total": 1,
+    "firesale_upcoming": 1
   }
 }

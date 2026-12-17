@@ -1,7 +1,7 @@
 {
   "checksum": "0e9aca6d71ecd3524d28f4702ff4e061d6d5042f89fe4677630efa795c998553",
   "endpoint": "packs",
-  "fetched_at": "2026-12-18 02:29:22",
+  "fetched_at": "2026-12-18 06:24:38",
   "payload": {
     "packs": [
       {
@@ -58,8 +58,8 @@
   "status_code": 200,
   "summary": {
     "deploy_id": "7eb928fa-e9ce-4b23-a5d4-cdeceb32c694",
-    "pack_count": 2,
-    "pack_format_count": 7,
+    "pack_count": 1,
+    "pack_format_count": 4,
     "selected_pack_format": 104
   }
 }

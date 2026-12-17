@@ -1,5 +1,15 @@
 [
   {
+    "endpoint": "firesales",
+    "new": "新增特卖：SHADOW ASSASSIN HOT HEAD ×3,000 @ 950 宝石（- → -）",
+    "new_full": "{\"amount\":3000,\"end\":\"-\",\"end_ms\":1798045200000,\"item_id\":\"SHADOW_ASSASSIN_HOT_HEAD\",\"name\":\"SHADOW ASSASSIN HOT HEAD\",\"price\":950,\"start\":\"-\",\"start_ms\":1797699600000}",
+    "old": null,
+    "old_full": null,
+    "path": "sales.SHADOW_ASSASSIN_HOT_HEAD@1797699600000",
+    "time": "2026-12-18 06:24:38",
+    "type": "added"
+  },
+  {
     "endpoint": "packs",
     "new": "[2 项]",
     "new_full": "[{\"deployId\":\"7eb928fa-e9ce-4b23-a5d4-cdeceb32c694\",\"id\":\"SkyBlock\",\"lastUpdated\":1796739717498,\"versions\":[{\"hash\":\"b6489496d6566c7dd14a4eb5afe6b996347f7aee\",\"packFormat\":97,\"url\":\"https://resourcepacks.hypixel.net/SkyBlock/7eb928fa-e9ce-4b23-a5d4-cdeceb32c694/97.zip\"},{\"hash\":\"2558b7f16803df2cdb00ab6174fbbc618ff41862\",\"packFormat\":84,\"url\":\"https://resourcepacks.hypixel.net/SkyBlock/7eb928fa-e9ce-4b23-a5d4-cdeceb32c694/84.zip\"},{\"hash\":\"cd0a6e68cf174b5c15aa4d6dc4fce8d14ef93b5f\",\"packFormat\":104,\"url\":\"https://resourcepacks.hypixel.net/SkyBlock/7eb928fa-e9ce-4b23-a5d4-cdeceb32c694/104.zip\"},{\"hash\":\"07e77a74ee332e65c08ccc1603bb366089abdee0\",\"packFormat\":88,\"url\":\"https://resourcepacks.hypixel.net/SkyBlock/7eb928fa-e9ce-4b23-a5d4-cdeceb32c694/88.zip\"}]},{\"deployId\":\"fad1ddda-e41d-468b-b744-c5a9428db175\",\"id\":\"Ravengard\",\"lastUpdated\":1797527828456,\"versions\":[{\"hash\":\"298ea2ce83afdb0b867b81e0a0e8d5bd592f6610\",\"packFormat\":97,\"url\":\"https://resourcepacks.hypixel.net/Ravengard/fad1ddda-e41d-468b-b744-c5a9428db175/97.zip\"},{\"hash\":\"dd146fb643644ed3d2e95a5f2cb972dc5381c1bd\",\"packFormat\":104,\"url\":\"https://resourcepacks.hypixel.net/Ravengard/fad1ddda-e41d-468b-b744-c5a9428db175/104.zip\"},{\"hash\":\"b36efd1f3452dbccef0a8c53913169ad7e47b50a\",\"packFormat\":88,\"url\":\"https://resourcepacks.hypixel.net/Ravengard/fad1ddda-e41d-468b-b744-c5a9428db175/88.zip\"}]}]",

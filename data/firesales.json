@@ -1,8 +1,22 @@
 {
   "active_count": 0,
   "ended_count": 0,
-  "generated_at": "2026-12-18 02:29:22",
-  "sales": [],
-  "total": 0,
-  "upcoming_count": 0
+  "generated_at": "2026-12-18 06:24:38",
+  "sales": [
+    {
+      "amount": 3000,
+      "end": "2026-12-24 01:00:00",
+      "end_ms": 1798045200000,
+      "item_id": "SHADOW_ASSASSIN_HOT_HEAD",
+      "key": "SHADOW_ASSASSIN_HOT_HEAD@1797699600000",
+      "name": "SHADOW ASSASSIN HOT HEAD",
+      "price": 950,
+      "start": "2026-12-20 01:00:00",
+      "start_ms": 1797699600000,
+      "state": "upcoming",
+      "state_label": "即将开始"
+    }
+  ],
+  "total": 1,
+  "upcoming_count": 1
 }
