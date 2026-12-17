@@ -1,4 +1,4 @@
-Hypixel SkyBlock API Tracker v3.0.0 — Installation (Français)
+Hypixel SkyBlock API Tracker v3.0.1 — Installation (Français)
 =============================================================
 
 1. Installer

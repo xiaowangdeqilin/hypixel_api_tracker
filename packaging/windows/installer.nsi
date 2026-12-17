@@ -1,7 +1,7 @@
 ; Hypixel SkyBlock API Tracker —— Windows 安装器（NSIS / MUI2）
 ;
 ; 由 .github/workflows/release.yml 调用：
-;   makensis /DTAG=v3.0.0 packaging/windows/installer.nsi
+;   makensis /DTAG=v3.0.1 packaging/windows/installer.nsi
 ; 产物：packaging/out/HypixelTracker-Setup-<TAG>.exe
 ;
 ; 多语言：安装界面提供 简中 / English / 日本語 / Deutsch / Español / Français / Русский / Português(BR)，
@@ -13,7 +13,7 @@ Unicode true
 !include "FileFunc.nsh"
 
 !ifndef TAG
-  !define TAG "v3.0.0"
+  !define TAG "v3.0.1"
 !endif
 
 Name "Hypixel SkyBlock API Tracker"

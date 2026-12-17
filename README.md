@@ -4,9 +4,9 @@
 （界面支持 103 种语言，默认简体中文）；另附可本地运行的服务（Rust 二进制）与
 FastAPI 版面板（`pip install` 即用）。
 
-**v3.0.0**：全平台发布（Windows / macOS / Linux，含原生安装器）、自更新、
-崩溃报告、FastAPI 包与 103 语言安装说明。核心仍是 Rust：单一静态二进制、
-无额外运行时依赖、数据全部为 JSON 文件。
+**v3.0.1**：修复 Hypixel packs API 新增 Ravengard 后可能误选材质包的问题；
+本项目只处理 **SkyBlock**，历史变更中的 Ravengard 记录已清理，便携包同步最新数据。
+核心仍是 Rust：单一静态二进制、无额外运行时依赖、数据全部为 JSON 文件。
 
 **在线仪表盘**：https://xiaowangdeqilin.github.io/hypixel_api_tracker/
 
@@ -18,7 +18,7 @@ FastAPI 版面板（`pip install` 即用）。
 | skills | `/v2/resources/skyblock/skills` | 技能增删、字段修改（带 `version`） |
 | items | `/v2/resources/skyblock/items` | 物品增删（按 `id` 匹配）、字段修改（无 `version`） |
 | bazaar | `/v2/skyblock/bazaar` | **仅商品结构性增删**，忽略每秒波动的价格 |
-| packs | `/v2/resources/packs` | `deployId`、`packFormat`、最大格式的 `hash`/`url`；另见资源包文件比对 |
+| packs | `/v2/resources/packs` | **仅 SkyBlock**：`deployId`、`packFormat`、最大格式的 `hash`/`url`；另见资源包文件比对 |
 | bingo | `/v2/resources/skyblock/bingo` | 期次时间窗口与全部任务；任务文案按 MC 颜色码渲染（见下） |
 | firesales | `/v2/skyblock/firesales` | 限时特卖价格 / 数量 / 时间窗口，多期分割（见下） |
 
@@ -31,11 +31,11 @@ FastAPI 版面板（`pip install` 即用）。
 
 | 系统 | 文件 | 说明 |
 |---|---|---|
-| Windows | `HypixelTracker-Setup-v3.0.0.exe` | 安装器，界面支持 8 种语言 |
-| Windows | `hypixel-tracker-v3.0.0-x86_64-pc-windows-msvc.zip` | 便携版，解压即用 |
-| macOS | `hypixel-tracker-v3.0.0-aarch64-apple-darwin.pkg` / `.dmg` | Apple Silicon；Intel 用 `x86_64` 后缀（见下方说明） |
-| Linux | `hypixel-tracker_3.0.0_amd64.deb` / `.rpm` | `sudo dpkg -i` 或 `sudo rpm -i` |
-| Linux | `hypixel-tracker-v3.0.0-*.tar.gz` | 便携版，glibc 与 musl 都有 |
+| Windows | `HypixelTracker-Setup-v3.0.1.exe` | 安装器，界面支持 8 种语言 |
+| Windows | `hypixel-tracker-v3.0.1-x86_64-pc-windows-msvc.zip` | 便携版，解压即用 |
+| macOS | `hypixel-tracker-v3.0.1-aarch64-apple-darwin.pkg` / `.dmg` | Apple Silicon；Intel 用 `x86_64` 后缀（见下方说明） |
+| Linux | `hypixel-tracker_3.0.1_amd64.deb` / `.rpm` | `sudo dpkg -i` 或 `sudo rpm -i` |
+| Linux | `hypixel-tracker-v3.0.1-*.tar.gz` | 便携版，glibc 与 musl 都有 |
 
 > **macOS 产物说明**：macOS 二进制需要 GitHub 托管的 macOS 运行器。本仓库当前
 > 账号拿不到这类运行器（任务会一直排队而不是失败），因此 Release 里默认没有
@@ -51,7 +51,7 @@ Linux `~/.local/share/hypixel-tracker`（`TRACKER_HOME` 可覆盖）。
 **2. FastAPI 版（只要 Python 3.9+）**
 
 ```bash
-pip install hypixel_tracker_api-3.0.0-py3-none-any.whl
+pip install hypixel_tracker_api-3.0.1-py3-none-any.whl
 hypixel-tracker-api          # 默认 http://127.0.0.1:8000
 ```
 
@@ -133,7 +133,7 @@ cargo run --release --bin tracker-build
 因此版本更新不会在「最近变更」里制造一堆 `modified` 记录。
 本地服务用同样的规则处理。
 
-`VERSION` 文件（当前 `3.0.0`）是**仪表盘自身版本**，作为次要信息显示在版本条右侧。
+`VERSION` 文件（当前 `3.0.1`）是**仪表盘自身版本**，作为次要信息显示在版本条右侧。
 改版本只需改这一个文件。
 
 ## 时间：统一北京时间（UTC+8）
@@ -439,7 +439,7 @@ AUTO_UPDATE=apply tracker-server # 启动时自动更新并重启（先更新再
 
 ## 发布与打包（`.github/workflows/release.yml`）
 
-打一个 `v3.0.0` 这样的 tag 就会产出：
+打一个 `v3.0.1` 这样的 tag 就会产出：
 
 | 产物 | 说明 |
 |---|---|
@@ -448,7 +448,7 @@ AUTO_UPDATE=apply tracker-server # 启动时自动更新并重启（先更新再
 | Windows 安装器 | NSIS，界面 8 种语言，写注册表卸载项 |
 | macOS | `.pkg`（装到 `/usr/local`）+ `.dmg`（内含 `install.sh`） |
 | Linux | `.deb` + `.rpm`（桌面项与安装后提示都是多语言） |
-| Python 包 | `hypixel_tracker_api-3.0.0-py3-none-any.whl` + sdist |
+| Python 包 | `hypixel_tracker_api-3.0.1-py3-none-any.whl` + sdist |
 | `SHA256SUMS.txt` | 全部资产的校验和 |
 
 另有 `smoke-linux-x64` 任务：下载产物、解压、启动服务、请求 `/api/health`，

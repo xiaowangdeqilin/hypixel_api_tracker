@@ -1,4 +1,4 @@
-Hypixel SkyBlock API-Änderungsmonitor v3.0.0 — Installation (Deutsch)
+Hypixel SkyBlock API-Änderungsmonitor v3.0.1 — Installation (Deutsch)
 ====================================================================
 
 1. Installieren

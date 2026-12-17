@@ -12,7 +12,7 @@ from pathlib import Path
 from typing import Optional
 
 APP_NAME = "hypixel-tracker-api"
-APP_VERSION = "3.0.0"
+APP_VERSION = "3.0.1"
 REPO = "xiaowangdeqilin/hypixel_api_tracker"
 REPO_BRANCH = "main"
 REPO_URL = "https://github.com/" + REPO

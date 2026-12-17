@@ -1,49 +1,51 @@
-# Hypixel SkyBlock API Tracker v3.0.0
+# Hypixel SkyBlock API Tracker v3.0.1
 
 ## 中文
 
 **这次更新做了什么**
 
-- **全平台发布**：Windows（x64 / arm64）、macOS（Apple Silicon / Intel）、Linux（x64 / arm64，glibc 与 musl）都有压缩包；
-  另外提供 Windows 安装器、macOS `.pkg` 安装包与 `.dmg`、Linux `.deb` / `.rpm`。
-- **自更新**：`tracker-server --check-update` 查新版本，`--self-update` 下载并校验 SHA256 后原地替换，
-  失败会自动回滚到旧版本。设 `AUTO_UPDATE=apply` 可在启动时自动完成更新并重启。
-- **崩溃报告**：任何崩溃都会在 `data/crash/` 下留一份 JSON + 人可读的 `.txt`，
-  `--crash-list` 查看最近的报告；服务端单个请求崩溃只返回 500，不会拖垮整个服务。
-- **FastAPI 版面板**：`pip install hypixel_tracker_api-3.0.0-py3-none-any.whl` 后运行 `hypixel-tracker-api`，
-  直接读取本仓库发布的数据，提供 REST API 与轻量网页（103 种语言、时区换算、崩溃报告）。
-- **多语言**：界面 103 种语言；安装器与安装说明覆盖中文、English、日本語、Deutsch、Español、Français、Русский、Português。
-- **最近变更已重置**：v3.0.0 之前的快照差异不再显示，变更日志从零开始（不是数据丢失，快照仍是新的）。
-- **macOS 包说明**：macOS 二进制需要 GitHub 托管的 macOS 运行器，本仓库当前拿不到
-  （任务会一直排队），所以本次 Release 没有 `.pkg` / `.dmg`。把仓库变量
-  `MACOS_RUNNERS` 设为 `1` 后重新打 tag 即可产出；在此之前 macOS 用户可用 Python 版，
-  或本机 `cargo build --release` 自行编译。
+- **只处理 SkyBlock 材质包**：Hypixel 的 packs 接口现在同时返回 SkyBlock 与 Ravengard。
+  本项目已在选包阶段按 `id` 过滤，只使用 SkyBlock，避免两者 `packFormat` 相同时误选 Ravengard。
+- **清理历史记录**：材质包变更记录在读取与写入时都只保留 SkyBlock，
+  修复前误选 Ravengard 留下的条目已从数据与页面中移除。
+- **发布数据同步**：Pages / FastAPI 便携包现在使用本次构建生成的最新 `data.json`，
+  不再打包仓库里冻结的旧快照。
+- **发布门禁更严格**：冒烟测试失败或核心二进制缺失时不再发布；
+  Windows / Linux 安装器自带首次启动所需的种子数据。
 
 **安装**
 
 | 系统 | 推荐方式 |
 |---|---|
-| Windows | 下载 `HypixelTracker-Setup-*.exe` 安装，或解压 zip 直接用 |
+| Windows | 下载 `HypixelTracker-Setup-v3.0.1.exe` 安装，或解压 zip 直接用 |
 | macOS | 下载 `.pkg` 双击安装，或挂载 `.dmg` 用 `install.sh` |
-| Linux | `sudo dpkg -i hypixel-tracker_*_amd64.deb` 或 `sudo rpm -i hypixel-tracker-*.rpm` |
+| Linux | `sudo dpkg -i hypixel-tracker_3.0.1_amd64.deb` 或 `sudo rpm -i hypixel-tracker-3.0.1-*.rpm` |
 
+FastAPI 版：`pip install hypixel_tracker_api-3.0.1-py3-none-any.whl`。
 装好后运行 `tracker-server`，浏览器打开 <http://127.0.0.1:8000>。
 
 ## English
 
 **Highlights**
 
-- **Every platform**: Windows (x64/arm64), macOS (Apple Silicon/Intel), Linux (x64/arm64, glibc & musl),
-  plus native installers: NSIS setup, macOS `.pkg`/`.dmg`, Linux `.deb`/`.rpm`.
-- **Self-update**: `--check-update` / `--self-update`; SHA256 verified, automatic rollback on failure.
-  Set `AUTO_UPDATE=apply` to update and restart on launch.
-- **Crash reports**: every panic writes a JSON + human-readable `.txt` under `data/crash/`;
-  `--crash-list` shows recent ones; a single failing request returns 500 instead of killing the server.
-- **FastAPI edition**: `pip install hypixel_tracker_api-3.0.0-py3-none-any.whl`, then `hypixel-tracker-api`.
-  It reads the data published by this repository and serves a REST API plus a lightweight dashboard.
-- **Localisation**: 103 UI languages; installers ship notes in 中文 / English / 日本語 / Deutsch / Español / Français / Русский / Português.
-- **Change log reset**: diffs recorded before v3.0.0 are no longer displayed; snapshots are still current.
+- **SkyBlock-only resource packs**: Hypixel's packs endpoint now returns both SkyBlock and Ravengard.
+  Selection now filters by pack `id`, so equal `packFormat` values can no longer select Ravengard by accident.
+- **History cleanup**: resource-pack change records are filtered to SkyBlock on both read and write;
+  leftover Ravengard entries have been removed from the data and dashboard.
+- **Fresh release data**: Pages and the FastAPI portable package now use the `data.json` produced by the
+  current build instead of the frozen snapshot stored in the repository.
+- **Safer publishing**: releases are blocked when smoke tests fail or core binaries are missing;
+  Windows / Linux installers now include seed data for first launch.
 
+**Install**
+
+| Platform | Recommended asset |
+|---|---|
+| Windows | `HypixelTracker-Setup-v3.0.1.exe`, or unzip the portable archive |
+| macOS | `.pkg`, or mount `.dmg` and run `install.sh` |
+| Linux | `sudo dpkg -i hypixel-tracker_3.0.1_amd64.deb` or `sudo rpm -i hypixel-tracker-3.0.1-*.rpm` |
+
+FastAPI edition: `pip install hypixel_tracker_api-3.0.1-py3-none-any.whl`.
 Run `tracker-server` and open <http://127.0.0.1:8000>.
 
 ---
