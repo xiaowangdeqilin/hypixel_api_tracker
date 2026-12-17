@@ -205,6 +205,12 @@ jobs:
           cp "${SRC}/tracker-build${SUFFIX}" packaging/stage/
           cp -r templates static locales packaging/stage/
           cp VERSION README.md packaging/stage/
+          # 首次启动的种子数据，避免安装完打开就是空白页（与 binaries 包一致）
+          mkdir -p packaging/stage/data
+          cp -r data/snapshots packaging/stage/data/ 2>/dev/null || true
+          for f in version.json bingo.json firesales.json; do
+            [ -f "data/$f" ] && cp "data/$f" packaging/stage/data/ || true
+          done
           # 多语言安装说明（8 种语言的纯文本，装完直接能看）
           cp -r packaging/docs/. packaging/stage/ 2>/dev/null || true
 
@@ -297,7 +303,13 @@ jobs:
   publish:
     name: publish-release
     needs: [binaries, installers, python-package, smoke]
-    if: always() && needs.binaries.result != 'failure'
+    # 冒烟测试失败不发布（README 承诺）；缺少核心二进制也不发布。
+    # installers 允许 continue-on-error，python-package 允许 skip，故只排除其 failure。
+    if: >-
+      always()
+      && needs.binaries.result == 'success'
+      && needs.smoke.result == 'success'
+      && needs['python-package'].result != 'failure'
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5

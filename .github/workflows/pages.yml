@@ -52,6 +52,16 @@ jobs:
             git push
           fi
 
+      # 把本次生成的 data.json 单独传下去：便携包要用「本次产物」而非仓库里
+      # 冻结的旧 site/data.json（CI 只提交 data/，不提交 site/）。
+      - uses: actions/upload-artifact@v7
+        if: steps.build.outputs.data_written == 'true'
+        with:
+          name: fresh-data-json
+          path: site/data.json
+          if-no-files-found: error
+          retention-days: 1
+
       - uses: actions/upload-pages-artifact@v5
         if: steps.build.outputs.data_written == 'true'
         with:
@@ -75,14 +85,19 @@ jobs:
     if: needs.build.outputs.data_written == 'true'
     runs-on: ubuntu-24.04
     steps:
-      # 数据提交在 build 里刚推到 main，这里直接取 main，保证包内是本次数据
       - uses: actions/checkout@v5
         with:
           ref: main
           fetch-depth: 1
 
+      # 用本次 build 产物覆盖仓库里的旧快照，保证便携包数据是「刚刚生成的」
+      - uses: actions/download-artifact@v8
+        with:
+          name: fresh-data-json
+          path: site
+
       - name: 生成便携包（Rust，无需 Python 工具链）
-        run: cargo run --release --quiet --bin make-portable
+        run: cargo run --release --locked --quiet --bin make-portable
 
       - name: 上传到滚动 release（data-latest）
         env:
