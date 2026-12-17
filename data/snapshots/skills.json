@@ -1,7 +1,7 @@
 {
-  "checksum": "1139f77b14fef02b43dbc614fbad8d4ac3e497cde68cc3e584471d6875d8c13f",
+  "checksum": "d1b11d97f0fa84f912f37b38bba77eba82d66d8668d9b4f1ed1a455b3b9e2366",
   "endpoint": "skills",
-  "fetched_at": "2026-12-17 21:13:56",
+  "fetched_at": "2026-12-18 02:29:22",
   "payload": {
     "skills": {
       "ALCHEMY": {
@@ -11,7 +11,7 @@
             "level": 1,
             "totalExpRequired": 50.0,
             "unlocks": [
-              "Brewer I   Potions that you brew have a 1% longer duration.",
+              "Brewer 1   Potions that you brew have a 1% longer duration.",
               "+1 Intelligence",
               "+100 Coins",
               "+5 SkyBlock XP"
@@ -21,7 +21,7 @@
             "level": 2,
             "totalExpRequired": 175.0,
             "unlocks": [
-              "Brewer II   Potions that you brew have a 1➜2% longer duration.",
+              "Brewer 2   Potions that you brew have a 1➜2% longer duration.",
               "+1 Intelligence",
               "+250 Coins",
               "+5 SkyBlock XP"
@@ -31,7 +31,7 @@
             "level": 3,
             "totalExpRequired": 375.0,
             "unlocks": [
-              "Brewer III   Potions that you brew have a 2➜3% longer duration.",
+              "Brewer 3   Potions that you brew have a 2➜3% longer duration.",
               "+1 Intelligence",
               "+500 Coins",
               "+5 SkyBlock XP"
@@ -41,7 +41,7 @@
             "level": 4,
             "totalExpRequired": 675.0,
             "unlocks": [
-              "Brewer IV   Potions that you brew have a 3➜4% longer duration.",
+              "Brewer 4   Potions that you brew have a 3➜4% longer duration.",
               "+1 Intelligence",
               "+750 Coins",
               "+5 SkyBlock XP"
@@ -51,7 +51,7 @@
             "level": 5,
             "totalExpRequired": 1175.0,
             "unlocks": [
-              "Brewer V   Potions that you brew have a 4➜5% longer duration.",
+              "Brewer 5   Potions that you brew have a 4➜5% longer duration.",
               "+1 Intelligence",
               "+1,000 Coins",
               "+5 SkyBlock XP"
@@ -61,7 +61,7 @@
             "level": 6,
             "totalExpRequired": 1925.0,
             "unlocks": [
-              "Brewer VI   Potions that you brew have a 5➜6% longer duration.",
+              "Brewer 6   Potions that you brew have a 5➜6% longer duration.",
               "+1 Intelligence",
               "+2,000 Coins",
               "+5 SkyBlock XP"
@@ -71,7 +71,7 @@
             "level": 7,
             "totalExpRequired": 2925.0,
             "unlocks": [
-              "Brewer VII   Potions that you brew have a 6➜7% longer duration.",
+              "Brewer 7   Potions that you brew have a 6➜7% longer duration.",
               "+1 Intelligence",
               "+3,000 Coins",
               "+5 SkyBlock XP"
@@ -81,7 +81,7 @@
             "level": 8,
             "totalExpRequired": 4425.0,
             "unlocks": [
-              "Brewer VIII   Potions that you brew have a 7➜8% longer duration.",
+              "Brewer 8   Potions that you brew have a 7➜8% longer duration.",
               "+1 Intelligence",
               "+4,000 Coins",
               "+5 SkyBlock XP"
@@ -91,7 +91,7 @@
             "level": 9,
             "totalExpRequired": 6425.0,
             "unlocks": [
-              "Brewer IX   Potions that you brew have a 8➜9% longer duration.",
+              "Brewer 9   Potions that you brew have a 8➜9% longer duration.",
               "+1 Intelligence",
               "+5,000 Coins",
               "+5 SkyBlock XP"
@@ -101,7 +101,7 @@
             "level": 10,
             "totalExpRequired": 9925.0,
             "unlocks": [
-              "Brewer X   Potions that you brew have a 9➜10% longer duration.",
+              "Brewer 10   Potions that you brew have a 9➜10% longer duration.",
               "+1 Intelligence",
               "+7,500 Coins",
               "+5 SkyBlock XP"
@@ -111,7 +111,7 @@
             "level": 11,
             "totalExpRequired": 14925.0,
             "unlocks": [
-              "Brewer XI   Potions that you brew have a 10➜11% longer duration.",
+              "Brewer 11   Potions that you brew have a 10➜11% longer duration.",
               "+1 Intelligence",
               "+10,000 Coins",
               "+10 SkyBlock XP"
@@ -121,7 +121,7 @@
             "level": 12,
             "totalExpRequired": 22425.0,
             "unlocks": [
-              "Brewer XII   Potions that you brew have a 11➜12% longer duration.",
+              "Brewer 12   Potions that you brew have a 11➜12% longer duration.",
               "+1 Intelligence",
               "+15,000 Coins",
               "+10 SkyBlock XP"
@@ -131,7 +131,7 @@
             "level": 13,
             "totalExpRequired": 32425.0,
             "unlocks": [
-              "Brewer XIII   Potions that you brew have a 12➜13% longer duration.",
+              "Brewer 13   Potions that you brew have a 12➜13% longer duration.",
               "+1 Intelligence",
               "+20,000 Coins",
               "+10 SkyBlock XP"
@@ -141,7 +141,7 @@
             "level": 14,
             "totalExpRequired": 47425.0,
             "unlocks": [
-              "Brewer XIV   Potions that you brew have a 13➜14% longer duration.",
+              "Brewer 14   Potions that you brew have a 13➜14% longer duration.",
               "+1 Intelligence",
               "+25,000 Coins",
               "+10 SkyBlock XP"
@@ -151,7 +151,7 @@
             "level": 15,
             "totalExpRequired": 67425.0,
             "unlocks": [
-              "Brewer XV   Potions that you brew have a 14➜15% longer duration.",
+              "Brewer 15   Potions that you brew have a 14➜15% longer duration.",
               "+2 Intelligence",
               "+30,000 Coins",
               "+10 SkyBlock XP"
@@ -161,7 +161,7 @@
             "level": 16,
             "totalExpRequired": 97425.0,
             "unlocks": [
-              "Brewer XVI   Potions that you brew have a 15➜16% longer duration.",
+              "Brewer 16   Potions that you brew have a 15➜16% longer duration.",
               "+2 Intelligence",
               "+40,000 Coins",
               "+10 SkyBlock XP"
@@ -171,7 +171,7 @@
             "level": 17,
             "totalExpRequired": 147425.0,
             "unlocks": [
-              "Brewer XVII   Potions that you brew have a 16➜17% longer duration.",
+              "Brewer 17   Potions that you brew have a 16➜17% longer duration.",
               "+2 Intelligence",
               "+50,000 Coins",
               "+10 SkyBlock XP"
@@ -181,7 +181,7 @@
             "level": 18,
             "totalExpRequired": 222425.0,
             "unlocks": [
-              "Brewer XVIII   Potions that you brew have a 17➜18% longer duration.",
+              "Brewer 18   Potions that you brew have a 17➜18% longer duration.",
               "+2 Intelligence",
               "+65,000 Coins",
               "+10 SkyBlock XP"
@@ -191,7 +191,7 @@
             "level": 19,
             "totalExpRequired": 322425.0,
             "unlocks": [
-              "Brewer XIX   Potions that you brew have a 18➜19% longer duration.",
+              "Brewer 19   Potions that you brew have a 18➜19% longer duration.",
               "+2 Intelligence",
               "+80,000 Coins",
               "+10 SkyBlock XP"
@@ -201,7 +201,7 @@
             "level": 20,
             "totalExpRequired": 522425.0,
             "unlocks": [
-              "Brewer XX   Potions that you brew have a 19➜20% longer duration.",
+              "Brewer 20   Potions that you brew have a 19➜20% longer duration.",
               "+2 Intelligence",
               "+100,000 Coins",
               "+10 SkyBlock XP"
@@ -211,7 +211,7 @@
             "level": 21,
             "totalExpRequired": 822425.0,
             "unlocks": [
-              "Brewer XXI   Potions that you brew have a 20➜21% longer duration.",
+              "Brewer 21   Potions that you brew have a 20➜21% longer duration.",
               "+2 Intelligence",
               "+125,000 Coins",
               "+10 SkyBlock XP"
@@ -221,7 +221,7 @@
             "level": 22,
             "totalExpRequired": 1222425.0,
             "unlocks": [
-              "Brewer XXII   Potions that you brew have a 21➜22% longer duration.",
+              "Brewer 22   Potions that you brew have a 21➜22% longer duration.",
               "+2 Intelligence",
               "+150,000 Coins",
               "+10 SkyBlock XP"
@@ -231,7 +231,7 @@
             "level": 23,
             "totalExpRequired": 1722425.0,
             "unlocks": [
-              "Brewer XXIII   Potions that you brew have a 22➜23% longer duration.",
+              "Brewer 23   Potions that you brew have a 22➜23% longer duration.",
               "+2 Intelligence",
               "+175,000 Coins",
               "+10 SkyBlock XP"
@@ -241,7 +241,7 @@
             "level": 24,
             "totalExpRequired": 2322425.0,
             "unlocks": [
-              "Brewer XXIV   Potions that you brew have a 23➜24% longer duration.",
+              "Brewer 24   Potions that you brew have a 23➜24% longer duration.",
               "+2 Intelligence",
               "+200,000 Coins",
               "+10 SkyBlock XP"
@@ -251,7 +251,7 @@
             "level": 25,
             "totalExpRequired": 3022425.0,
             "unlocks": [
-              "Brewer XXV   Potions that you brew have a 24➜25% longer duration.",
+              "Brewer 25   Potions that you brew have a 24➜25% longer duration.",
               "+2 Intelligence",
               "+225,000 Coins",
               "+10 SkyBlock XP"
@@ -261,7 +261,7 @@
             "level": 26,
             "totalExpRequired": 3822425.0,
             "unlocks": [
-              "Brewer XXVI   Potions that you brew have a 25➜26% longer duration.",
+              "Brewer 26   Potions that you brew have a 25➜26% longer duration.",
               "+2 Intelligence",
               "+250,000 Coins",
               "+20 SkyBlock XP"
@@ -271,7 +271,7 @@
             "level": 27,
             "totalExpRequired": 4722425.0,
             "unlocks": [
-              "Brewer XXVII   Potions that you brew have a 26➜27% longer duration.",
+              "Brewer 27   Potions that you brew have a 26➜27% longer duration.",
               "+2 Intelligence",
               "+275,000 Coins",
               "+20 SkyBlock XP"
@@ -281,7 +281,7 @@
             "level": 28,
             "totalExpRequired": 5722425.0,
             "unlocks": [
-              "Brewer XXVIII   Potions that you brew have a 27➜28% longer duration.",
+              "Brewer 28   Potions that you brew have a 27➜28% longer duration.",
               "+2 Intelligence",
               "+300,000 Coins",
               "+20 SkyBlock XP"
@@ -291,7 +291,7 @@
             "level": 29,
             "totalExpRequired": 6822425.0,
             "unlocks": [
-              "Brewer XXIX   Potions that you brew have a 28➜29% longer duration.",
+              "Brewer 29   Potions that you brew have a 28➜29% longer duration.",
               "+2 Intelligence",
               "+325,000 Coins",
               "+20 SkyBlock XP"
@@ -301,7 +301,7 @@
             "level": 30,
             "totalExpRequired": 8022425.0,
             "unlocks": [
-              "Brewer XXX   Potions that you brew have a 29➜30% longer duration.",
+              "Brewer 30   Potions that you brew have a 29➜30% longer duration.",
               "+2 Intelligence",
               "+350,000 Coins",
               "+20 SkyBlock XP"
@@ -311,7 +311,7 @@
             "level": 31,
             "totalExpRequired": 9322425.0,
             "unlocks": [
-              "Brewer XXXI   Potions that you brew have a 30➜31% longer duration.",
+              "Brewer 31   Potions that you brew have a 30➜31% longer duration.",
               "+2 Intelligence",
               "+375,000 Coins",
               "+20 SkyBlock XP"
@@ -321,7 +321,7 @@
             "level": 32,
             "totalExpRequired": 10722425.0,
             "unlocks": [
-              "Brewer XXXII   Potions that you brew have a 31➜32% longer duration.",
+              "Brewer 32   Potions that you brew have a 31➜32% longer duration.",
               "+2 Intelligence",
               "+400,000 Coins",
               "+20 SkyBlock XP"
@@ -331,7 +331,7 @@
             "level": 33,
             "totalExpRequired": 12222425.0,
             "unlocks": [
-              "Brewer XXXIII   Potions that you brew have a 32➜33% longer duration.",
+              "Brewer 33   Potions that you brew have a 32➜33% longer duration.",
               "+2 Intelligence",
               "+425,000 Coins",
               "+20 SkyBlock XP"
@@ -341,7 +341,7 @@
             "level": 34,
             "totalExpRequired": 13822425.0,
             "unlocks": [
-              "Brewer XXXIV   Potions that you brew have a 33➜34% longer duration.",
+              "Brewer 34   Potions that you brew have a 33➜34% longer duration.",
               "+2 Intelligence",
               "+450,000 Coins",
               "+20 SkyBlock XP"
@@ -351,7 +351,7 @@
             "level": 35,
             "totalExpRequired": 15522425.0,
             "unlocks": [
-              "Brewer XXXV   Potions that you brew have a 34➜35% longer duration.",
+              "Brewer 35   Potions that you brew have a 34➜35% longer duration.",
               "+2 Intelligence",
               "+475,000 Coins",
               "+20 SkyBlock XP"
@@ -361,7 +361,7 @@
             "level": 36,
             "totalExpRequired": 17322425.0,
             "unlocks": [
-              "Brewer XXXVI   Potions that you brew have a 35➜36% longer duration.",
+              "Brewer 36   Potions that you brew have a 35➜36% longer duration.",
               "+2 Intelligence",
               "+500,000 Coins",
               "+20 SkyBlock XP"
@@ -371,7 +371,7 @@
             "level": 37,
             "totalExpRequired": 19222425.0,
             "unlocks": [
-              "Brewer XXXVII   Potions that you brew have a 36➜37% longer duration.",
+              "Brewer 37   Potions that you brew have a 36➜37% longer duration.",
               "+2 Intelligence",
               "+550,000 Coins",
               "+20 SkyBlock XP"
@@ -381,7 +381,7 @@
             "level": 38,
             "totalExpRequired": 21222425.0,
             "unlocks": [
-              "Brewer XXXVIII   Potions that you brew have a 37➜38% longer duration.",
+              "Brewer 38   Potions that you brew have a 37➜38% longer duration.",
               "+2 Intelligence",
               "+600,000 Coins",
               "+20 SkyBlock XP"
@@ -391,7 +391,7 @@
             "level": 39,
             "totalExpRequired": 23322425.0,
             "unlocks": [
-              "Brewer XXXIX   Potions that you brew have a 38➜39% longer duration.",
+              "Brewer 39   Potions that you brew have a 38➜39% longer duration.",
               "+2 Intelligence",
               "+650,000 Coins",
               "+20 SkyBlock XP"
@@ -401,7 +401,7 @@
             "level": 40,
             "totalExpRequired": 25522425.0,
             "unlocks": [
-              "Brewer XL   Potions that you brew have a 39➜40% longer duration.",
+              "Brewer 40   Potions that you brew have a 39➜40% longer duration.",
               "+2 Intelligence",
               "+700,000 Coins",
               "+20 SkyBlock XP"
@@ -411,7 +411,7 @@
             "level": 41,
             "totalExpRequired": 27822425.0,
             "unlocks": [
-              "Brewer XLI   Potions that you brew have a 40➜41% longer duration.",
+              "Brewer 41   Potions that you brew have a 40➜41% longer duration.",
               "+2 Intelligence",
               "+750,000 Coins",
               "+20 SkyBlock XP"
@@ -421,7 +421,7 @@
             "level": 42,
             "totalExpRequired": 30222425.0,
             "unlocks": [
-              "Brewer XLII   Potions that you brew have a 41➜42% longer duration.",
+              "Brewer 42   Potions that you brew have a 41➜42% longer duration.",
               "+2 Intelligence",
               "+800,000 Coins",
               "+20 SkyBlock XP"
@@ -431,7 +431,7 @@
             "level": 43,
             "totalExpRequired": 32722425.0,
             "unlocks": [
-              "Brewer XLIII   Potions that you brew have a 42➜43% longer duration.",
+              "Brewer 43   Potions that you brew have a 42➜43% longer duration.",
               "+2 Intelligence",
               "+850,000 Coins",
               "+20 SkyBlock XP"
@@ -441,7 +441,7 @@
             "level": 44,
             "totalExpRequired": 35322425.0,
             "unlocks": [
-              "Brewer XLIV   Potions that you brew have a 43➜44% longer duration.",
+              "Brewer 44   Potions that you brew have a 43➜44% longer duration.",
               "+2 Intelligence",
               "+900,000 Coins",
               "+20 SkyBlock XP"
@@ -451,7 +451,7 @@
             "level": 45,
             "totalExpRequired": 38072425.0,
             "unlocks": [
-              "Brewer XLV   Potions that you brew have a 44➜45% longer duration.",
+              "Brewer 45   Potions that you brew have a 44➜45% longer duration.",
               "+2 Intelligence",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -461,7 +461,7 @@
             "level": 46,
             "totalExpRequired": 40972425.0,
             "unlocks": [
-              "Brewer XLVI   Potions that you brew have a 45➜46% longer duration.",
+              "Brewer 46   Potions that you brew have a 45➜46% longer duration.",
               "+2 Intelligence",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -471,7 +471,7 @@
             "level": 47,
             "totalExpRequired": 44072425.0,
             "unlocks": [
-              "Brewer XLVII   Potions that you brew have a 46➜47% longer duration.",
+              "Brewer 47   Potions that you brew have a 46➜47% longer duration.",
               "+2 Intelligence",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -481,7 +481,7 @@
             "level": 48,
             "totalExpRequired": 47472425.0,
             "unlocks": [
-              "Brewer XLVIII   Potions that you brew have a 47➜48% longer duration.",
+              "Brewer 48   Potions that you brew have a 47➜48% longer duration.",
               "+2 Intelligence",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -491,7 +491,7 @@
             "level": 49,
             "totalExpRequired": 51172425.0,
             "unlocks": [
-              "Brewer XLIX   Potions that you brew have a 48➜49% longer duration.",
+              "Brewer 49   Potions that you brew have a 48➜49% longer duration.",
               "+2 Intelligence",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -501,7 +501,7 @@
             "level": 50,
             "totalExpRequired": 55172425.0,
             "unlocks": [
-              "Brewer L   Potions that you brew have a 49➜50% longer duration.",
+              "Brewer 50   Potions that you brew have a 49➜50% longer duration.",
               "+2 Intelligence",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -1039,7 +1039,7 @@
             "totalExpRequired": 50.0,
             "unlocks": [
               "+Access to  Spider's Den",
-              "Warrior I   Deal 4% more damage to mobs.",
+              "Warrior 1   Deal 4% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.1 Magic Find",
               "+100 Coins",
@@ -1050,7 +1050,7 @@
             "level": 2,
             "totalExpRequired": 175.0,
             "unlocks": [
-              "Warrior II   Deal 4➜8% more damage to mobs.",
+              "Warrior 2   Deal 4➜8% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.1 Magic Find",
               "+250 Coins",
@@ -1061,7 +1061,7 @@
             "level": 3,
             "totalExpRequired": 375.0,
             "unlocks": [
-              "Warrior III   Deal 8➜12% more damage to mobs.",
+              "Warrior 3   Deal 8➜12% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.1 Magic Find",
               "+500 Coins",
@@ -1072,7 +1072,7 @@
             "level": 4,
             "totalExpRequired": 675.0,
             "unlocks": [
-              "Warrior IV   Deal 12➜16% more damage to mobs.",
+              "Warrior 4   Deal 12➜16% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.1 Magic Find",
               "+750 Coins",
@@ -1083,7 +1083,7 @@
             "level": 5,
             "totalExpRequired": 1175.0,
             "unlocks": [
-              "Warrior V   Deal 16➜20% more damage to mobs.",
+              "Warrior 5   Deal 16➜20% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.1 Magic Find",
               "+1,000 Coins",
@@ -1094,7 +1094,7 @@
             "level": 6,
             "totalExpRequired": 1925.0,
             "unlocks": [
-              "Warrior VI   Deal 20➜24% more damage to mobs.",
+              "Warrior 6   Deal 20➜24% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.1 Magic Find",
               "+2,000 Coins",
@@ -1105,7 +1105,7 @@
             "level": 7,
             "totalExpRequired": 2925.0,
             "unlocks": [
-              "Warrior VII   Deal 24➜28% more damage to mobs.",
+              "Warrior 7   Deal 24➜28% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.1 Magic Find",
               "+3,000 Coins",
@@ -1116,7 +1116,7 @@
             "level": 8,
             "totalExpRequired": 4425.0,
             "unlocks": [
-              "Warrior VIII   Deal 28➜32% more damage to mobs.",
+              "Warrior 8   Deal 28➜32% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.1 Magic Find",
               "+4,000 Coins",
@@ -1127,7 +1127,7 @@
             "level": 9,
             "totalExpRequired": 6425.0,
             "unlocks": [
-              "Warrior IX   Deal 32➜36% more damage to mobs.",
+              "Warrior 9   Deal 32➜36% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.1 Magic Find",
               "+5,000 Coins",
@@ -1138,7 +1138,7 @@
             "level": 10,
             "totalExpRequired": 9925.0,
             "unlocks": [
-              "Warrior X   Deal 36➜40% more damage to mobs.",
+              "Warrior 10   Deal 36➜40% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.1 Magic Find",
               "Displaced Leech Power Stone",
@@ -1150,7 +1150,7 @@
             "level": 11,
             "totalExpRequired": 14925.0,
             "unlocks": [
-              "Warrior XI   Deal 40➜44% more damage to mobs.",
+              "Warrior 11   Deal 40➜44% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.2 Magic Find",
               "+10,000 Coins",
@@ -1162,7 +1162,7 @@
             "totalExpRequired": 22425.0,
             "unlocks": [
               "+Access to  The End",
-              "Warrior XII   Deal 44➜48% more damage to mobs.",
+              "Warrior 12   Deal 44➜48% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.2 Magic Find",
               "+15,000 Coins",
@@ -1173,7 +1173,7 @@
             "level": 13,
             "totalExpRequired": 32425.0,
             "unlocks": [
-              "Warrior XIII   Deal 48➜52% more damage to mobs.",
+              "Warrior 13   Deal 48➜52% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.2 Magic Find",
               "+20,000 Coins",
@@ -1184,7 +1184,7 @@
             "level": 14,
             "totalExpRequired": 47425.0,
             "unlocks": [
-              "Warrior XIV   Deal 52➜56% more damage to mobs.",
+              "Warrior 14   Deal 52➜56% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.2 Magic Find",
               "+25,000 Coins",
@@ -1195,7 +1195,7 @@
             "level": 15,
             "totalExpRequired": 67425.0,
             "unlocks": [
-              "Warrior XV   Deal 56➜60% more damage to mobs.",
+              "Warrior 15   Deal 56➜60% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.2 Magic Find",
               "Intermediate Accessory Bag Powers",
@@ -1210,7 +1210,7 @@
             "level": 16,
             "totalExpRequired": 97425.0,
             "unlocks": [
-              "Warrior XVI   Deal 60➜64% more damage to mobs.",
+              "Warrior 16   Deal 60➜64% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.2 Magic Find",
               "+40,000 Coins",
@@ -1221,7 +1221,7 @@
             "level": 17,
             "totalExpRequired": 147425.0,
             "unlocks": [
-              "Warrior XVII   Deal 64➜68% more damage to mobs.",
+              "Warrior 17   Deal 64➜68% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.2 Magic Find",
               "+50,000 Coins",
@@ -1232,7 +1232,7 @@
             "level": 18,
             "totalExpRequired": 222425.0,
             "unlocks": [
-              "Warrior XVIII   Deal 68➜72% more damage to mobs.",
+              "Warrior 18   Deal 68➜72% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.2 Magic Find",
               "+65,000 Coins",
@@ -1243,7 +1243,7 @@
             "level": 19,
             "totalExpRequired": 322425.0,
             "unlocks": [
-              "Warrior XIX   Deal 72➜76% more damage to mobs.",
+              "Warrior 19   Deal 72➜76% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.2 Magic Find",
               "+80,000 Coins",
@@ -1254,7 +1254,7 @@
             "level": 20,
             "totalExpRequired": 522425.0,
             "unlocks": [
-              "Warrior XX   Deal 76➜80% more damage to mobs.",
+              "Warrior 20   Deal 76➜80% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.2 Magic Find",
               "+Access to  Zealot Bruiser Hideout",
@@ -1276,7 +1276,7 @@
             "level": 21,
             "totalExpRequired": 822425.0,
             "unlocks": [
-              "Warrior XXI   Deal 80➜84% more damage to mobs.",
+              "Warrior 21   Deal 80➜84% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.3 Magic Find",
               "+125,000 Coins",
@@ -1288,7 +1288,7 @@
             "totalExpRequired": 1222425.0,
             "unlocks": [
               "+Access to  Crimson Isle",
-              "Warrior XXII   Deal 84➜88% more damage to mobs.",
+              "Warrior 22   Deal 84➜88% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.3 Magic Find",
               "+150,000 Coins",
@@ -1299,7 +1299,7 @@
             "level": 23,
             "totalExpRequired": 1722425.0,
             "unlocks": [
-              "Warrior XXIII   Deal 88➜92% more damage to mobs.",
+              "Warrior 23   Deal 88➜92% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.3 Magic Find",
               "+175,000 Coins",
@@ -1310,7 +1310,7 @@
             "level": 24,
             "totalExpRequired": 2322425.0,
             "unlocks": [
-              "Warrior XXIV   Deal 92➜96% more damage to mobs.",
+              "Warrior 24   Deal 92➜96% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.3 Magic Find",
               "+200,000 Coins",
@@ -1321,7 +1321,7 @@
             "level": 25,
             "totalExpRequired": 3022425.0,
             "unlocks": [
-              "Warrior XXV   Deal 96➜100% more damage to mobs.",
+              "Warrior 25   Deal 96➜100% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.3 Magic Find",
               "Horns of Torment Power Stone",
@@ -1337,7 +1337,7 @@
             "level": 26,
             "totalExpRequired": 3822425.0,
             "unlocks": [
-              "Warrior XXVI   Deal 100➜104% more damage to mobs.",
+              "Warrior 26   Deal 100➜104% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.3 Magic Find",
               "+250,000 Coins",
@@ -1348,7 +1348,7 @@
             "level": 27,
             "totalExpRequired": 4722425.0,
             "unlocks": [
-              "Warrior XXVII   Deal 104➜108% more damage to mobs.",
+              "Warrior 27   Deal 104➜108% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.3 Magic Find",
               "+275,000 Coins",
@@ -1359,7 +1359,7 @@
             "level": 28,
             "totalExpRequired": 5722425.0,
             "unlocks": [
-              "Warrior XXVIII   Deal 108➜112% more damage to mobs.",
+              "Warrior 28   Deal 108➜112% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.3 Magic Find",
               "+300,000 Coins",
@@ -1370,7 +1370,7 @@
             "level": 29,
             "totalExpRequired": 6822425.0,
             "unlocks": [
-              "Warrior XXIX   Deal 112➜116% more damage to mobs.",
+              "Warrior 29   Deal 112➜116% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.3 Magic Find",
               "+325,000 Coins",
@@ -1381,7 +1381,7 @@
             "level": 30,
             "totalExpRequired": 8022425.0,
             "unlocks": [
-              "Warrior XXX   Deal 116➜120% more damage to mobs.",
+              "Warrior 30   Deal 116➜120% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.3 Magic Find",
               "Mandraa Power Stone",
@@ -1395,7 +1395,7 @@
             "level": 31,
             "totalExpRequired": 9322425.0,
             "unlocks": [
-              "Warrior XXXI   Deal 120➜124% more damage to mobs.",
+              "Warrior 31   Deal 120➜124% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.4 Magic Find",
               "+375,000 Coins",
@@ -1406,7 +1406,7 @@
             "level": 32,
             "totalExpRequired": 10722425.0,
             "unlocks": [
-              "Warrior XXXII   Deal 124➜128% more damage to mobs.",
+              "Warrior 32   Deal 124➜128% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.4 Magic Find",
               "+400,000 Coins",
@@ -1417,7 +1417,7 @@
             "level": 33,
             "totalExpRequired": 12222425.0,
             "unlocks": [
-              "Warrior XXXIII   Deal 128➜132% more damage to mobs.",
+              "Warrior 33   Deal 128➜132% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.4 Magic Find",
               "+425,000 Coins",
@@ -1428,7 +1428,7 @@
             "level": 34,
             "totalExpRequired": 13822425.0,
             "unlocks": [
-              "Warrior XXXIV   Deal 132➜136% more damage to mobs.",
+              "Warrior 34   Deal 132➜136% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.4 Magic Find",
               "+450,000 Coins",
@@ -1439,7 +1439,7 @@
             "level": 35,
             "totalExpRequired": 15522425.0,
             "unlocks": [
-              "Warrior XXXV   Deal 136➜140% more damage to mobs.",
+              "Warrior 35   Deal 136➜140% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.4 Magic Find",
               "Scorched Books Power Stone",
@@ -1451,7 +1451,7 @@
             "level": 36,
             "totalExpRequired": 17322425.0,
             "unlocks": [
-              "Warrior XXXVI   Deal 140➜144% more damage to mobs.",
+              "Warrior 36   Deal 140➜144% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.4 Magic Find",
               "+500,000 Coins",
@@ -1462,7 +1462,7 @@
             "level": 37,
             "totalExpRequired": 19222425.0,
             "unlocks": [
-              "Warrior XXXVII   Deal 144➜148% more damage to mobs.",
+              "Warrior 37   Deal 144➜148% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.4 Magic Find",
               "+550,000 Coins",
@@ -1473,7 +1473,7 @@
             "level": 38,
             "totalExpRequired": 21222425.0,
             "unlocks": [
-              "Warrior XXXVIII   Deal 148➜152% more damage to mobs.",
+              "Warrior 38   Deal 148➜152% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.4 Magic Find",
               "+600,000 Coins",
@@ -1484,7 +1484,7 @@
             "level": 39,
             "totalExpRequired": 23322425.0,
             "unlocks": [
-              "Warrior XXXIX   Deal 152➜156% more damage to mobs.",
+              "Warrior 39   Deal 152➜156% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.4 Magic Find",
               "+650,000 Coins",
@@ -1495,7 +1495,7 @@
             "level": 40,
             "totalExpRequired": 25522425.0,
             "unlocks": [
-              "Warrior XL   Deal 156➜160% more damage to mobs.",
+              "Warrior 40   Deal 156➜160% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.4 Magic Find",
               "+700,000 Coins",
@@ -1506,7 +1506,7 @@
             "level": 41,
             "totalExpRequired": 27822425.0,
             "unlocks": [
-              "Warrior XLI   Deal 160➜164% more damage to mobs.",
+              "Warrior 41   Deal 160➜164% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+750,000 Coins",
@@ -1517,7 +1517,7 @@
             "level": 42,
             "totalExpRequired": 30222425.0,
             "unlocks": [
-              "Warrior XLII   Deal 164➜168% more damage to mobs.",
+              "Warrior 42   Deal 164➜168% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+800,000 Coins",
@@ -1528,7 +1528,7 @@
             "level": 43,
             "totalExpRequired": 32722425.0,
             "unlocks": [
-              "Warrior XLIII   Deal 168➜172% more damage to mobs.",
+              "Warrior 43   Deal 168➜172% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+850,000 Coins",
@@ -1539,7 +1539,7 @@
             "level": 44,
             "totalExpRequired": 35322425.0,
             "unlocks": [
-              "Warrior XLIV   Deal 172➜176% more damage to mobs.",
+              "Warrior 44   Deal 172➜176% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+900,000 Coins",
@@ -1550,7 +1550,7 @@
             "level": 45,
             "totalExpRequired": 38072425.0,
             "unlocks": [
-              "Warrior XLV   Deal 176➜180% more damage to mobs.",
+              "Warrior 45   Deal 176➜180% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+1,000,000 Coins",
@@ -1561,7 +1561,7 @@
             "level": 46,
             "totalExpRequired": 40972425.0,
             "unlocks": [
-              "Warrior XLVI   Deal 180➜184% more damage to mobs.",
+              "Warrior 46   Deal 180➜184% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+1,000,000 Coins",
@@ -1572,7 +1572,7 @@
             "level": 47,
             "totalExpRequired": 44072425.0,
             "unlocks": [
-              "Warrior XLVII   Deal 184➜188% more damage to mobs.",
+              "Warrior 47   Deal 184➜188% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+1,000,000 Coins",
@@ -1583,7 +1583,7 @@
             "level": 48,
             "totalExpRequired": 47472425.0,
             "unlocks": [
-              "Warrior XLVIII   Deal 188➜192% more damage to mobs.",
+              "Warrior 48   Deal 188➜192% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+1,000,000 Coins",
@@ -1594,7 +1594,7 @@
             "level": 49,
             "totalExpRequired": 51172425.0,
             "unlocks": [
-              "Warrior XLIX   Deal 192➜196% more damage to mobs.",
+              "Warrior 49   Deal 192➜196% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+1,000,000 Coins",
@@ -1605,7 +1605,7 @@
             "level": 50,
             "totalExpRequired": 55172425.0,
             "unlocks": [
-              "Warrior L   Deal 196➜200% more damage to mobs.",
+              "Warrior 50   Deal 196➜200% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+1,000,000 Coins",
@@ -1616,7 +1616,7 @@
             "level": 51,
             "totalExpRequired": 59472425.0,
             "unlocks": [
-              "Warrior LI   Deal 200➜201% more damage to mobs.",
+              "Warrior 51   Deal 200➜201% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+1,000,000 Coins",
@@ -1627,7 +1627,7 @@
             "level": 52,
             "totalExpRequired": 64072425.0,
             "unlocks": [
-              "Warrior LII   Deal 201➜202% more damage to mobs.",
+              "Warrior 52   Deal 201➜202% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+1,000,000 Coins",
@@ -1638,7 +1638,7 @@
             "level": 53,
             "totalExpRequired": 68972425.0,
             "unlocks": [
-              "Warrior LIII   Deal 202➜203% more damage to mobs.",
+              "Warrior 53   Deal 202➜203% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+1,000,000 Coins",
@@ -1649,7 +1649,7 @@
             "level": 54,
             "totalExpRequired": 74172425.0,
             "unlocks": [
-              "Warrior LIV   Deal 203➜204% more damage to mobs.",
+              "Warrior 54   Deal 203➜204% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+1,000,000 Coins",
@@ -1660,7 +1660,7 @@
             "level": 55,
             "totalExpRequired": 79672425.0,
             "unlocks": [
-              "Warrior LV   Deal 204➜205% more damage to mobs.",
+              "Warrior 55   Deal 204➜205% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+1,000,000 Coins",
@@ -1671,7 +1671,7 @@
             "level": 56,
             "totalExpRequired": 85472425.0,
             "unlocks": [
-              "Warrior LVI   Deal 205➜206% more damage to mobs.",
+              "Warrior 56   Deal 205➜206% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+1,000,000 Coins",
@@ -1682,7 +1682,7 @@
             "level": 57,
             "totalExpRequired": 91572425.0,
             "unlocks": [
-              "Warrior LVII   Deal 206➜207% more damage to mobs.",
+              "Warrior 57   Deal 206➜207% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+1,000,000 Coins",
@@ -1693,7 +1693,7 @@
             "level": 58,
             "totalExpRequired": 97972425.0,
             "unlocks": [
-              "Warrior LVIII   Deal 207➜208% more damage to mobs.",
+              "Warrior 58   Deal 207➜208% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+1,000,000 Coins",
@@ -1704,7 +1704,7 @@
             "level": 59,
             "totalExpRequired": 104672425.0,
             "unlocks": [
-              "Warrior LIX   Deal 208➜209% more damage to mobs.",
+              "Warrior 59   Deal 208➜209% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+1,000,000 Coins",
@@ -1715,7 +1715,7 @@
             "level": 60,
             "totalExpRequired": 111672425.0,
             "unlocks": [
-              "Warrior LX   Deal 209➜210% more damage to mobs.",
+              "Warrior 60   Deal 209➜210% more damage to mobs.",
               "+0.5% Crit Chance",
               "+0.5 Magic Find",
               "+1,000,000 Coins",
@@ -1733,7 +1733,7 @@
             "level": 1,
             "totalExpRequired": 50.0,
             "unlocks": [
-              "Conjurer I   Earn +5% XP Orbs from all sources.",
+              "Conjurer 1   Earn +5% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+1 Intelligence",
               "Scavenger Enchantment",
@@ -1745,7 +1745,7 @@
             "level": 2,
             "totalExpRequired": 175.0,
             "unlocks": [
-              "Conjurer II   Earn 5➜+10% XP Orbs from all sources.",
+              "Conjurer 2   Earn 5➜+10% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+1 Intelligence",
               "Infinite Quiver Enchantment",
@@ -1759,7 +1759,7 @@
             "level": 3,
             "totalExpRequired": 375.0,
             "unlocks": [
-              "Conjurer III   Earn 10➜+15% XP Orbs from all sources.",
+              "Conjurer 3   Earn 10➜+15% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+1 Intelligence",
               "Looting Enchantment",
@@ -1774,7 +1774,7 @@
             "level": 4,
             "totalExpRequired": 675.0,
             "unlocks": [
-              "Conjurer IV   Earn 15➜+20% XP Orbs from all sources.",
+              "Conjurer 4   Earn 15➜+20% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+1 Intelligence",
               "Cleave Enchantment",
@@ -1787,7 +1787,7 @@
             "level": 5,
             "totalExpRequired": 1175.0,
             "unlocks": [
-              "Conjurer V   Earn 20➜+25% XP Orbs from all sources.",
+              "Conjurer 5   Earn 20➜+25% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+1 Intelligence",
               "Life Steal Enchantment",
@@ -1803,7 +1803,7 @@
             "level": 6,
             "totalExpRequired": 1925.0,
             "unlocks": [
-              "Conjurer VI   Earn 25➜+30% XP Orbs from all sources.",
+              "Conjurer 6   Earn 25➜+30% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+1 Intelligence",
               "Snipe Enchantment",
@@ -1816,7 +1816,7 @@
             "level": 7,
             "totalExpRequired": 2925.0,
             "unlocks": [
-              "Conjurer VII   Earn 30➜+35% XP Orbs from all sources.",
+              "Conjurer 7   Earn 30➜+35% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+1 Intelligence",
               "Replenish Enchantment",
@@ -1829,7 +1829,7 @@
             "level": 8,
             "totalExpRequired": 4425.0,
             "unlocks": [
-              "Conjurer VIII   Earn 35➜+40% XP Orbs from all sources.",
+              "Conjurer 8   Earn 35➜+40% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+1 Intelligence",
               "Giant Killer Enchantment",
@@ -1843,7 +1843,7 @@
             "level": 9,
             "totalExpRequired": 6425.0,
             "unlocks": [
-              "Conjurer IX   Earn 40➜+45% XP Orbs from all sources.",
+              "Conjurer 9   Earn 40➜+45% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+1 Intelligence",
               "Blessing Enchantment",
@@ -1857,7 +1857,7 @@
             "level": 10,
             "totalExpRequired": 9925.0,
             "unlocks": [
-              "Conjurer X   Earn 45➜+50% XP Orbs from all sources.",
+              "Conjurer 10   Earn 45➜+50% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+1 Intelligence",
               "Pesterminator Enchantment",
@@ -1872,7 +1872,7 @@
             "level": 11,
             "totalExpRequired": 14925.0,
             "unlocks": [
-              "Conjurer XI   Earn 50➜+55% XP Orbs from all sources.",
+              "Conjurer 11   Earn 50➜+55% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+1 Intelligence",
               "Ender Slayer Enchantment",
@@ -1885,7 +1885,7 @@
             "level": 12,
             "totalExpRequired": 22425.0,
             "unlocks": [
-              "Conjurer XII   Earn 55➜+60% XP Orbs from all sources.",
+              "Conjurer 12   Earn 55➜+60% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+1 Intelligence",
               "Dedication Enchantment",
@@ -1899,7 +1899,7 @@
             "level": 13,
             "totalExpRequired": 32425.0,
             "unlocks": [
-              "Conjurer XIII   Earn 60➜+65% XP Orbs from all sources.",
+              "Conjurer 13   Earn 60➜+65% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+1 Intelligence",
               "Tidal Enchantment",
@@ -1912,7 +1912,7 @@
             "level": 14,
             "totalExpRequired": 47425.0,
             "unlocks": [
-              "Conjurer XIV   Earn 65➜+70% XP Orbs from all sources.",
+              "Conjurer 14   Earn 65➜+70% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+1 Intelligence",
               "Lethality Enchantment",
@@ -1929,7 +1929,7 @@
             "level": 15,
             "totalExpRequired": 67425.0,
             "unlocks": [
-              "Conjurer XV   Earn 70➜+75% XP Orbs from all sources.",
+              "Conjurer 15   Earn 70➜+75% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Drain Enchantment",
@@ -1945,7 +1945,7 @@
             "level": 16,
             "totalExpRequired": 97425.0,
             "unlocks": [
-              "Conjurer XVI   Earn 75➜+80% XP Orbs from all sources.",
+              "Conjurer 16   Earn 75➜+80% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Gravity Enchantment",
@@ -1958,7 +1958,7 @@
             "level": 17,
             "totalExpRequired": 147425.0,
             "unlocks": [
-              "Conjurer XVII   Earn 80➜+85% XP Orbs from all sources.",
+              "Conjurer 17   Earn 80➜+85% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Piercing Enchantment",
@@ -1971,7 +1971,7 @@
             "level": 18,
             "totalExpRequired": 222425.0,
             "unlocks": [
-              "Conjurer XVIII   Earn 85➜+90% XP Orbs from all sources.",
+              "Conjurer 18   Earn 85➜+90% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Spiked Hook Enchantment",
@@ -1984,7 +1984,7 @@
             "level": 19,
             "totalExpRequired": 322425.0,
             "unlocks": [
-              "Conjurer XIX   Earn 90➜+95% XP Orbs from all sources.",
+              "Conjurer 19   Earn 90➜+95% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Triple-Strike Enchantment",
@@ -1996,7 +1996,7 @@
             "level": 20,
             "totalExpRequired": 522425.0,
             "unlocks": [
-              "Conjurer XX   Earn 95➜+100% XP Orbs from all sources.",
+              "Conjurer 20   Earn 95➜+100% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Refrigerate Enchantment",
@@ -2011,7 +2011,7 @@
             "level": 21,
             "totalExpRequired": 822425.0,
             "unlocks": [
-              "Conjurer XXI   Earn 100➜+105% XP Orbs from all sources.",
+              "Conjurer 21   Earn 100➜+105% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Big Brain Enchantment",
@@ -2025,7 +2025,7 @@
             "level": 22,
             "totalExpRequired": 1222425.0,
             "unlocks": [
-              "Conjurer XXII   Earn 105➜+110% XP Orbs from all sources.",
+              "Conjurer 22   Earn 105➜+110% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Vampiric Vitality Enchantment",
@@ -2043,7 +2043,7 @@
             "level": 23,
             "totalExpRequired": 1722425.0,
             "unlocks": [
-              "Conjurer XXIII   Earn 110➜+115% XP Orbs from all sources.",
+              "Conjurer 23   Earn 110➜+115% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Quick Bite Enchantment",
@@ -2057,7 +2057,7 @@
             "level": 24,
             "totalExpRequired": 2322425.0,
             "unlocks": [
-              "Conjurer XXIV   Earn 115➜+120% XP Orbs from all sources.",
+              "Conjurer 24   Earn 115➜+120% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Bobbin' Time Enchantment",
@@ -2072,7 +2072,7 @@
             "level": 25,
             "totalExpRequired": 3022425.0,
             "unlocks": [
-              "Conjurer XXV   Earn 120➜+125% XP Orbs from all sources.",
+              "Conjurer 25   Earn 120➜+125% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Corruption Enchantment",
@@ -2087,7 +2087,7 @@
             "level": 26,
             "totalExpRequired": 3822425.0,
             "unlocks": [
-              "Conjurer XXVI   Earn 125➜+130% XP Orbs from all sources.",
+              "Conjurer 26   Earn 125➜+130% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Vicious Enchantment",
@@ -2099,7 +2099,7 @@
             "level": 27,
             "totalExpRequired": 4722425.0,
             "unlocks": [
-              "Conjurer XXVII   Earn 130➜+135% XP Orbs from all sources.",
+              "Conjurer 27   Earn 130➜+135% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Paleontologist Enchantment",
@@ -2113,7 +2113,7 @@
             "level": 28,
             "totalExpRequired": 5722425.0,
             "unlocks": [
-              "Conjurer XXVIII   Earn 135➜+140% XP Orbs from all sources.",
+              "Conjurer 28   Earn 135➜+140% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Habanero Tactics Enchantment",
@@ -2127,7 +2127,7 @@
             "level": 29,
             "totalExpRequired": 6822425.0,
             "unlocks": [
-              "Conjurer XXIX   Earn 140➜+145% XP Orbs from all sources.",
+              "Conjurer 29   Earn 140➜+145% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "No Pain No Gain Enchantment",
@@ -2139,7 +2139,7 @@
             "level": 30,
             "totalExpRequired": 8022425.0,
             "unlocks": [
-              "Conjurer XXX   Earn 145➜+150% XP Orbs from all sources.",
+              "Conjurer 30   Earn 145➜+150% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Ice Cold Enchantment",
@@ -2153,7 +2153,7 @@
             "level": 31,
             "totalExpRequired": 9322425.0,
             "unlocks": [
-              "Conjurer XXXI   Earn 150➜+155% XP Orbs from all sources.",
+              "Conjurer 31   Earn 150➜+155% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Chimera Enchantment",
@@ -2165,7 +2165,7 @@
             "level": 32,
             "totalExpRequired": 10722425.0,
             "unlocks": [
-              "Conjurer XXXII   Earn 155➜+160% XP Orbs from all sources.",
+              "Conjurer 32   Earn 155➜+160% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Rend Enchantment",
@@ -2178,7 +2178,7 @@
             "level": 33,
             "totalExpRequired": 12222425.0,
             "unlocks": [
-              "Conjurer XXXIII   Earn 160➜+165% XP Orbs from all sources.",
+              "Conjurer 33   Earn 160➜+165% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Overload Enchantment",
@@ -2190,7 +2190,7 @@
             "level": 34,
             "totalExpRequired": 13822425.0,
             "unlocks": [
-              "Conjurer XXXIV   Earn 165➜+170% XP Orbs from all sources.",
+              "Conjurer 34   Earn 165➜+170% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Legion Enchantment",
@@ -2202,7 +2202,7 @@
             "level": 35,
             "totalExpRequired": 15522425.0,
             "unlocks": [
-              "Conjurer XXXV   Earn 170➜+175% XP Orbs from all sources.",
+              "Conjurer 35   Earn 170➜+175% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Swarm Enchantment",
@@ -2214,7 +2214,7 @@
             "level": 36,
             "totalExpRequired": 17322425.0,
             "unlocks": [
-              "Conjurer XXXVI   Earn 175➜+180% XP Orbs from all sources.",
+              "Conjurer 36   Earn 175➜+180% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Soul Eater Enchantment",
@@ -2226,7 +2226,7 @@
             "level": 37,
             "totalExpRequired": 19222425.0,
             "unlocks": [
-              "Conjurer XXXVII   Earn 180➜+185% XP Orbs from all sources.",
+              "Conjurer 37   Earn 180➜+185% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "Fatal Tempo Enchantment",
@@ -2239,7 +2239,7 @@
             "level": 38,
             "totalExpRequired": 21222425.0,
             "unlocks": [
-              "Conjurer XXXVIII   Earn 185➜+190% XP Orbs from all sources.",
+              "Conjurer 38   Earn 185➜+190% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "One For All Enchantment",
@@ -2251,7 +2251,7 @@
             "level": 39,
             "totalExpRequired": 23322425.0,
             "unlocks": [
-              "Conjurer XXXIX   Earn 190➜+195% XP Orbs from all sources.",
+              "Conjurer 39   Earn 190➜+195% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+650,000 Coins",
@@ -2262,7 +2262,7 @@
             "level": 40,
             "totalExpRequired": 25522425.0,
             "unlocks": [
-              "Conjurer XL   Earn 195➜+200% XP Orbs from all sources.",
+              "Conjurer 40   Earn 195➜+200% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+700,000 Coins",
@@ -2273,7 +2273,7 @@
             "level": 41,
             "totalExpRequired": 27822425.0,
             "unlocks": [
-              "Conjurer XLI   Earn 200➜+205% XP Orbs from all sources.",
+              "Conjurer 41   Earn 200➜+205% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+750,000 Coins",
@@ -2284,7 +2284,7 @@
             "level": 42,
             "totalExpRequired": 30222425.0,
             "unlocks": [
-              "Conjurer XLII   Earn 205➜+210% XP Orbs from all sources.",
+              "Conjurer 42   Earn 205➜+210% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+800,000 Coins",
@@ -2295,7 +2295,7 @@
             "level": 43,
             "totalExpRequired": 32722425.0,
             "unlocks": [
-              "Conjurer XLIII   Earn 210➜+215% XP Orbs from all sources.",
+              "Conjurer 43   Earn 210➜+215% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+850,000 Coins",
@@ -2306,7 +2306,7 @@
             "level": 44,
             "totalExpRequired": 35322425.0,
             "unlocks": [
-              "Conjurer XLIV   Earn 215➜+220% XP Orbs from all sources.",
+              "Conjurer 44   Earn 215➜+220% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+900,000 Coins",
@@ -2317,7 +2317,7 @@
             "level": 45,
             "totalExpRequired": 38072425.0,
             "unlocks": [
-              "Conjurer XLV   Earn 220➜+225% XP Orbs from all sources.",
+              "Conjurer 45   Earn 220➜+225% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+1,000,000 Coins",
@@ -2328,7 +2328,7 @@
             "level": 46,
             "totalExpRequired": 40972425.0,
             "unlocks": [
-              "Conjurer XLVI   Earn 225➜+230% XP Orbs from all sources.",
+              "Conjurer 46   Earn 225➜+230% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+1,000,000 Coins",
@@ -2339,7 +2339,7 @@
             "level": 47,
             "totalExpRequired": 44072425.0,
             "unlocks": [
-              "Conjurer XLVII   Earn 230➜+235% XP Orbs from all sources.",
+              "Conjurer 47   Earn 230➜+235% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+1,000,000 Coins",
@@ -2350,7 +2350,7 @@
             "level": 48,
             "totalExpRequired": 47472425.0,
             "unlocks": [
-              "Conjurer XLVIII   Earn 235➜+240% XP Orbs from all sources.",
+              "Conjurer 48   Earn 235➜+240% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+1,000,000 Coins",
@@ -2361,7 +2361,7 @@
             "level": 49,
             "totalExpRequired": 51172425.0,
             "unlocks": [
-              "Conjurer XLIX   Earn 240➜+245% XP Orbs from all sources.",
+              "Conjurer 49   Earn 240➜+245% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+1,000,000 Coins",
@@ -2372,7 +2372,7 @@
             "level": 50,
             "totalExpRequired": 55172425.0,
             "unlocks": [
-              "Conjurer L   Earn 245➜+250% XP Orbs from all sources.",
+              "Conjurer 50   Earn 245➜+250% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+1,000,000 Coins",
@@ -2383,7 +2383,7 @@
             "level": 51,
             "totalExpRequired": 59472425.0,
             "unlocks": [
-              "Conjurer LI   Earn 250➜+255% XP Orbs from all sources.",
+              "Conjurer 51   Earn 250➜+255% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+1,000,000 Coins",
@@ -2394,7 +2394,7 @@
             "level": 52,
             "totalExpRequired": 64072425.0,
             "unlocks": [
-              "Conjurer LII   Earn 255➜+260% XP Orbs from all sources.",
+              "Conjurer 52   Earn 255➜+260% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+1,000,000 Coins",
@@ -2405,7 +2405,7 @@
             "level": 53,
             "totalExpRequired": 68972425.0,
             "unlocks": [
-              "Conjurer LIII   Earn 260➜+265% XP Orbs from all sources.",
+              "Conjurer 53   Earn 260➜+265% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+1,000,000 Coins",
@@ -2416,7 +2416,7 @@
             "level": 54,
             "totalExpRequired": 74172425.0,
             "unlocks": [
-              "Conjurer LIV   Earn 265➜+270% XP Orbs from all sources.",
+              "Conjurer 54   Earn 265➜+270% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+1,000,000 Coins",
@@ -2427,7 +2427,7 @@
             "level": 55,
             "totalExpRequired": 79672425.0,
             "unlocks": [
-              "Conjurer LV   Earn 270➜+275% XP Orbs from all sources.",
+              "Conjurer 55   Earn 270➜+275% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+1,000,000 Coins",
@@ -2438,7 +2438,7 @@
             "level": 56,
             "totalExpRequired": 85472425.0,
             "unlocks": [
-              "Conjurer LVI   Earn 275➜+280% XP Orbs from all sources.",
+              "Conjurer 56   Earn 275➜+280% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+1,000,000 Coins",
@@ -2449,7 +2449,7 @@
             "level": 57,
             "totalExpRequired": 91572425.0,
             "unlocks": [
-              "Conjurer LVII   Earn 280➜+285% XP Orbs from all sources.",
+              "Conjurer 57   Earn 280➜+285% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+1,000,000 Coins",
@@ -2460,7 +2460,7 @@
             "level": 58,
             "totalExpRequired": 97972425.0,
             "unlocks": [
-              "Conjurer LVIII   Earn 285➜+290% XP Orbs from all sources.",
+              "Conjurer 58   Earn 285➜+290% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+1,000,000 Coins",
@@ -2471,7 +2471,7 @@
             "level": 59,
             "totalExpRequired": 104672425.0,
             "unlocks": [
-              "Conjurer LIX   Earn 290➜+295% XP Orbs from all sources.",
+              "Conjurer 59   Earn 290➜+295% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+1,000,000 Coins",
@@ -2482,7 +2482,7 @@
             "level": 60,
             "totalExpRequired": 111672425.0,
             "unlocks": [
-              "Conjurer LX   Earn 295➜+300% XP Orbs from all sources.",
+              "Conjurer 60   Earn 295➜+300% XP Orbs from all sources.",
               "+0.5% Ability Damage",
               "+2 Intelligence",
               "+1,000,000 Coins",
@@ -2501,7 +2501,7 @@
             "totalExpRequired": 50.0,
             "unlocks": [
               "+Access to  The Barn",
-              "Farmhand I   Grants +4  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 1   Grants +4  Farming Fortune, which increases your chance for multiple crops.",
               "+2 Health",
               "+100 Coins",
               "+5 SkyBlock XP"
@@ -2511,7 +2511,7 @@
             "level": 2,
             "totalExpRequired": 175.0,
             "unlocks": [
-              "Farmhand II   Grants +4➜8  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 2   Grants +4➜8  Farming Fortune, which increases your chance for multiple crops.",
               "+2 Health",
               "+250 Coins",
               "+5 SkyBlock XP"
@@ -2521,7 +2521,7 @@
             "level": 3,
             "totalExpRequired": 375.0,
             "unlocks": [
-              "Farmhand III   Grants +8➜12  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 3   Grants +8➜12  Farming Fortune, which increases your chance for multiple crops.",
               "+2 Health",
               "+500 Coins",
               "+5 SkyBlock XP"
@@ -2531,7 +2531,7 @@
             "level": 4,
             "totalExpRequired": 675.0,
             "unlocks": [
-              "Farmhand IV   Grants +12➜16  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 4   Grants +12➜16  Farming Fortune, which increases your chance for multiple crops.",
               "+2 Health",
               "+750 Coins",
               "+5 SkyBlock XP"
@@ -2542,7 +2542,7 @@
             "totalExpRequired": 1175.0,
             "unlocks": [
               "+Access to  Mushroom Desert",
-              "Farmhand V   Grants +16➜20  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 5   Grants +16➜20  Farming Fortune, which increases your chance for multiple crops.",
               "+2 Health",
               "+1,000 Coins",
               "+5 SkyBlock XP"
@@ -2552,7 +2552,7 @@
             "level": 6,
             "totalExpRequired": 1925.0,
             "unlocks": [
-              "Farmhand VI   Grants +20➜24  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 6   Grants +20➜24  Farming Fortune, which increases your chance for multiple crops.",
               "+2 Health",
               "+2,000 Coins",
               "+5 SkyBlock XP"
@@ -2562,7 +2562,7 @@
             "level": 7,
             "totalExpRequired": 2925.0,
             "unlocks": [
-              "Farmhand VII   Grants +24➜28  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 7   Grants +24➜28  Farming Fortune, which increases your chance for multiple crops.",
               "+2 Health",
               "+3,000 Coins",
               "+5 SkyBlock XP"
@@ -2572,7 +2572,7 @@
             "level": 8,
             "totalExpRequired": 4425.0,
             "unlocks": [
-              "Farmhand VIII   Grants +28➜32  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 8   Grants +28➜32  Farming Fortune, which increases your chance for multiple crops.",
               "+2 Health",
               "+4,000 Coins",
               "+5 SkyBlock XP"
@@ -2582,7 +2582,7 @@
             "level": 9,
             "totalExpRequired": 6425.0,
             "unlocks": [
-              "Farmhand IX   Grants +32➜36  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 9   Grants +32➜36  Farming Fortune, which increases your chance for multiple crops.",
               "+2 Health",
               "+5,000 Coins",
               "+5 SkyBlock XP"
@@ -2592,7 +2592,7 @@
             "level": 10,
             "totalExpRequired": 9925.0,
             "unlocks": [
-              "Farmhand X   Grants +36➜40  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 10   Grants +36➜40  Farming Fortune, which increases your chance for multiple crops.",
               "+2 Health",
               "+7,500 Coins",
               "+5 SkyBlock XP"
@@ -2602,7 +2602,7 @@
             "level": 11,
             "totalExpRequired": 14925.0,
             "unlocks": [
-              "Farmhand XI   Grants +40➜44  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 11   Grants +40➜44  Farming Fortune, which increases your chance for multiple crops.",
               "+2 Health",
               "+10,000 Coins",
               "+10 SkyBlock XP"
@@ -2612,7 +2612,7 @@
             "level": 12,
             "totalExpRequired": 22425.0,
             "unlocks": [
-              "Farmhand XII   Grants +44➜48  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 12   Grants +44➜48  Farming Fortune, which increases your chance for multiple crops.",
               "+2 Health",
               "+15,000 Coins",
               "+10 SkyBlock XP"
@@ -2622,7 +2622,7 @@
             "level": 13,
             "totalExpRequired": 32425.0,
             "unlocks": [
-              "Farmhand XIII   Grants +48➜52  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 13   Grants +48➜52  Farming Fortune, which increases your chance for multiple crops.",
               "+2 Health",
               "+20,000 Coins",
               "+10 SkyBlock XP"
@@ -2632,7 +2632,7 @@
             "level": 14,
             "totalExpRequired": 47425.0,
             "unlocks": [
-              "Farmhand XIV   Grants +52➜56  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 14   Grants +52➜56  Farming Fortune, which increases your chance for multiple crops.",
               "+2 Health",
               "+25,000 Coins",
               "+10 SkyBlock XP"
@@ -2642,7 +2642,7 @@
             "level": 15,
             "totalExpRequired": 67425.0,
             "unlocks": [
-              "Farmhand XV   Grants +56➜60  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 15   Grants +56➜60  Farming Fortune, which increases your chance for multiple crops.",
               "+3 Health",
               "+30,000 Coins",
               "+10 SkyBlock XP"
@@ -2652,7 +2652,7 @@
             "level": 16,
             "totalExpRequired": 97425.0,
             "unlocks": [
-              "Farmhand XVI   Grants +60➜64  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 16   Grants +60➜64  Farming Fortune, which increases your chance for multiple crops.",
               "+3 Health",
               "+40,000 Coins",
               "+10 SkyBlock XP"
@@ -2662,7 +2662,7 @@
             "level": 17,
             "totalExpRequired": 147425.0,
             "unlocks": [
-              "Farmhand XVII   Grants +64➜68  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 17   Grants +64➜68  Farming Fortune, which increases your chance for multiple crops.",
               "+3 Health",
               "+50,000 Coins",
               "+10 SkyBlock XP"
@@ -2672,7 +2672,7 @@
             "level": 18,
             "totalExpRequired": 222425.0,
             "unlocks": [
-              "Farmhand XVIII   Grants +68➜72  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 18   Grants +68➜72  Farming Fortune, which increases your chance for multiple crops.",
               "+3 Health",
               "+65,000 Coins",
               "+10 SkyBlock XP"
@@ -2682,7 +2682,7 @@
             "level": 19,
             "totalExpRequired": 322425.0,
             "unlocks": [
-              "Farmhand XIX   Grants +72➜76  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 19   Grants +72➜76  Farming Fortune, which increases your chance for multiple crops.",
               "+3 Health",
               "+80,000 Coins",
               "+10 SkyBlock XP"
@@ -2692,7 +2692,7 @@
             "level": 20,
             "totalExpRequired": 522425.0,
             "unlocks": [
-              "Farmhand XX   Grants +76➜80  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 20   Grants +76➜80  Farming Fortune, which increases your chance for multiple crops.",
               "+4 Health",
               "+100,000 Coins",
               "+10 SkyBlock XP"
@@ -2702,7 +2702,7 @@
             "level": 21,
             "totalExpRequired": 822425.0,
             "unlocks": [
-              "Farmhand XXI   Grants +80➜84  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 21   Grants +80➜84  Farming Fortune, which increases your chance for multiple crops.",
               "+4 Health",
               "+125,000 Coins",
               "+10 SkyBlock XP"
@@ -2712,7 +2712,7 @@
             "level": 22,
             "totalExpRequired": 1222425.0,
             "unlocks": [
-              "Farmhand XXII   Grants +84➜88  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 22   Grants +84➜88  Farming Fortune, which increases your chance for multiple crops.",
               "+4 Health",
               "+150,000 Coins",
               "+10 SkyBlock XP"
@@ -2722,7 +2722,7 @@
             "level": 23,
             "totalExpRequired": 1722425.0,
             "unlocks": [
-              "Farmhand XXIII   Grants +88➜92  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 23   Grants +88➜92  Farming Fortune, which increases your chance for multiple crops.",
               "+4 Health",
               "+175,000 Coins",
               "+10 SkyBlock XP"
@@ -2732,7 +2732,7 @@
             "level": 24,
             "totalExpRequired": 2322425.0,
             "unlocks": [
-              "Farmhand XXIV   Grants +92➜96  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 24   Grants +92➜96  Farming Fortune, which increases your chance for multiple crops.",
               "+4 Health",
               "+200,000 Coins",
               "+10 SkyBlock XP"
@@ -2742,7 +2742,7 @@
             "level": 25,
             "totalExpRequired": 3022425.0,
             "unlocks": [
-              "Farmhand XXV   Grants +96➜100  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 25   Grants +96➜100  Farming Fortune, which increases your chance for multiple crops.",
               "+4 Health",
               "+225,000 Coins",
               "+10 SkyBlock XP"
@@ -2752,7 +2752,7 @@
             "level": 26,
             "totalExpRequired": 3822425.0,
             "unlocks": [
-              "Farmhand XXVI   Grants +100➜104  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 26   Grants +100➜104  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+250,000 Coins",
               "+20 SkyBlock XP"
@@ -2762,7 +2762,7 @@
             "level": 27,
             "totalExpRequired": 4722425.0,
             "unlocks": [
-              "Farmhand XXVII   Grants +104➜108  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 27   Grants +104➜108  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+275,000 Coins",
               "+20 SkyBlock XP"
@@ -2772,7 +2772,7 @@
             "level": 28,
             "totalExpRequired": 5722425.0,
             "unlocks": [
-              "Farmhand XXVIII   Grants +108➜112  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 28   Grants +108➜112  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+300,000 Coins",
               "+20 SkyBlock XP"
@@ -2782,7 +2782,7 @@
             "level": 29,
             "totalExpRequired": 6822425.0,
             "unlocks": [
-              "Farmhand XXIX   Grants +112➜116  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 29   Grants +112➜116  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+325,000 Coins",
               "+20 SkyBlock XP"
@@ -2792,7 +2792,7 @@
             "level": 30,
             "totalExpRequired": 8022425.0,
             "unlocks": [
-              "Farmhand XXX   Grants +116➜120  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 30   Grants +116➜120  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+350,000 Coins",
               "+20 SkyBlock XP"
@@ -2802,7 +2802,7 @@
             "level": 31,
             "totalExpRequired": 9322425.0,
             "unlocks": [
-              "Farmhand XXXI   Grants +120➜124  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 31   Grants +120➜124  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+375,000 Coins",
               "+20 SkyBlock XP"
@@ -2812,7 +2812,7 @@
             "level": 32,
             "totalExpRequired": 10722425.0,
             "unlocks": [
-              "Farmhand XXXII   Grants +124➜128  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 32   Grants +124➜128  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+400,000 Coins",
               "+20 SkyBlock XP"
@@ -2822,7 +2822,7 @@
             "level": 33,
             "totalExpRequired": 12222425.0,
             "unlocks": [
-              "Farmhand XXXIII   Grants +128➜132  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 33   Grants +128➜132  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+425,000 Coins",
               "+20 SkyBlock XP"
@@ -2832,7 +2832,7 @@
             "level": 34,
             "totalExpRequired": 13822425.0,
             "unlocks": [
-              "Farmhand XXXIV   Grants +132➜136  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 34   Grants +132➜136  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+450,000 Coins",
               "+20 SkyBlock XP"
@@ -2842,7 +2842,7 @@
             "level": 35,
             "totalExpRequired": 15522425.0,
             "unlocks": [
-              "Farmhand XXXV   Grants +136➜140  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 35   Grants +136➜140  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+475,000 Coins",
               "+20 SkyBlock XP"
@@ -2852,7 +2852,7 @@
             "level": 36,
             "totalExpRequired": 17322425.0,
             "unlocks": [
-              "Farmhand XXXVI   Grants +140➜144  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 36   Grants +140➜144  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+500,000 Coins",
               "+20 SkyBlock XP"
@@ -2862,7 +2862,7 @@
             "level": 37,
             "totalExpRequired": 19222425.0,
             "unlocks": [
-              "Farmhand XXXVII   Grants +144➜148  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 37   Grants +144➜148  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+550,000 Coins",
               "+20 SkyBlock XP"
@@ -2872,7 +2872,7 @@
             "level": 38,
             "totalExpRequired": 21222425.0,
             "unlocks": [
-              "Farmhand XXXVIII   Grants +148➜152  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 38   Grants +148➜152  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+600,000 Coins",
               "+20 SkyBlock XP"
@@ -2882,7 +2882,7 @@
             "level": 39,
             "totalExpRequired": 23322425.0,
             "unlocks": [
-              "Farmhand XXXIX   Grants +152➜156  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 39   Grants +152➜156  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+650,000 Coins",
               "+20 SkyBlock XP"
@@ -2892,7 +2892,7 @@
             "level": 40,
             "totalExpRequired": 25522425.0,
             "unlocks": [
-              "Farmhand XL   Grants +156➜160  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 40   Grants +156➜160  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+700,000 Coins",
               "+20 SkyBlock XP"
@@ -2902,7 +2902,7 @@
             "level": 41,
             "totalExpRequired": 27822425.0,
             "unlocks": [
-              "Farmhand XLI   Grants +160➜164  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 41   Grants +160➜164  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+750,000 Coins",
               "+20 SkyBlock XP"
@@ -2912,7 +2912,7 @@
             "level": 42,
             "totalExpRequired": 30222425.0,
             "unlocks": [
-              "Farmhand XLII   Grants +164➜168  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 42   Grants +164➜168  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+800,000 Coins",
               "+20 SkyBlock XP"
@@ -2922,7 +2922,7 @@
             "level": 43,
             "totalExpRequired": 32722425.0,
             "unlocks": [
-              "Farmhand XLIII   Grants +168➜172  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 43   Grants +168➜172  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+850,000 Coins",
               "+20 SkyBlock XP"
@@ -2932,7 +2932,7 @@
             "level": 44,
             "totalExpRequired": 35322425.0,
             "unlocks": [
-              "Farmhand XLIV   Grants +172➜176  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 44   Grants +172➜176  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+900,000 Coins",
               "+20 SkyBlock XP"
@@ -2942,7 +2942,7 @@
             "level": 45,
             "totalExpRequired": 38072425.0,
             "unlocks": [
-              "Farmhand XLV   Grants +176➜180  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 45   Grants +176➜180  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -2952,7 +2952,7 @@
             "level": 46,
             "totalExpRequired": 40972425.0,
             "unlocks": [
-              "Farmhand XLVI   Grants +180➜184  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 46   Grants +180➜184  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -2962,7 +2962,7 @@
             "level": 47,
             "totalExpRequired": 44072425.0,
             "unlocks": [
-              "Farmhand XLVII   Grants +184➜188  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 47   Grants +184➜188  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -2972,7 +2972,7 @@
             "level": 48,
             "totalExpRequired": 47472425.0,
             "unlocks": [
-              "Farmhand XLVIII   Grants +188➜192  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 48   Grants +188➜192  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -2982,7 +2982,7 @@
             "level": 49,
             "totalExpRequired": 51172425.0,
             "unlocks": [
-              "Farmhand XLIX   Grants +192➜196  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 49   Grants +192➜196  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -2992,7 +2992,7 @@
             "level": 50,
             "totalExpRequired": 55172425.0,
             "unlocks": [
-              "Farmhand L   Grants +196➜200  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 50   Grants +196➜200  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -3002,7 +3002,7 @@
             "level": 51,
             "totalExpRequired": 59472425.0,
             "unlocks": [
-              "Farmhand LI   Grants +200➜204  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 51   Grants +200➜204  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -3012,7 +3012,7 @@
             "level": 52,
             "totalExpRequired": 64072425.0,
             "unlocks": [
-              "Farmhand LII   Grants +204➜208  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 52   Grants +204➜208  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -3022,7 +3022,7 @@
             "level": 53,
             "totalExpRequired": 68972425.0,
             "unlocks": [
-              "Farmhand LIII   Grants +208➜212  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 53   Grants +208➜212  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -3032,7 +3032,7 @@
             "level": 54,
             "totalExpRequired": 74172425.0,
             "unlocks": [
-              "Farmhand LIV   Grants +212➜216  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 54   Grants +212➜216  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -3042,7 +3042,7 @@
             "level": 55,
             "totalExpRequired": 79672425.0,
             "unlocks": [
-              "Farmhand LV   Grants +216➜220  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 55   Grants +216➜220  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -3052,7 +3052,7 @@
             "level": 56,
             "totalExpRequired": 85472425.0,
             "unlocks": [
-              "Farmhand LVI   Grants +220➜224  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 56   Grants +220➜224  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -3062,7 +3062,7 @@
             "level": 57,
             "totalExpRequired": 91572425.0,
             "unlocks": [
-              "Farmhand LVII   Grants +224➜228  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 57   Grants +224➜228  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -3072,7 +3072,7 @@
             "level": 58,
             "totalExpRequired": 97972425.0,
             "unlocks": [
-              "Farmhand LVIII   Grants +228➜232  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 58   Grants +228➜232  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -3082,7 +3082,7 @@
             "level": 59,
             "totalExpRequired": 104672425.0,
             "unlocks": [
-              "Farmhand LIX   Grants +232➜236  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 59   Grants +232➜236  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -3092,7 +3092,7 @@
             "level": 60,
             "totalExpRequired": 111672425.0,
             "unlocks": [
-              "Farmhand LX   Grants +236➜240  Farming Fortune, which increases your chance for multiple crops.",
+              "Farmhand 60   Grants +236➜240  Farming Fortune, which increases your chance for multiple crops.",
               "+5 Health",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -3113,8 +3113,8 @@
               "Squid Sea Creature",
               "Frozen Steve Sea Creature",
               "Frosty Sea Creature",
-              "Fast Fisher I   Grants +1  Fishing Speed.",
-              "Trawler I   Deal 4% more damage to Sea Creatures.",
+              "Fast Fisher 1   Grants +1  Fishing Speed.",
+              "Trawler 1   Deal 4% more damage to Sea Creatures.",
               "+2 Health",
               "+100 Coins",
               "+5 SkyBlock XP"
@@ -3124,8 +3124,8 @@
             "level": 2,
             "totalExpRequired": 175.0,
             "unlocks": [
-              "Fast Fisher II   Grants +1➜2  Fishing Speed.",
-              "Trawler II   Deal 4➜8% more damage to Sea Creatures.",
+              "Fast Fisher 2   Grants +1➜2  Fishing Speed.",
+              "Trawler 2   Deal 4➜8% more damage to Sea Creatures.",
               "+2 Health",
               "+250 Coins",
               "+5 SkyBlock XP"
@@ -3135,8 +3135,8 @@
             "level": 3,
             "totalExpRequired": 375.0,
             "unlocks": [
-              "Fast Fisher III   Grants +2➜3  Fishing Speed.",
-              "Trawler III   Deal 8➜12% more damage to Sea Creatures.",
+              "Fast Fisher 3   Grants +2➜3  Fishing Speed.",
+              "Trawler 3   Deal 8➜12% more damage to Sea Creatures.",
               "+2 Health",
               "+500 Coins",
               "+5 SkyBlock XP"
@@ -3146,8 +3146,8 @@
             "level": 4,
             "totalExpRequired": 675.0,
             "unlocks": [
-              "Fast Fisher IV   Grants +3➜4  Fishing Speed.",
-              "Trawler IV   Deal 12➜16% more damage to Sea Creatures.",
+              "Fast Fisher 4   Grants +3➜4  Fishing Speed.",
+              "Trawler 4   Deal 12➜16% more damage to Sea Creatures.",
               "+2 Health",
               "+750 Coins",
               "+5 SkyBlock XP"
@@ -3161,8 +3161,8 @@
               "Frog Man Sea Creature",
               "Bogged Sea Creature",
               "Nurse Shark Sea Creature",
-              "Fast Fisher V   Grants +4➜5  Fishing Speed.",
-              "Trawler V   Deal 16➜20% more damage to Sea Creatures.",
+              "Fast Fisher 5   Grants +4➜5  Fishing Speed.",
+              "Trawler 5   Deal 16➜20% more damage to Sea Creatures.",
               "+2 Health",
               "+1,000 Coins",
               "+5 SkyBlock XP"
@@ -3177,8 +3177,8 @@
               "Mithril Grubber Sea Creature",
               "Bloated Mithril Grubber Sea Creature",
               "Large Mithril Grubber Sea Creature",
-              "Fast Fisher VI   Grants +5➜6  Fishing Speed.",
-              "Trawler VI   Deal 20➜24% more damage to Sea Creatures.",
+              "Fast Fisher 6   Grants +5➜6  Fishing Speed.",
+              "Trawler 6   Deal 20➜24% more damage to Sea Creatures.",
               "+2 Health",
               "+2,000 Coins",
               "+5 SkyBlock XP"
@@ -3191,8 +3191,8 @@
               "Wetwing Sea Creature",
               "Inkling Sea Creature",
               "Sea Witch Sea Creature",
-              "Fast Fisher VII   Grants +6➜7  Fishing Speed.",
-              "Trawler VII   Deal 24➜28% more damage to Sea Creatures.",
+              "Fast Fisher 7   Grants +6➜7  Fishing Speed.",
+              "Trawler 7   Deal 24➜28% more damage to Sea Creatures.",
               "+2 Health",
               "+3,000 Coins",
               "+5 SkyBlock XP"
@@ -3202,8 +3202,8 @@
             "level": 8,
             "totalExpRequired": 4425.0,
             "unlocks": [
-              "Fast Fisher VIII   Grants +7➜8  Fishing Speed.",
-              "Trawler VIII   Deal 28➜32% more damage to Sea Creatures.",
+              "Fast Fisher 8   Grants +7➜8  Fishing Speed.",
+              "Trawler 8   Deal 28➜32% more damage to Sea Creatures.",
               "+2 Health",
               "+4,000 Coins",
               "+5 SkyBlock XP"
@@ -3215,8 +3215,8 @@
             "unlocks": [
               "Scarecrow Sea Creature",
               "Tadgang Sea Creature",
-              "Fast Fisher IX   Grants +8➜9  Fishing Speed.",
-              "Trawler IX   Deal 32➜36% more damage to Sea Creatures.",
+              "Fast Fisher 9   Grants +8➜9  Fishing Speed.",
+              "Trawler 9   Deal 32➜36% more damage to Sea Creatures.",
               "+2 Health",
               "+5,000 Coins",
               "+5 SkyBlock XP"
@@ -3231,8 +3231,8 @@
               "Blue Shark Sea Creature",
               "Snapping Turtle Sea Creature",
               "Oasis Rabbit Sea Creature",
-              "Fast Fisher X   Grants +9➜10  Fishing Speed.",
-              "Trawler X   Deal 36➜40% more damage to Sea Creatures.",
+              "Fast Fisher 10   Grants +9➜10  Fishing Speed.",
+              "Trawler 10   Deal 36➜40% more damage to Sea Creatures.",
               "+2 Health",
               "+7,500 Coins",
               "+5 SkyBlock XP"
@@ -3243,8 +3243,8 @@
             "totalExpRequired": 14925.0,
             "unlocks": [
               "Rider of the Deep Sea Creature",
-              "Fast Fisher XI   Grants +10➜11  Fishing Speed.",
-              "Trawler XI   Deal 40➜44% more damage to Sea Creatures.",
+              "Fast Fisher 11   Grants +10➜11  Fishing Speed.",
+              "Trawler 11   Deal 40➜44% more damage to Sea Creatures.",
               "+2 Health",
               "+10,000 Coins",
               "+10 SkyBlock XP"
@@ -3255,8 +3255,8 @@
             "totalExpRequired": 22425.0,
             "unlocks": [
               "Ent Sea Creature",
-              "Fast Fisher XII   Grants +11➜12  Fishing Speed.",
-              "Trawler XII   Deal 44➜48% more damage to Sea Creatures.",
+              "Fast Fisher 12   Grants +11➜12  Fishing Speed.",
+              "Trawler 12   Deal 44➜48% more damage to Sea Creatures.",
               "+2 Health",
               "+15,000 Coins",
               "+10 SkyBlock XP"
@@ -3268,8 +3268,8 @@
             "unlocks": [
               "Catfish Sea Creature",
               "Grinch Sea Creature",
-              "Fast Fisher XIII   Grants +12➜13  Fishing Speed.",
-              "Trawler XIII   Deal 48➜52% more damage to Sea Creatures.",
+              "Fast Fisher 13   Grants +12➜13  Fishing Speed.",
+              "Trawler 13   Deal 48➜52% more damage to Sea Creatures.",
               "+2 Health",
               "+20,000 Coins",
               "+10 SkyBlock XP"
@@ -3282,8 +3282,8 @@
               "Fried Chicken Sea Creature",
               "Carrot King Sea Creature",
               "Nightmare Sea Creature",
-              "Fast Fisher XIV   Grants +13➜14  Fishing Speed.",
-              "Trawler XIV   Deal 52➜56% more damage to Sea Creatures.",
+              "Fast Fisher 14   Grants +13➜14  Fishing Speed.",
+              "Trawler 14   Deal 52➜56% more damage to Sea Creatures.",
               "+2 Health",
               "+25,000 Coins",
               "+10 SkyBlock XP"
@@ -3296,8 +3296,8 @@
               "Torrhus Canyon Sea Creatures",
               "Agarimoo Sea Creature",
               "Water Worm Sea Creature",
-              "Fast Fisher XV   Grants +14➜15  Fishing Speed.",
-              "Trawler XV   Deal 56➜60% more damage to Sea Creatures.",
+              "Fast Fisher 15   Grants +14➜15  Fishing Speed.",
+              "Trawler 15   Deal 56➜60% more damage to Sea Creatures.",
               "+3 Health",
               "+30,000 Coins",
               "+10 SkyBlock XP"
@@ -3307,8 +3307,8 @@
             "level": 16,
             "totalExpRequired": 97425.0,
             "unlocks": [
-              "Fast Fisher XVI   Grants +15➜16  Fishing Speed.",
-              "Trawler XVI   Deal 60➜64% more damage to Sea Creatures.",
+              "Fast Fisher 16   Grants +15➜16  Fishing Speed.",
+              "Trawler 16   Deal 60➜64% more damage to Sea Creatures.",
               "+3 Health",
               "+40,000 Coins",
               "+10 SkyBlock XP"
@@ -3322,8 +3322,8 @@
               "Stridersurfer Sea Creature",
               "Poisoned Water Worm Sea Creature",
               "Volcanic Snail Sea Creature",
-              "Fast Fisher XVII   Grants +16➜17  Fishing Speed.",
-              "Trawler XVII   Deal 64➜68% more damage to Sea Creatures.",
+              "Fast Fisher 17   Grants +16➜17  Fishing Speed.",
+              "Trawler 17   Deal 64➜68% more damage to Sea Creatures.",
               "+3 Health",
               "+50,000 Coins",
               "+10 SkyBlock XP"
@@ -3335,8 +3335,8 @@
             "unlocks": [
               "Tiger Shark Sea Creature",
               "Nutcracker Sea Creature",
-              "Fast Fisher XVIII   Grants +17➜18  Fishing Speed.",
-              "Trawler XVIII   Deal 68➜72% more damage to Sea Creatures.",
+              "Fast Fisher 18   Grants +17➜18  Fishing Speed.",
+              "Trawler 18   Deal 68➜72% more damage to Sea Creatures.",
               "+3 Health",
               "+65,000 Coins",
               "+10 SkyBlock XP"
@@ -3348,8 +3348,8 @@
             "unlocks": [
               "Manta Ray Sea Creature",
               "Flaming Worm Sea Creature",
-              "Fast Fisher XIX   Grants +18➜19  Fishing Speed.",
-              "Trawler XIX   Deal 72➜76% more damage to Sea Creatures.",
+              "Fast Fisher 19   Grants +18➜19  Fishing Speed.",
+              "Trawler 19   Deal 72➜76% more damage to Sea Creatures.",
               "+3 Health",
               "+80,000 Coins",
               "+10 SkyBlock XP"
@@ -3361,8 +3361,8 @@
             "unlocks": [
               "Lava Blaze Sea Creature",
               "The Loch Emperor Sea Creature",
-              "Fast Fisher XX   Grants +19➜20  Fishing Speed.",
-              "Trawler XX   Deal 76➜80% more damage to Sea Creatures.",
+              "Fast Fisher 20   Grants +19➜20  Fishing Speed.",
+              "Trawler 20   Deal 76➜80% more damage to Sea Creatures.",
               "+4 Health",
               "+100,000 Coins",
               "+10 SkyBlock XP"
@@ -3373,8 +3373,8 @@
             "totalExpRequired": 822425.0,
             "unlocks": [
               "Phantom Fisher Sea Creature",
-              "Fast Fisher XXI   Grants +20➜21  Fishing Speed.",
-              "Trawler XXI   Deal 80➜84% more damage to Sea Creatures.",
+              "Fast Fisher 21   Grants +20➜21  Fishing Speed.",
+              "Trawler 21   Deal 80➜84% more damage to Sea Creatures.",
               "+4 Health",
               "+125,000 Coins",
               "+10 SkyBlock XP"
@@ -3384,10 +3384,10 @@
             "level": 22,
             "totalExpRequired": 1222425.0,
             "unlocks": [
-              "Lava Pigman Sea Creature",
-              "Fireproof Witch Sea Creature",
-              "Fast Fisher XXII   Grants +21➜22  Fishing Speed.",
-              "Trawler XXII   Deal 84➜88% more damage to Sea Creatures.",
+              "??? Sea Creature",
+              "??? Sea Creature",
+              "Fast Fisher 22   Grants +21➜22  Fishing Speed.",
+              "Trawler 22   Deal 84➜88% more damage to Sea Creatures.",
               "+4 Health",
               "+150,000 Coins",
               "+10 SkyBlock XP"
@@ -3397,8 +3397,8 @@
             "level": 23,
             "totalExpRequired": 1722425.0,
             "unlocks": [
-              "Fast Fisher XXIII   Grants +22➜23  Fishing Speed.",
-              "Trawler XXIII   Deal 88➜92% more damage to Sea Creatures.",
+              "Fast Fisher 23   Grants +22➜23  Fishing Speed.",
+              "Trawler 23   Deal 88➜92% more damage to Sea Creatures.",
               "+4 Health",
               "+175,000 Coins",
               "+10 SkyBlock XP"
@@ -3408,10 +3408,10 @@
             "level": 24,
             "totalExpRequired": 2322425.0,
             "unlocks": [
-              "Abyssal Miner Sea Creature",
-              "Great White Shark Sea Creature",
-              "Fast Fisher XXIV   Grants +23➜24  Fishing Speed.",
-              "Trawler XXIV   Deal 92➜96% more damage to Sea Creatures.",
+              "??? Sea Creature",
+              "??? Sea Creature",
+              "Fast Fisher 24   Grants +23➜24  Fishing Speed.",
+              "Trawler 24   Deal 92➜96% more damage to Sea Creatures.",
               "+4 Health",
               "+200,000 Coins",
               "+10 SkyBlock XP"
@@ -3421,10 +3421,10 @@
             "level": 25,
             "totalExpRequired": 3022425.0,
             "unlocks": [
-              "Yeti Sea Creature",
-              "Nessie Sea Creature",
-              "Fast Fisher XXV   Grants +24➜25  Fishing Speed.",
-              "Trawler XXV   Deal 96➜100% more damage to Sea Creatures.",
+              "??? Sea Creature",
+              "??? Sea Creature",
+              "Fast Fisher 25   Grants +24➜25  Fishing Speed.",
+              "Trawler 25   Deal 96➜100% more damage to Sea Creatures.",
               "+4 Health",
               "+225,000 Coins",
               "+10 SkyBlock XP"
@@ -3434,9 +3434,9 @@
             "level": 26,
             "totalExpRequired": 3822425.0,
             "unlocks": [
-              "Grim Reaper Sea Creature",
-              "Fast Fisher XXVI   Grants +25➜26  Fishing Speed.",
-              "Trawler XXVI   Deal 100➜104% more damage to Sea Creatures.",
+              "??? Sea Creature",
+              "Fast Fisher 26   Grants +25➜26  Fishing Speed.",
+              "Trawler 26   Deal 100➜104% more damage to Sea Creatures.",
               "+5 Health",
               "+250,000 Coins",
               "+20 SkyBlock XP"
@@ -3446,9 +3446,9 @@
             "level": 27,
             "totalExpRequired": 4722425.0,
             "unlocks": [
-              "Magma Slug Sea Creature",
-              "Fast Fisher XXVII   Grants +26➜27  Fishing Speed.",
-              "Trawler XXVII   Deal 104➜108% more damage to Sea Creatures.",
+              "??? Sea Creature",
+              "Fast Fisher 27   Grants +26➜27  Fishing Speed.",
+              "Trawler 27   Deal 104➜108% more damage to Sea Creatures.",
               "+5 Health",
               "+275,000 Coins",
               "+20 SkyBlock XP"
@@ -3458,9 +3458,9 @@
             "level": 28,
             "totalExpRequired": 5722425.0,
             "unlocks": [
-              "Moogma Sea Creature",
-              "Fast Fisher XXVIII   Grants +27➜28  Fishing Speed.",
-              "Trawler XXVIII   Deal 108➜112% more damage to Sea Creatures.",
+              "??? Sea Creature",
+              "Fast Fisher 28   Grants +27➜28  Fishing Speed.",
+              "Trawler 28   Deal 108➜112% more damage to Sea Creatures.",
               "+5 Health",
               "+300,000 Coins",
               "+20 SkyBlock XP"
@@ -3470,8 +3470,8 @@
             "level": 29,
             "totalExpRequired": 6822425.0,
             "unlocks": [
-              "Fast Fisher XXIX   Grants +28➜29  Fishing Speed.",
-              "Trawler XXIX   Deal 112➜116% more damage to Sea Creatures.",
+              "Fast Fisher 29   Grants +28➜29  Fishing Speed.",
+              "Trawler 29   Deal 112➜116% more damage to Sea Creatures.",
               "+5 Health",
               "+325,000 Coins",
               "+20 SkyBlock XP"
@@ -3481,9 +3481,9 @@
             "level": 30,
             "totalExpRequired": 8022425.0,
             "unlocks": [
-              "Lava Leech Sea Creature",
-              "Fast Fisher XXX   Grants +29➜30  Fishing Speed.",
-              "Trawler XXX   Deal 116➜120% more damage to Sea Creatures.",
+              "??? Sea Creature",
+              "Fast Fisher 30   Grants +29➜30  Fishing Speed.",
+              "Trawler 30   Deal 116➜120% more damage to Sea Creatures.",
               "+5 Health",
               "+350,000 Coins",
               "+20 SkyBlock XP"
@@ -3493,10 +3493,10 @@
             "level": 31,
             "totalExpRequired": 9322425.0,
             "unlocks": [
-              "Magma Pillar Sea Creature",
-              "Pyroclastic Worm Sea Creature",
-              "Fast Fisher XXXI   Grants +30➜31  Fishing Speed.",
-              "Trawler XXXI   Deal 120➜124% more damage to Sea Creatures.",
+              "??? Sea Creature",
+              "??? Sea Creature",
+              "Fast Fisher 31   Grants +30➜31  Fishing Speed.",
+              "Trawler 31   Deal 120➜124% more damage to Sea Creatures.",
               "+5 Health",
               "+375,000 Coins",
               "+20 SkyBlock XP"
@@ -3506,8 +3506,8 @@
             "level": 32,
             "totalExpRequired": 10722425.0,
             "unlocks": [
-              "Fast Fisher XXXII   Grants +31➜32  Fishing Speed.",
-              "Trawler XXXII   Deal 124➜128% more damage to Sea Creatures.",
+              "Fast Fisher 32   Grants +31➜32  Fishing Speed.",
+              "Trawler 32   Deal 124➜128% more damage to Sea Creatures.",
               "+5 Health",
               "+400,000 Coins",
               "+20 SkyBlock XP"
@@ -3517,9 +3517,9 @@
             "level": 33,
             "totalExpRequired": 12222425.0,
             "unlocks": [
-              "Lava Flame Sea Creature",
-              "Fast Fisher XXXIII   Grants +32➜33  Fishing Speed.",
-              "Trawler XXXIII   Deal 128➜132% more damage to Sea Creatures.",
+              "??? Sea Creature",
+              "Fast Fisher 33   Grants +32➜33  Fishing Speed.",
+              "Trawler 33   Deal 128➜132% more damage to Sea Creatures.",
               "+5 Health",
               "+425,000 Coins",
               "+20 SkyBlock XP"
@@ -3529,9 +3529,9 @@
             "level": 34,
             "totalExpRequired": 13822425.0,
             "unlocks": [
-              "Fire Eel Sea Creature",
-              "Fast Fisher XXXIV   Grants +33➜34  Fishing Speed.",
-              "Trawler XXXIV   Deal 132➜136% more damage to Sea Creatures.",
+              "??? Sea Creature",
+              "Fast Fisher 34   Grants +33➜34  Fishing Speed.",
+              "Trawler 34   Deal 132➜136% more damage to Sea Creatures.",
               "+5 Health",
               "+450,000 Coins",
               "+20 SkyBlock XP"
@@ -3541,11 +3541,11 @@
             "level": 35,
             "totalExpRequired": 15522425.0,
             "unlocks": [
-              "Reindrake Sea Creature",
-              "Blue Ringed Octopus Sea Creature",
-              "Taurus Sea Creature",
-              "Fast Fisher XXXV   Grants +34➜35  Fishing Speed.",
-              "Trawler XXXV   Deal 136➜140% more damage to Sea Creatures.",
+              "??? Sea Creature",
+              "??? Sea Creature",
+              "??? Sea Creature",
+              "Fast Fisher 35   Grants +34➜35  Fishing Speed.",
+              "Trawler 35   Deal 136➜140% more damage to Sea Creatures.",
               "+5 Health",
               "+475,000 Coins",
               "+20 SkyBlock XP"
@@ -3555,10 +3555,10 @@
             "level": 36,
             "totalExpRequired": 17322425.0,
             "unlocks": [
-              "Plhlegblast Sea Creature",
-              "Thunder Sea Creature",
-              "Fast Fisher XXXVI   Grants +35➜36  Fishing Speed.",
-              "Trawler XXXVI   Deal 140➜144% more damage to Sea Creatures.",
+              "??? Sea Creature",
+              "??? Sea Creature",
+              "Fast Fisher 36   Grants +35➜36  Fishing Speed.",
+              "Trawler 36   Deal 140➜144% more damage to Sea Creatures.",
               "+5 Health",
               "+500,000 Coins",
               "+20 SkyBlock XP"
@@ -3568,9 +3568,9 @@
             "level": 37,
             "totalExpRequired": 19222425.0,
             "unlocks": [
-              "Fiery Scuttler Sea Creature",
-              "Fast Fisher XXXVII   Grants +36➜37  Fishing Speed.",
-              "Trawler XXXVII   Deal 144➜148% more damage to Sea Creatures.",
+              "??? Sea Creature",
+              "Fast Fisher 37   Grants +36➜37  Fishing Speed.",
+              "Trawler 37   Deal 144➜148% more damage to Sea Creatures.",
               "+5 Health",
               "+550,000 Coins",
               "+20 SkyBlock XP"
@@ -3580,8 +3580,8 @@
             "level": 38,
             "totalExpRequired": 21222425.0,
             "unlocks": [
-              "Fast Fisher XXXVIII   Grants +37➜38  Fishing Speed.",
-              "Trawler XXXVIII   Deal 148➜152% more damage to Sea Creatures.",
+              "Fast Fisher 38   Grants +37➜38  Fishing Speed.",
+              "Trawler 38   Deal 148➜152% more damage to Sea Creatures.",
               "+5 Health",
               "+600,000 Coins",
               "+20 SkyBlock XP"
@@ -3591,8 +3591,8 @@
             "level": 39,
             "totalExpRequired": 23322425.0,
             "unlocks": [
-              "Fast Fisher XXXIX   Grants +38➜39  Fishing Speed.",
-              "Trawler XXXIX   Deal 152➜156% more damage to Sea Creatures.",
+              "Fast Fisher 39   Grants +38➜39  Fishing Speed.",
+              "Trawler 39   Deal 152➜156% more damage to Sea Creatures.",
               "+5 Health",
               "+650,000 Coins",
               "+20 SkyBlock XP"
@@ -3602,9 +3602,9 @@
             "level": 40,
             "totalExpRequired": 25522425.0,
             "unlocks": [
-              "Wiki Tiki Sea Creature",
-              "Fast Fisher XL   Grants +39➜40  Fishing Speed.",
-              "Trawler XL   Deal 156➜160% more damage to Sea Creatures.",
+              "??? Sea Creature",
+              "Fast Fisher 40   Grants +39➜40  Fishing Speed.",
+              "Trawler 40   Deal 156➜160% more damage to Sea Creatures.",
               "+5 Health",
               "+700,000 Coins",
               "+20 SkyBlock XP"
@@ -3614,8 +3614,8 @@
             "level": 41,
             "totalExpRequired": 27822425.0,
             "unlocks": [
-              "Fast Fisher XLI   Grants +40➜41  Fishing Speed.",
-              "Trawler XLI   Deal 160➜164% more damage to Sea Creatures.",
+              "Fast Fisher 41   Grants +40➜41  Fishing Speed.",
+              "Trawler 41   Deal 160➜164% more damage to Sea Creatures.",
               "+5 Health",
               "+750,000 Coins",
               "+20 SkyBlock XP"
@@ -3625,8 +3625,8 @@
             "level": 42,
             "totalExpRequired": 30222425.0,
             "unlocks": [
-              "Fast Fisher XLII   Grants +41➜42  Fishing Speed.",
-              "Trawler XLII   Deal 164➜168% more damage to Sea Creatures.",
+              "Fast Fisher 42   Grants +41➜42  Fishing Speed.",
+              "Trawler 42   Deal 164➜168% more damage to Sea Creatures.",
               "+5 Health",
               "+800,000 Coins",
               "+20 SkyBlock XP"
@@ -3636,8 +3636,8 @@
             "level": 43,
             "totalExpRequired": 32722425.0,
             "unlocks": [
-              "Fast Fisher XLIII   Grants +42➜43  Fishing Speed.",
-              "Trawler XLIII   Deal 168➜172% more damage to Sea Creatures.",
+              "Fast Fisher 43   Grants +42➜43  Fishing Speed.",
+              "Trawler 43   Deal 168➜172% more damage to Sea Creatures.",
               "+5 Health",
               "+850,000 Coins",
               "+20 SkyBlock XP"
@@ -3647,8 +3647,8 @@
             "level": 44,
             "totalExpRequired": 35322425.0,
             "unlocks": [
-              "Fast Fisher XLIV   Grants +43➜44  Fishing Speed.",
-              "Trawler XLIV   Deal 172➜176% more damage to Sea Creatures.",
+              "Fast Fisher 44   Grants +43➜44  Fishing Speed.",
+              "Trawler 44   Deal 172➜176% more damage to Sea Creatures.",
               "+5 Health",
               "+900,000 Coins",
               "+20 SkyBlock XP"
@@ -3658,9 +3658,9 @@
             "level": 45,
             "totalExpRequired": 38072425.0,
             "unlocks": [
-              "Lord Jawbus Sea Creature",
-              "Fast Fisher XLV   Grants +44➜45  Fishing Speed.",
-              "Trawler XLV   Deal 176➜180% more damage to Sea Creatures.",
+              "??? Sea Creature",
+              "Fast Fisher 45   Grants +44➜45  Fishing Speed.",
+              "Trawler 45   Deal 176➜180% more damage to Sea Creatures.",
               "+5 Health",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -3670,8 +3670,8 @@
             "level": 46,
             "totalExpRequired": 40972425.0,
             "unlocks": [
-              "Fast Fisher XLVI   Grants +45➜46  Fishing Speed.",
-              "Trawler XLVI   Deal 180➜184% more damage to Sea Creatures.",
+              "Fast Fisher 46   Grants +45➜46  Fishing Speed.",
+              "Trawler 46   Deal 180➜184% more damage to Sea Creatures.",
               "+5 Health",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -3681,9 +3681,9 @@
             "level": 47,
             "totalExpRequired": 44072425.0,
             "unlocks": [
-              "Ragnarok Sea Creature",
-              "Fast Fisher XLVII   Grants +46➜47  Fishing Speed.",
-              "Trawler XLVII   Deal 184➜188% more damage to Sea Creatures.",
+              "??? Sea Creature",
+              "Fast Fisher 47   Grants +46➜47  Fishing Speed.",
+              "Trawler 47   Deal 184➜188% more damage to Sea Creatures.",
               "+5 Health",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -3693,8 +3693,8 @@
             "level": 48,
             "totalExpRequired": 47472425.0,
             "unlocks": [
-              "Fast Fisher XLVIII   Grants +47➜48  Fishing Speed.",
-              "Trawler XLVIII   Deal 188➜192% more damage to Sea Creatures.",
+              "Fast Fisher 48   Grants +47➜48  Fishing Speed.",
+              "Trawler 48   Deal 188➜192% more damage to Sea Creatures.",
               "+5 Health",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -3704,8 +3704,8 @@
             "level": 49,
             "totalExpRequired": 51172425.0,
             "unlocks": [
-              "Fast Fisher XLIX   Grants +48➜49  Fishing Speed.",
-              "Trawler XLIX   Deal 192➜196% more damage to Sea Creatures.",
+              "Fast Fisher 49   Grants +48➜49  Fishing Speed.",
+              "Trawler 49   Deal 192➜196% more damage to Sea Creatures.",
               "+5 Health",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -3715,8 +3715,8 @@
             "level": 50,
             "totalExpRequired": 55172425.0,
             "unlocks": [
-              "Fast Fisher L   Grants +49➜50  Fishing Speed.",
-              "Trawler L   Deal 196➜200% more damage to Sea Creatures.",
+              "Fast Fisher 50   Grants +49➜50  Fishing Speed.",
+              "Trawler 50   Deal 196➜200% more damage to Sea Creatures.",
               "+5 Health",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -3734,7 +3734,7 @@
             "totalExpRequired": 50.0,
             "unlocks": [
               "+Access to  The Park",
-              "Logger I   Grants +4  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 1   Grants +4  Foraging Fortune, which increases your chance for multiple logs.",
               "+1 Strength",
               "+100 Coins",
               "+5 SkyBlock XP"
@@ -3744,7 +3744,7 @@
             "level": 2,
             "totalExpRequired": 175.0,
             "unlocks": [
-              "Logger II   Grants +4➜8  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 2   Grants +4➜8  Foraging Fortune, which increases your chance for multiple logs.",
               "+1 Strength",
               "+250 Coins",
               "+5 SkyBlock XP"
@@ -3754,7 +3754,7 @@
             "level": 3,
             "totalExpRequired": 375.0,
             "unlocks": [
-              "Logger III   Grants +8➜12  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 3   Grants +8➜12  Foraging Fortune, which increases your chance for multiple logs.",
               "+1 Strength",
               "+500 Coins",
               "+5 SkyBlock XP"
@@ -3764,7 +3764,7 @@
             "level": 4,
             "totalExpRequired": 675.0,
             "unlocks": [
-              "Logger IV   Grants +12➜16  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 4   Grants +12➜16  Foraging Fortune, which increases your chance for multiple logs.",
               "+1 Strength",
               "+750 Coins",
               "+5 SkyBlock XP"
@@ -3774,7 +3774,7 @@
             "level": 5,
             "totalExpRequired": 1175.0,
             "unlocks": [
-              "Logger V   Grants +16➜20  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 5   Grants +16➜20  Foraging Fortune, which increases your chance for multiple logs.",
               "+1 Strength",
               "+1,000 Coins",
               "+5 SkyBlock XP"
@@ -3784,7 +3784,7 @@
             "level": 6,
             "totalExpRequired": 1925.0,
             "unlocks": [
-              "Logger VI   Grants +20➜24  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 6   Grants +20➜24  Foraging Fortune, which increases your chance for multiple logs.",
               "+1 Strength",
               "+2,000 Coins",
               "+5 SkyBlock XP"
@@ -3794,7 +3794,7 @@
             "level": 7,
             "totalExpRequired": 2925.0,
             "unlocks": [
-              "Logger VII   Grants +24➜28  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 7   Grants +24➜28  Foraging Fortune, which increases your chance for multiple logs.",
               "+1 Strength",
               "+3,000 Coins",
               "+5 SkyBlock XP"
@@ -3804,7 +3804,7 @@
             "level": 8,
             "totalExpRequired": 4425.0,
             "unlocks": [
-              "Logger VIII   Grants +28➜32  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 8   Grants +28➜32  Foraging Fortune, which increases your chance for multiple logs.",
               "+1 Strength",
               "+4,000 Coins",
               "+5 SkyBlock XP"
@@ -3814,7 +3814,7 @@
             "level": 9,
             "totalExpRequired": 6425.0,
             "unlocks": [
-              "Logger IX   Grants +32➜36  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 9   Grants +32➜36  Foraging Fortune, which increases your chance for multiple logs.",
               "+1 Strength",
               "+5,000 Coins",
               "+5 SkyBlock XP"
@@ -3824,7 +3824,7 @@
             "level": 10,
             "totalExpRequired": 9925.0,
             "unlocks": [
-              "Logger X   Grants +36➜40  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 10   Grants +36➜40  Foraging Fortune, which increases your chance for multiple logs.",
               "+1 Strength",
               "+7,500 Coins",
               "+5 SkyBlock XP"
@@ -3834,7 +3834,7 @@
             "level": 11,
             "totalExpRequired": 14925.0,
             "unlocks": [
-              "Logger XI   Grants +40➜44  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 11   Grants +40➜44  Foraging Fortune, which increases your chance for multiple logs.",
               "+1 Strength",
               "+10,000 Coins",
               "+10 SkyBlock XP"
@@ -3845,7 +3845,7 @@
             "totalExpRequired": 22425.0,
             "unlocks": [
               "+Access to  Galatea",
-              "Logger XII   Grants +44➜48  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 12   Grants +44➜48  Foraging Fortune, which increases your chance for multiple logs.",
               "+1 Strength",
               "+15,000 Coins",
               "+10 SkyBlock XP"
@@ -3855,7 +3855,7 @@
             "level": 13,
             "totalExpRequired": 32425.0,
             "unlocks": [
-              "Logger XIII   Grants +48➜52  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 13   Grants +48➜52  Foraging Fortune, which increases your chance for multiple logs.",
               "+1 Strength",
               "+20,000 Coins",
               "+10 SkyBlock XP"
@@ -3865,7 +3865,7 @@
             "level": 14,
             "totalExpRequired": 47425.0,
             "unlocks": [
-              "Logger XIV   Grants +52➜56  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 14   Grants +52➜56  Foraging Fortune, which increases your chance for multiple logs.",
               "+1 Strength",
               "+25,000 Coins",
               "+10 SkyBlock XP"
@@ -3875,7 +3875,7 @@
             "level": 15,
             "totalExpRequired": 67425.0,
             "unlocks": [
-              "Logger XV   Grants +56➜60  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 15   Grants +56➜60  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+30,000 Coins",
               "+10 SkyBlock XP"
@@ -3885,7 +3885,7 @@
             "level": 16,
             "totalExpRequired": 97425.0,
             "unlocks": [
-              "Logger XVI   Grants +60➜64  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 16   Grants +60➜64  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+40,000 Coins",
               "+10 SkyBlock XP"
@@ -3895,7 +3895,7 @@
             "level": 17,
             "totalExpRequired": 147425.0,
             "unlocks": [
-              "Logger XVII   Grants +64➜68  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 17   Grants +64➜68  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+50,000 Coins",
               "+10 SkyBlock XP"
@@ -3905,7 +3905,7 @@
             "level": 18,
             "totalExpRequired": 222425.0,
             "unlocks": [
-              "Logger XVIII   Grants +68➜72  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 18   Grants +68➜72  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+65,000 Coins",
               "+10 SkyBlock XP"
@@ -3915,7 +3915,7 @@
             "level": 19,
             "totalExpRequired": 322425.0,
             "unlocks": [
-              "Logger XIX   Grants +72➜76  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 19   Grants +72➜76  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+80,000 Coins",
               "+10 SkyBlock XP"
@@ -3925,7 +3925,7 @@
             "level": 20,
             "totalExpRequired": 522425.0,
             "unlocks": [
-              "Logger XX   Grants +76➜80  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 20   Grants +76➜80  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+100,000 Coins",
               "+10 SkyBlock XP"
@@ -3935,7 +3935,7 @@
             "level": 21,
             "totalExpRequired": 822425.0,
             "unlocks": [
-              "Logger XXI   Grants +80➜84  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 21   Grants +80➜84  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+125,000 Coins",
               "+10 SkyBlock XP"
@@ -3945,7 +3945,7 @@
             "level": 22,
             "totalExpRequired": 1222425.0,
             "unlocks": [
-              "Logger XXII   Grants +84➜88  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 22   Grants +84➜88  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+150,000 Coins",
               "+10 SkyBlock XP"
@@ -3955,7 +3955,7 @@
             "level": 23,
             "totalExpRequired": 1722425.0,
             "unlocks": [
-              "Logger XXIII   Grants +88➜92  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 23   Grants +88➜92  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+175,000 Coins",
               "+10 SkyBlock XP"
@@ -3965,7 +3965,7 @@
             "level": 24,
             "totalExpRequired": 2322425.0,
             "unlocks": [
-              "Logger XXIV   Grants +92➜96  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 24   Grants +92➜96  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+200,000 Coins",
               "+10 SkyBlock XP"
@@ -3975,7 +3975,7 @@
             "level": 25,
             "totalExpRequired": 3022425.0,
             "unlocks": [
-              "Logger XXV   Grants +96➜100  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 25   Grants +96➜100  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+225,000 Coins",
               "+10 SkyBlock XP"
@@ -3985,7 +3985,7 @@
             "level": 26,
             "totalExpRequired": 3822425.0,
             "unlocks": [
-              "Logger XXVI   Grants +100➜104  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 26   Grants +100➜104  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+250,000 Coins",
               "+20 SkyBlock XP"
@@ -3995,7 +3995,7 @@
             "level": 27,
             "totalExpRequired": 4722425.0,
             "unlocks": [
-              "Logger XXVII   Grants +104➜108  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 27   Grants +104➜108  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+275,000 Coins",
               "+20 SkyBlock XP"
@@ -4005,7 +4005,7 @@
             "level": 28,
             "totalExpRequired": 5722425.0,
             "unlocks": [
-              "Logger XXVIII   Grants +108➜112  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 28   Grants +108➜112  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+300,000 Coins",
               "+20 SkyBlock XP"
@@ -4015,7 +4015,7 @@
             "level": 29,
             "totalExpRequired": 6822425.0,
             "unlocks": [
-              "Logger XXIX   Grants +112➜116  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 29   Grants +112➜116  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+325,000 Coins",
               "+20 SkyBlock XP"
@@ -4025,7 +4025,7 @@
             "level": 30,
             "totalExpRequired": 8022425.0,
             "unlocks": [
-              "Logger XXX   Grants +116➜120  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 30   Grants +116➜120  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+350,000 Coins",
               "+20 SkyBlock XP"
@@ -4035,7 +4035,7 @@
             "level": 31,
             "totalExpRequired": 9322425.0,
             "unlocks": [
-              "Logger XXXI   Grants +120➜124  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 31   Grants +120➜124  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+375,000 Coins",
               "+20 SkyBlock XP"
@@ -4045,7 +4045,7 @@
             "level": 32,
             "totalExpRequired": 10722425.0,
             "unlocks": [
-              "Logger XXXII   Grants +124➜128  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 32   Grants +124➜128  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+400,000 Coins",
               "+20 SkyBlock XP"
@@ -4055,7 +4055,7 @@
             "level": 33,
             "totalExpRequired": 12222425.0,
             "unlocks": [
-              "Logger XXXIII   Grants +128➜132  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 33   Grants +128➜132  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+425,000 Coins",
               "+20 SkyBlock XP"
@@ -4065,7 +4065,7 @@
             "level": 34,
             "totalExpRequired": 13822425.0,
             "unlocks": [
-              "Logger XXXIV   Grants +132➜136  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 34   Grants +132➜136  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+450,000 Coins",
               "+20 SkyBlock XP"
@@ -4075,7 +4075,7 @@
             "level": 35,
             "totalExpRequired": 15522425.0,
             "unlocks": [
-              "Logger XXXV   Grants +136➜140  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 35   Grants +136➜140  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+475,000 Coins",
               "+20 SkyBlock XP"
@@ -4085,7 +4085,7 @@
             "level": 36,
             "totalExpRequired": 17322425.0,
             "unlocks": [
-              "Logger XXXVI   Grants +140➜144  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 36   Grants +140➜144  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+500,000 Coins",
               "+20 SkyBlock XP"
@@ -4095,7 +4095,7 @@
             "level": 37,
             "totalExpRequired": 19222425.0,
             "unlocks": [
-              "Logger XXXVII   Grants +144➜148  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 37   Grants +144➜148  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+550,000 Coins",
               "+20 SkyBlock XP"
@@ -4105,7 +4105,7 @@
             "level": 38,
             "totalExpRequired": 21222425.0,
             "unlocks": [
-              "Logger XXXVIII   Grants +148➜152  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 38   Grants +148➜152  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+600,000 Coins",
               "+20 SkyBlock XP"
@@ -4115,7 +4115,7 @@
             "level": 39,
             "totalExpRequired": 23322425.0,
             "unlocks": [
-              "Logger XXXIX   Grants +152➜156  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 39   Grants +152➜156  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+650,000 Coins",
               "+20 SkyBlock XP"
@@ -4125,7 +4125,7 @@
             "level": 40,
             "totalExpRequired": 25522425.0,
             "unlocks": [
-              "Logger XL   Grants +156➜160  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 40   Grants +156➜160  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+700,000 Coins",
               "+20 SkyBlock XP"
@@ -4135,7 +4135,7 @@
             "level": 41,
             "totalExpRequired": 27822425.0,
             "unlocks": [
-              "Logger XLI   Grants +160➜164  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 41   Grants +160➜164  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+750,000 Coins",
               "+20 SkyBlock XP"
@@ -4145,7 +4145,7 @@
             "level": 42,
             "totalExpRequired": 30222425.0,
             "unlocks": [
-              "Logger XLII   Grants +164➜168  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 42   Grants +164➜168  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+800,000 Coins",
               "+20 SkyBlock XP"
@@ -4155,7 +4155,7 @@
             "level": 43,
             "totalExpRequired": 32722425.0,
             "unlocks": [
-              "Logger XLIII   Grants +168➜172  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 43   Grants +168➜172  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+850,000 Coins",
               "+20 SkyBlock XP"
@@ -4165,7 +4165,7 @@
             "level": 44,
             "totalExpRequired": 35322425.0,
             "unlocks": [
-              "Logger XLIV   Grants +172➜176  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 44   Grants +172➜176  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+900,000 Coins",
               "+20 SkyBlock XP"
@@ -4175,7 +4175,7 @@
             "level": 45,
             "totalExpRequired": 38072425.0,
             "unlocks": [
-              "Logger XLV   Grants +176➜180  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 45   Grants +176➜180  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -4185,7 +4185,7 @@
             "level": 46,
             "totalExpRequired": 40972425.0,
             "unlocks": [
-              "Logger XLVI   Grants +180➜184  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 46   Grants +180➜184  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -4195,7 +4195,7 @@
             "level": 47,
             "totalExpRequired": 44072425.0,
             "unlocks": [
-              "Logger XLVII   Grants +184➜188  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 47   Grants +184➜188  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -4205,7 +4205,7 @@
             "level": 48,
             "totalExpRequired": 47472425.0,
             "unlocks": [
-              "Logger XLVIII   Grants +188➜192  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 48   Grants +188➜192  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -4215,7 +4215,7 @@
             "level": 49,
             "totalExpRequired": 51172425.0,
             "unlocks": [
-              "Logger XLIX   Grants +192➜196  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 49   Grants +192➜196  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -4225,7 +4225,7 @@
             "level": 50,
             "totalExpRequired": 55172425.0,
             "unlocks": [
-              "Logger L   Grants +196➜200  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 50   Grants +196➜200  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -4235,7 +4235,7 @@
             "level": 51,
             "totalExpRequired": 59472425.0,
             "unlocks": [
-              "Logger LI   Grants +200➜204  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 51   Grants +200➜204  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -4245,7 +4245,7 @@
             "level": 52,
             "totalExpRequired": 64072425.0,
             "unlocks": [
-              "Logger LII   Grants +204➜208  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 52   Grants +204➜208  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -4255,7 +4255,7 @@
             "level": 53,
             "totalExpRequired": 68972425.0,
             "unlocks": [
-              "Logger LIII   Grants +208➜212  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 53   Grants +208➜212  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -4265,7 +4265,7 @@
             "level": 54,
             "totalExpRequired": 74172425.0,
             "unlocks": [
-              "Logger LIV   Grants +212➜216  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 54   Grants +212➜216  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -4275,7 +4275,7 @@
             "level": 55,
             "totalExpRequired": 79672425.0,
             "unlocks": [
-              "Logger LV   Grants +216➜220  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 55   Grants +216➜220  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -4285,7 +4285,7 @@
             "level": 56,
             "totalExpRequired": 85472425.0,
             "unlocks": [
-              "Logger LVI   Grants +220➜224  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 56   Grants +220➜224  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -4295,7 +4295,7 @@
             "level": 57,
             "totalExpRequired": 91572425.0,
             "unlocks": [
-              "Logger LVII   Grants +224➜228  Foraging Fortune, which increases your chance for multiple logs.",
+              "Logger 57   Grants +224➜228  Foraging Fortune, which increases your chance for multiple logs.",
               "+2 Strength",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -4312,7 +4312,7 @@
             "level": 1,
             "totalExpRequired": 50.0,
             "unlocks": [
-              "Charming I   Grants +0.04 ❣ Charm Chance.",
+              "Charming 1   Grants +0.04 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+100 Coins",
               "+5 SkyBlock XP"
@@ -4322,7 +4322,7 @@
             "level": 2,
             "totalExpRequired": 175.0,
             "unlocks": [
-              "Charming II   Grants +0.04➜0.08 ❣ Charm Chance.",
+              "Charming 2   Grants +0.04➜0.08 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+250 Coins",
               "+5 SkyBlock XP"
@@ -4332,7 +4332,7 @@
             "level": 3,
             "totalExpRequired": 375.0,
             "unlocks": [
-              "Charming III   Grants +0.08➜0.12 ❣ Charm Chance.",
+              "Charming 3   Grants +0.08➜0.12 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+500 Coins",
               "+5 SkyBlock XP"
@@ -4342,7 +4342,7 @@
             "level": 4,
             "totalExpRequired": 675.0,
             "unlocks": [
-              "Charming IV   Grants +0.12➜0.16 ❣ Charm Chance.",
+              "Charming 4   Grants +0.12➜0.16 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+750 Coins",
               "+5 SkyBlock XP"
@@ -4352,7 +4352,7 @@
             "level": 5,
             "totalExpRequired": 1175.0,
             "unlocks": [
-              "Charming V   Grants +0.16➜0.2 ❣ Charm Chance.",
+              "Charming 5   Grants +0.16➜0.2 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+1,000 Coins",
               "+5 SkyBlock XP"
@@ -4362,7 +4362,7 @@
             "level": 6,
             "totalExpRequired": 1925.0,
             "unlocks": [
-              "Charming VI   Grants +0.2➜0.24 ❣ Charm Chance.",
+              "Charming 6   Grants +0.2➜0.24 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+2,000 Coins",
               "+5 SkyBlock XP"
@@ -4372,7 +4372,7 @@
             "level": 7,
             "totalExpRequired": 2925.0,
             "unlocks": [
-              "Charming VII   Grants +0.24➜0.28 ❣ Charm Chance.",
+              "Charming 7   Grants +0.24➜0.28 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+3,000 Coins",
               "+5 SkyBlock XP"
@@ -4382,7 +4382,7 @@
             "level": 8,
             "totalExpRequired": 4425.0,
             "unlocks": [
-              "Charming VIII   Grants +0.28➜0.32 ❣ Charm Chance.",
+              "Charming 8   Grants +0.28➜0.32 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+4,000 Coins",
               "+5 SkyBlock XP"
@@ -4392,7 +4392,7 @@
             "level": 9,
             "totalExpRequired": 6425.0,
             "unlocks": [
-              "Charming IX   Grants +0.32➜0.36 ❣ Charm Chance.",
+              "Charming 9   Grants +0.32➜0.36 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+5,000 Coins",
               "+5 SkyBlock XP"
@@ -4402,7 +4402,7 @@
             "level": 10,
             "totalExpRequired": 9925.0,
             "unlocks": [
-              "Charming X   Grants +0.36➜0.4 ❣ Charm Chance.",
+              "Charming 10   Grants +0.36➜0.4 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+7,500 Coins",
               "+5 SkyBlock XP"
@@ -4412,7 +4412,7 @@
             "level": 11,
             "totalExpRequired": 14925.0,
             "unlocks": [
-              "Charming XI   Grants +0.4➜0.44 ❣ Charm Chance.",
+              "Charming 11   Grants +0.4➜0.44 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+10,000 Coins",
               "+10 SkyBlock XP"
@@ -4422,7 +4422,7 @@
             "level": 12,
             "totalExpRequired": 22425.0,
             "unlocks": [
-              "Charming XII   Grants +0.44➜0.48 ❣ Charm Chance.",
+              "Charming 12   Grants +0.44➜0.48 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+15,000 Coins",
               "+10 SkyBlock XP"
@@ -4432,7 +4432,7 @@
             "level": 13,
             "totalExpRequired": 32425.0,
             "unlocks": [
-              "Charming XIII   Grants +0.48➜0.52 ❣ Charm Chance.",
+              "Charming 13   Grants +0.48➜0.52 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+20,000 Coins",
               "+10 SkyBlock XP"
@@ -4442,7 +4442,7 @@
             "level": 14,
             "totalExpRequired": 47425.0,
             "unlocks": [
-              "Charming XIV   Grants +0.52➜0.56 ❣ Charm Chance.",
+              "Charming 14   Grants +0.52➜0.56 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+25,000 Coins",
               "+10 SkyBlock XP"
@@ -4453,7 +4453,7 @@
             "totalExpRequired": 67425.0,
             "unlocks": [
               "+Access to  Critter Safari",
-              "Charming XV   Grants +0.56➜0.6 ❣ Charm Chance.",
+              "Charming 15   Grants +0.56➜0.6 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+30,000 Coins",
               "+10 SkyBlock XP"
@@ -4463,7 +4463,7 @@
             "level": 16,
             "totalExpRequired": 97425.0,
             "unlocks": [
-              "Charming XVI   Grants +0.6➜0.64 ❣ Charm Chance.",
+              "Charming 16   Grants +0.6➜0.64 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+40,000 Coins",
               "+10 SkyBlock XP"
@@ -4473,7 +4473,7 @@
             "level": 17,
             "totalExpRequired": 147425.0,
             "unlocks": [
-              "Charming XVII   Grants +0.64➜0.68 ❣ Charm Chance.",
+              "Charming 17   Grants +0.64➜0.68 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+50,000 Coins",
               "+10 SkyBlock XP"
@@ -4483,7 +4483,7 @@
             "level": 18,
             "totalExpRequired": 222425.0,
             "unlocks": [
-              "Charming XVIII   Grants +0.68➜0.72 ❣ Charm Chance.",
+              "Charming 18   Grants +0.68➜0.72 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+65,000 Coins",
               "+10 SkyBlock XP"
@@ -4493,7 +4493,7 @@
             "level": 19,
             "totalExpRequired": 322425.0,
             "unlocks": [
-              "Charming XIX   Grants +0.72➜0.76 ❣ Charm Chance.",
+              "Charming 19   Grants +0.72➜0.76 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+80,000 Coins",
               "+10 SkyBlock XP"
@@ -4503,7 +4503,7 @@
             "level": 20,
             "totalExpRequired": 522425.0,
             "unlocks": [
-              "Charming XX   Grants +0.76➜0.8 ❣ Charm Chance.",
+              "Charming 20   Grants +0.76➜0.8 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+100,000 Coins",
               "+10 SkyBlock XP"
@@ -4513,7 +4513,7 @@
             "level": 21,
             "totalExpRequired": 822425.0,
             "unlocks": [
-              "Charming XXI   Grants +0.8➜0.84 ❣ Charm Chance.",
+              "Charming 21   Grants +0.8➜0.84 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+125,000 Coins",
               "+10 SkyBlock XP"
@@ -4523,7 +4523,7 @@
             "level": 22,
             "totalExpRequired": 1222425.0,
             "unlocks": [
-              "Charming XXII   Grants +0.84➜0.88 ❣ Charm Chance.",
+              "Charming 22   Grants +0.84➜0.88 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+150,000 Coins",
               "+10 SkyBlock XP"
@@ -4533,7 +4533,7 @@
             "level": 23,
             "totalExpRequired": 1722425.0,
             "unlocks": [
-              "Charming XXIII   Grants +0.88➜0.92 ❣ Charm Chance.",
+              "Charming 23   Grants +0.88➜0.92 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+175,000 Coins",
               "+10 SkyBlock XP"
@@ -4543,7 +4543,7 @@
             "level": 24,
             "totalExpRequired": 2322425.0,
             "unlocks": [
-              "Charming XXIV   Grants +0.92➜0.96 ❣ Charm Chance.",
+              "Charming 24   Grants +0.92➜0.96 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+200,000 Coins",
               "+10 SkyBlock XP"
@@ -4553,7 +4553,7 @@
             "level": 25,
             "totalExpRequired": 3022425.0,
             "unlocks": [
-              "Charming XXV   Grants +0.96➜1 ❣ Charm Chance.",
+              "Charming 25   Grants +0.96➜1 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+225,000 Coins",
               "+10 SkyBlock XP"
@@ -4563,7 +4563,7 @@
             "level": 26,
             "totalExpRequired": 3822425.0,
             "unlocks": [
-              "Charming XXVI   Grants +1➜1.04 ❣ Charm Chance.",
+              "Charming 26   Grants +1➜1.04 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+250,000 Coins",
               "+20 SkyBlock XP"
@@ -4573,7 +4573,7 @@
             "level": 27,
             "totalExpRequired": 4722425.0,
             "unlocks": [
-              "Charming XXVII   Grants +1.04➜1.08 ❣ Charm Chance.",
+              "Charming 27   Grants +1.04➜1.08 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+275,000 Coins",
               "+20 SkyBlock XP"
@@ -4583,7 +4583,7 @@
             "level": 28,
             "totalExpRequired": 5722425.0,
             "unlocks": [
-              "Charming XXVIII   Grants +1.08➜1.12 ❣ Charm Chance.",
+              "Charming 28   Grants +1.08➜1.12 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+300,000 Coins",
               "+20 SkyBlock XP"
@@ -4593,7 +4593,7 @@
             "level": 29,
             "totalExpRequired": 6822425.0,
             "unlocks": [
-              "Charming XXIX   Grants +1.12➜1.16 ❣ Charm Chance.",
+              "Charming 29   Grants +1.12➜1.16 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+325,000 Coins",
               "+20 SkyBlock XP"
@@ -4603,7 +4603,7 @@
             "level": 30,
             "totalExpRequired": 8022425.0,
             "unlocks": [
-              "Charming XXX   Grants +1.16➜1.2 ❣ Charm Chance.",
+              "Charming 30   Grants +1.16➜1.2 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+350,000 Coins",
               "+20 SkyBlock XP"
@@ -4613,7 +4613,7 @@
             "level": 31,
             "totalExpRequired": 9322425.0,
             "unlocks": [
-              "Charming XXXI   Grants +1.2➜1.24 ❣ Charm Chance.",
+              "Charming 31   Grants +1.2➜1.24 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+375,000 Coins",
               "+20 SkyBlock XP"
@@ -4623,7 +4623,7 @@
             "level": 32,
             "totalExpRequired": 10722425.0,
             "unlocks": [
-              "Charming XXXII   Grants +1.24➜1.28 ❣ Charm Chance.",
+              "Charming 32   Grants +1.24➜1.28 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+400,000 Coins",
               "+20 SkyBlock XP"
@@ -4633,7 +4633,7 @@
             "level": 33,
             "totalExpRequired": 12222425.0,
             "unlocks": [
-              "Charming XXXIII   Grants +1.28➜1.32 ❣ Charm Chance.",
+              "Charming 33   Grants +1.28➜1.32 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+425,000 Coins",
               "+20 SkyBlock XP"
@@ -4643,7 +4643,7 @@
             "level": 34,
             "totalExpRequired": 13822425.0,
             "unlocks": [
-              "Charming XXXIV   Grants +1.32➜1.36 ❣ Charm Chance.",
+              "Charming 34   Grants +1.32➜1.36 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+450,000 Coins",
               "+20 SkyBlock XP"
@@ -4653,7 +4653,7 @@
             "level": 35,
             "totalExpRequired": 15522425.0,
             "unlocks": [
-              "Charming XXXV   Grants +1.36➜1.4 ❣ Charm Chance.",
+              "Charming 35   Grants +1.36➜1.4 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+475,000 Coins",
               "+20 SkyBlock XP"
@@ -4663,7 +4663,7 @@
             "level": 36,
             "totalExpRequired": 17322425.0,
             "unlocks": [
-              "Charming XXXVI   Grants +1.4➜1.44 ❣ Charm Chance.",
+              "Charming 36   Grants +1.4➜1.44 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+500,000 Coins",
               "+20 SkyBlock XP"
@@ -4673,7 +4673,7 @@
             "level": 37,
             "totalExpRequired": 19222425.0,
             "unlocks": [
-              "Charming XXXVII   Grants +1.44➜1.48 ❣ Charm Chance.",
+              "Charming 37   Grants +1.44➜1.48 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+550,000 Coins",
               "+20 SkyBlock XP"
@@ -4683,7 +4683,7 @@
             "level": 38,
             "totalExpRequired": 21222425.0,
             "unlocks": [
-              "Charming XXXVIII   Grants +1.48➜1.52 ❣ Charm Chance.",
+              "Charming 38   Grants +1.48➜1.52 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+600,000 Coins",
               "+20 SkyBlock XP"
@@ -4693,7 +4693,7 @@
             "level": 39,
             "totalExpRequired": 23322425.0,
             "unlocks": [
-              "Charming XXXIX   Grants +1.52➜1.56 ❣ Charm Chance.",
+              "Charming 39   Grants +1.52➜1.56 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+650,000 Coins",
               "+20 SkyBlock XP"
@@ -4703,7 +4703,7 @@
             "level": 40,
             "totalExpRequired": 25522425.0,
             "unlocks": [
-              "Charming XL   Grants +1.56➜1.6 ❣ Charm Chance.",
+              "Charming 40   Grants +1.56➜1.6 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+700,000 Coins",
               "+20 SkyBlock XP"
@@ -4713,7 +4713,7 @@
             "level": 41,
             "totalExpRequired": 27822425.0,
             "unlocks": [
-              "Charming XLI   Grants +1.6➜1.64 ❣ Charm Chance.",
+              "Charming 41   Grants +1.6➜1.64 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+750,000 Coins",
               "+20 SkyBlock XP"
@@ -4723,7 +4723,7 @@
             "level": 42,
             "totalExpRequired": 30222425.0,
             "unlocks": [
-              "Charming XLII   Grants +1.64➜1.68 ❣ Charm Chance.",
+              "Charming 42   Grants +1.64➜1.68 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+800,000 Coins",
               "+20 SkyBlock XP"
@@ -4733,7 +4733,7 @@
             "level": 43,
             "totalExpRequired": 32722425.0,
             "unlocks": [
-              "Charming XLIII   Grants +1.68➜1.72 ❣ Charm Chance.",
+              "Charming 43   Grants +1.68➜1.72 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+850,000 Coins",
               "+20 SkyBlock XP"
@@ -4743,7 +4743,7 @@
             "level": 44,
             "totalExpRequired": 35322425.0,
             "unlocks": [
-              "Charming XLIV   Grants +1.72➜1.76 ❣ Charm Chance.",
+              "Charming 44   Grants +1.72➜1.76 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+900,000 Coins",
               "+20 SkyBlock XP"
@@ -4753,7 +4753,7 @@
             "level": 45,
             "totalExpRequired": 38072425.0,
             "unlocks": [
-              "Charming XLV   Grants +1.76➜1.8 ❣ Charm Chance.",
+              "Charming 45   Grants +1.76➜1.8 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -4763,7 +4763,7 @@
             "level": 46,
             "totalExpRequired": 40972425.0,
             "unlocks": [
-              "Charming XLVI   Grants +1.8➜1.84 ❣ Charm Chance.",
+              "Charming 46   Grants +1.8➜1.84 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -4773,7 +4773,7 @@
             "level": 47,
             "totalExpRequired": 44072425.0,
             "unlocks": [
-              "Charming XLVII   Grants +1.84➜1.88 ❣ Charm Chance.",
+              "Charming 47   Grants +1.84➜1.88 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -4783,7 +4783,7 @@
             "level": 48,
             "totalExpRequired": 47472425.0,
             "unlocks": [
-              "Charming XLVIII   Grants +1.88➜1.92 ❣ Charm Chance.",
+              "Charming 48   Grants +1.88➜1.92 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -4793,7 +4793,7 @@
             "level": 49,
             "totalExpRequired": 51172425.0,
             "unlocks": [
-              "Charming XLIX   Grants +1.92➜1.96 ❣ Charm Chance.",
+              "Charming 49   Grants +1.92➜1.96 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -4803,7 +4803,7 @@
             "level": 50,
             "totalExpRequired": 55172425.0,
             "unlocks": [
-              "Charming L   Grants +1.96➜2 ❣ Charm Chance.",
+              "Charming 50   Grants +1.96➜2 ❣ Charm Chance.",
               "+1 Hunting Fortune",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -4821,7 +4821,7 @@
             "totalExpRequired": 50.0,
             "unlocks": [
               "+Access to  Golemforge",
-              "Spelunker I   Grants +4  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 1   Grants +4  Mining Fortune, which increases your chance for multiple ore drops.",
               "+1 Defense",
               "+100 Coins",
               "+5 SkyBlock XP"
@@ -4831,7 +4831,7 @@
             "level": 2,
             "totalExpRequired": 175.0,
             "unlocks": [
-              "Spelunker II   Grants +4➜8  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 2   Grants +4➜8  Mining Fortune, which increases your chance for multiple ore drops.",
               "+1 Defense",
               "+250 Coins",
               "+5 SkyBlock XP"
@@ -4841,7 +4841,7 @@
             "level": 3,
             "totalExpRequired": 375.0,
             "unlocks": [
-              "Spelunker III   Grants +8➜12  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 3   Grants +8➜12  Mining Fortune, which increases your chance for multiple ore drops.",
               "+1 Defense",
               "+500 Coins",
               "+5 SkyBlock XP"
@@ -4851,7 +4851,7 @@
             "level": 4,
             "totalExpRequired": 675.0,
             "unlocks": [
-              "Spelunker IV   Grants +12➜16  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 4   Grants +12➜16  Mining Fortune, which increases your chance for multiple ore drops.",
               "+1 Defense",
               "+750 Coins",
               "+5 SkyBlock XP"
@@ -4861,7 +4861,7 @@
             "level": 5,
             "totalExpRequired": 1175.0,
             "unlocks": [
-              "Spelunker V   Grants +16➜20  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 5   Grants +16➜20  Mining Fortune, which increases your chance for multiple ore drops.",
               "+1 Defense",
               "+Basic Reforging",
               "Black Diamond Reforge",
@@ -4879,7 +4879,7 @@
             "level": 6,
             "totalExpRequired": 1925.0,
             "unlocks": [
-              "Spelunker VI   Grants +20➜24  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 6   Grants +20➜24  Mining Fortune, which increases your chance for multiple ore drops.",
               "+1 Defense",
               "+2,000 Coins",
               "+5 SkyBlock XP"
@@ -4889,7 +4889,7 @@
             "level": 7,
             "totalExpRequired": 2925.0,
             "unlocks": [
-              "Spelunker VII   Grants +24➜28  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 7   Grants +24➜28  Mining Fortune, which increases your chance for multiple ore drops.",
               "+1 Defense",
               "+3,000 Coins",
               "+5 SkyBlock XP"
@@ -4899,7 +4899,7 @@
             "level": 8,
             "totalExpRequired": 4425.0,
             "unlocks": [
-              "Spelunker VIII   Grants +28➜32  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 8   Grants +28➜32  Mining Fortune, which increases your chance for multiple ore drops.",
               "+1 Defense",
               "Rare Diamond Reforge",
               "+4,000 Coins",
@@ -4910,7 +4910,7 @@
             "level": 9,
             "totalExpRequired": 6425.0,
             "unlocks": [
-              "Spelunker IX   Grants +32➜36  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 9   Grants +32➜36  Mining Fortune, which increases your chance for multiple ore drops.",
               "+1 Defense",
               "SkyMart Brochure Reforge",
               "+5,000 Coins",
@@ -4921,7 +4921,7 @@
             "level": 10,
             "totalExpRequired": 9925.0,
             "unlocks": [
-              "Spelunker X   Grants +36➜40  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 10   Grants +36➜40  Mining Fortune, which increases your chance for multiple ore drops.",
               "+1 Defense",
               "Extremely Mild Adhesive Reforge",
               "Slimerald Reforge",
@@ -4934,7 +4934,7 @@
             "level": 11,
             "totalExpRequired": 14925.0,
             "unlocks": [
-              "Spelunker XI   Grants +40➜44  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 11   Grants +40➜44  Mining Fortune, which increases your chance for multiple ore drops.",
               "+1 Defense",
               "Sunstone Reforge",
               "Moonstone Reforge",
@@ -4947,7 +4947,7 @@
             "totalExpRequired": 22425.0,
             "unlocks": [
               "+Access to  Crystal Hollows",
-              "Spelunker XII   Grants +44➜48  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 12   Grants +44➜48  Mining Fortune, which increases your chance for multiple ore drops.",
               "+1 Defense",
               "Moonglade Jewel Reforge",
               "Hardened Wood Reforge",
@@ -4960,7 +4960,7 @@
             "level": 13,
             "totalExpRequired": 32425.0,
             "unlocks": [
-              "Spelunker XIII   Grants +48➜52  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 13   Grants +48➜52  Mining Fortune, which increases your chance for multiple ore drops.",
               "+1 Defense",
               "Full-Jaw Fanging Kit Reforge",
               "Flowering Bouquet Reforge",
@@ -4972,7 +4972,7 @@
             "level": 14,
             "totalExpRequired": 47425.0,
             "unlocks": [
-              "Spelunker XIV   Grants +52➜56  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 14   Grants +52➜56  Mining Fortune, which increases your chance for multiple ore drops.",
               "+1 Defense",
               "Dwarven Treasure Reforge",
               "End Stone Geode Reforge",
@@ -4984,7 +4984,7 @@
             "level": 15,
             "totalExpRequired": 67425.0,
             "unlocks": [
-              "Spelunker XV   Grants +56➜60  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 15   Grants +56➜60  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "Beady Eyes Reforge",
               "Andesite Whetstone Reforge",
@@ -5006,7 +5006,7 @@
             "level": 16,
             "totalExpRequired": 97425.0,
             "unlocks": [
-              "Spelunker XVI   Grants +60➜64  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 16   Grants +60➜64  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "Premium Flesh Reforge",
               "+40,000 Coins",
@@ -5017,7 +5017,7 @@
             "level": 17,
             "totalExpRequired": 147425.0,
             "unlocks": [
-              "Spelunker XVII   Grants +64➜68  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 17   Grants +64➜68  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "Red Nose Reforge",
               "+50,000 Coins",
@@ -5028,7 +5028,7 @@
             "level": 18,
             "totalExpRequired": 222425.0,
             "unlocks": [
-              "Spelunker XVIII   Grants +68➜72  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 18   Grants +68➜72  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "Pitchin' Koi Reforge",
               "Pure Mithril Reforge",
@@ -5040,7 +5040,7 @@
             "level": 19,
             "totalExpRequired": 322425.0,
             "unlocks": [
-              "Spelunker XIX   Grants +72➜76  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 19   Grants +72➜76  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "Necromancer's Brooch Reforge",
               "+80,000 Coins",
@@ -5051,7 +5051,7 @@
             "level": 20,
             "totalExpRequired": 522425.0,
             "unlocks": [
-              "Spelunker XX   Grants +76➜80  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 20   Grants +76➜80  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "Entropy Suppressor Reforge",
               "Titanium Tesseract Reforge",
@@ -5067,7 +5067,7 @@
             "level": 21,
             "totalExpRequired": 822425.0,
             "unlocks": [
-              "Spelunker XXI   Grants +80➜84  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 21   Grants +80➜84  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "Red Scarf Reforge",
               "Squeaky Toy Reforge",
@@ -5080,7 +5080,7 @@
             "level": 22,
             "totalExpRequired": 1222425.0,
             "unlocks": [
-              "Spelunker XXII   Grants +84➜88  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 22   Grants +84➜88  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "Dragon Claw Reforge",
               "Optical Lens Reforge",
@@ -5094,7 +5094,7 @@
             "level": 23,
             "totalExpRequired": 1722425.0,
             "unlocks": [
-              "Spelunker XXIII   Grants +88➜92  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 23   Grants +88➜92  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "Overgrown Grass Reforge",
               "Suspicious Vial Reforge",
@@ -5106,7 +5106,7 @@
             "level": 24,
             "totalExpRequired": 2322425.0,
             "unlocks": [
-              "Spelunker XXIV   Grants +92➜96  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 24   Grants +92➜96  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "Gleaming Crystal Reforge",
               "Presumed Gallon of Red Paint Reforge",
@@ -5126,7 +5126,7 @@
             "level": 25,
             "totalExpRequired": 3022425.0,
             "unlocks": [
-              "Spelunker XXV   Grants +96➜100  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 25   Grants +96➜100  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "Giant Tooth Reforge",
               "Bulky Stone Reforge",
@@ -5141,7 +5141,7 @@
             "level": 26,
             "totalExpRequired": 3822425.0,
             "unlocks": [
-              "Spelunker XXVI   Grants +100➜104  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 26   Grants +100➜104  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "Warped Stone Reforge",
               "Shriveled Cornea Reforge",
@@ -5154,7 +5154,7 @@
             "level": 27,
             "totalExpRequired": 4722425.0,
             "unlocks": [
-              "Spelunker XXVII   Grants +104➜108  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 27   Grants +104➜108  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "Blazen Sphere Reforge",
               "+275,000 Coins",
@@ -5165,7 +5165,7 @@
             "level": 28,
             "totalExpRequired": 5722425.0,
             "unlocks": [
-              "Spelunker XXVIII   Grants +108➜112  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 28   Grants +108➜112  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+300,000 Coins",
               "+20 SkyBlock XP"
@@ -5175,7 +5175,7 @@
             "level": 29,
             "totalExpRequired": 6822425.0,
             "unlocks": [
-              "Spelunker XXIX   Grants +112➜116  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 29   Grants +112➜116  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+325,000 Coins",
               "+20 SkyBlock XP"
@@ -5185,7 +5185,7 @@
             "level": 30,
             "totalExpRequired": 8022425.0,
             "unlocks": [
-              "Spelunker XXX   Grants +116➜120  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 30   Grants +116➜120  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "Amber Material Reforge",
               "Wither Blood Reforge",
@@ -5203,7 +5203,7 @@
             "level": 31,
             "totalExpRequired": 9322425.0,
             "unlocks": [
-              "Spelunker XXXI   Grants +120➜124  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 31   Grants +120➜124  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+375,000 Coins",
               "+20 SkyBlock XP"
@@ -5213,7 +5213,7 @@
             "level": 32,
             "totalExpRequired": 10722425.0,
             "unlocks": [
-              "Spelunker XXXII   Grants +124➜128  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 32   Grants +124➜128  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+400,000 Coins",
               "+20 SkyBlock XP"
@@ -5223,7 +5223,7 @@
             "level": 33,
             "totalExpRequired": 12222425.0,
             "unlocks": [
-              "Spelunker XXXIII   Grants +128➜132  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 33   Grants +128➜132  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "Kuudra Mandible Reforge",
               "+425,000 Coins",
@@ -5234,7 +5234,7 @@
             "level": 34,
             "totalExpRequired": 13822425.0,
             "unlocks": [
-              "Spelunker XXXIV   Grants +132➜136  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 34   Grants +132➜136  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+450,000 Coins",
               "+20 SkyBlock XP"
@@ -5244,7 +5244,7 @@
             "level": 35,
             "totalExpRequired": 15522425.0,
             "unlocks": [
-              "Spelunker XXXV   Grants +136➜140  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 35   Grants +136➜140  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+475,000 Coins",
               "+20 SkyBlock XP"
@@ -5254,7 +5254,7 @@
             "level": 36,
             "totalExpRequired": 17322425.0,
             "unlocks": [
-              "Spelunker XXXVI   Grants +140➜144  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 36   Grants +140➜144  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+500,000 Coins",
               "+20 SkyBlock XP"
@@ -5264,7 +5264,7 @@
             "level": 37,
             "totalExpRequired": 19222425.0,
             "unlocks": [
-              "Spelunker XXXVII   Grants +144➜148  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 37   Grants +144➜148  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+550,000 Coins",
               "+20 SkyBlock XP"
@@ -5274,7 +5274,7 @@
             "level": 38,
             "totalExpRequired": 21222425.0,
             "unlocks": [
-              "Spelunker XXXVIII   Grants +148➜152  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 38   Grants +148➜152  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+600,000 Coins",
               "+20 SkyBlock XP"
@@ -5284,7 +5284,7 @@
             "level": 39,
             "totalExpRequired": 23322425.0,
             "unlocks": [
-              "Spelunker XXXIX   Grants +152➜156  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 39   Grants +152➜156  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+650,000 Coins",
               "+20 SkyBlock XP"
@@ -5294,7 +5294,7 @@
             "level": 40,
             "totalExpRequired": 25522425.0,
             "unlocks": [
-              "Spelunker XL   Grants +156➜160  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 40   Grants +156➜160  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+700,000 Coins",
               "+20 SkyBlock XP"
@@ -5304,7 +5304,7 @@
             "level": 41,
             "totalExpRequired": 27822425.0,
             "unlocks": [
-              "Spelunker XLI   Grants +160➜164  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 41   Grants +160➜164  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+750,000 Coins",
               "+20 SkyBlock XP"
@@ -5314,7 +5314,7 @@
             "level": 42,
             "totalExpRequired": 30222425.0,
             "unlocks": [
-              "Spelunker XLII   Grants +164➜168  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 42   Grants +164➜168  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+800,000 Coins",
               "+20 SkyBlock XP"
@@ -5324,7 +5324,7 @@
             "level": 43,
             "totalExpRequired": 32722425.0,
             "unlocks": [
-              "Spelunker XLIII   Grants +168➜172  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 43   Grants +168➜172  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+850,000 Coins",
               "+20 SkyBlock XP"
@@ -5334,7 +5334,7 @@
             "level": 44,
             "totalExpRequired": 35322425.0,
             "unlocks": [
-              "Spelunker XLIV   Grants +172➜176  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 44   Grants +172➜176  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+900,000 Coins",
               "+20 SkyBlock XP"
@@ -5344,7 +5344,7 @@
             "level": 45,
             "totalExpRequired": 38072425.0,
             "unlocks": [
-              "Spelunker XLV   Grants +176➜180  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 45   Grants +176➜180  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -5354,7 +5354,7 @@
             "level": 46,
             "totalExpRequired": 40972425.0,
             "unlocks": [
-              "Spelunker XLVI   Grants +180➜184  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 46   Grants +180➜184  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -5364,7 +5364,7 @@
             "level": 47,
             "totalExpRequired": 44072425.0,
             "unlocks": [
-              "Spelunker XLVII   Grants +184➜188  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 47   Grants +184➜188  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -5374,7 +5374,7 @@
             "level": 48,
             "totalExpRequired": 47472425.0,
             "unlocks": [
-              "Spelunker XLVIII   Grants +188➜192  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 48   Grants +188➜192  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -5384,7 +5384,7 @@
             "level": 49,
             "totalExpRequired": 51172425.0,
             "unlocks": [
-              "Spelunker XLIX   Grants +192➜196  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 49   Grants +192➜196  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -5394,7 +5394,7 @@
             "level": 50,
             "totalExpRequired": 55172425.0,
             "unlocks": [
-              "Spelunker L   Grants +196➜200  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 50   Grants +196➜200  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+1,000,000 Coins",
               "+20 SkyBlock XP"
@@ -5404,7 +5404,7 @@
             "level": 51,
             "totalExpRequired": 59472425.0,
             "unlocks": [
-              "Spelunker LI   Grants +200➜204  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 51   Grants +200➜204  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -5414,7 +5414,7 @@
             "level": 52,
             "totalExpRequired": 64072425.0,
             "unlocks": [
-              "Spelunker LII   Grants +204➜208  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 52   Grants +204➜208  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -5424,7 +5424,7 @@
             "level": 53,
             "totalExpRequired": 68972425.0,
             "unlocks": [
-              "Spelunker LIII   Grants +208➜212  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 53   Grants +208➜212  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -5434,7 +5434,7 @@
             "level": 54,
             "totalExpRequired": 74172425.0,
             "unlocks": [
-              "Spelunker LIV   Grants +212➜216  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 54   Grants +212➜216  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -5444,7 +5444,7 @@
             "level": 55,
             "totalExpRequired": 79672425.0,
             "unlocks": [
-              "Spelunker LV   Grants +216➜220  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 55   Grants +216➜220  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -5454,7 +5454,7 @@
             "level": 56,
             "totalExpRequired": 85472425.0,
             "unlocks": [
-              "Spelunker LVI   Grants +220➜224  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 56   Grants +220➜224  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -5464,7 +5464,7 @@
             "level": 57,
             "totalExpRequired": 91572425.0,
             "unlocks": [
-              "Spelunker LVII   Grants +224➜228  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 57   Grants +224➜228  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -5474,7 +5474,7 @@
             "level": 58,
             "totalExpRequired": 97972425.0,
             "unlocks": [
-              "Spelunker LVIII   Grants +228➜232  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 58   Grants +228➜232  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -5484,7 +5484,7 @@
             "level": 59,
             "totalExpRequired": 104672425.0,
             "unlocks": [
-              "Spelunker LIX   Grants +232➜236  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 59   Grants +232➜236  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"
@@ -5494,7 +5494,7 @@
             "level": 60,
             "totalExpRequired": 111672425.0,
             "unlocks": [
-              "Spelunker LX   Grants +236➜240  Mining Fortune, which increases your chance for multiple ore drops.",
+              "Spelunker 60   Grants +236➜240  Mining Fortune, which increases your chance for multiple ore drops.",
               "+2 Defense",
               "+1,000,000 Coins",
               "+30 SkyBlock XP"

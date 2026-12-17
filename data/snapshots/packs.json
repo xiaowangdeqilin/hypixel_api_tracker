@@ -1,7 +1,7 @@
 {
-  "checksum": "cc2db66c509c39c74ead18697f93fa4042470a9fb8d9530c84c6f1d479f8aef7",
+  "checksum": "0e9aca6d71ecd3524d28f4702ff4e061d6d5042f89fe4677630efa795c998553",
   "endpoint": "packs",
-  "fetched_at": "2026-12-17 21:13:56",
+  "fetched_at": "2026-12-18 02:29:22",
   "payload": {
     "packs": [
       {
@@ -30,14 +30,36 @@
             "url": "https://resourcepacks.hypixel.net/SkyBlock/7eb928fa-e9ce-4b23-a5d4-cdeceb32c694/88.zip"
           }
         ]
+      },
+      {
+        "deployId": "fad1ddda-e41d-468b-b744-c5a9428db175",
+        "id": "Ravengard",
+        "lastUpdated": 1797527828456,
+        "versions": [
+          {
+            "hash": "298ea2ce83afdb0b867b81e0a0e8d5bd592f6610",
+            "packFormat": 97,
+            "url": "https://resourcepacks.hypixel.net/Ravengard/fad1ddda-e41d-468b-b744-c5a9428db175/97.zip"
+          },
+          {
+            "hash": "dd146fb643644ed3d2e95a5f2cb972dc5381c1bd",
+            "packFormat": 104,
+            "url": "https://resourcepacks.hypixel.net/Ravengard/fad1ddda-e41d-468b-b744-c5a9428db175/104.zip"
+          },
+          {
+            "hash": "b36efd1f3452dbccef0a8c53913169ad7e47b50a",
+            "packFormat": 88,
+            "url": "https://resourcepacks.hypixel.net/Ravengard/fad1ddda-e41d-468b-b744-c5a9428db175/88.zip"
+          }
+        ]
       }
     ]
   },
   "status_code": 200,
   "summary": {
     "deploy_id": "7eb928fa-e9ce-4b23-a5d4-cdeceb32c694",
-    "pack_count": 1,
-    "pack_format_count": 4,
+    "pack_count": 2,
+    "pack_format_count": 7,
     "selected_pack_format": 104
   }
 }

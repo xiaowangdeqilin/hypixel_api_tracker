@@ -1,6 +1,12 @@
 {
-  "confirmed": false,
+  "confirmed": true,
   "history": [
+    {
+      "note": "两个接口版本一致，确认切换当前版本",
+      "previous": "0.28.0.9",
+      "time": "2026-12-18 02:29:22",
+      "version": "0.28.0.12"
+    },
     {
       "note": "两个接口版本一致，确认切换当前版本",
       "previous": "0.28.0.8",
@@ -114,28 +120,22 @@
       "previous": "0.27.3.5",
       "time": "2026-11-20 05:41:02",
       "version": "0.27.3.6"
-    },
-    {
-      "note": "两个接口版本一致，确认切换当前版本",
-      "previous": "0.27.3.3",
-      "time": "2026-11-19 09:01:50",
-      "version": "0.27.3.5"
     }
   ],
   "note": "收藏与技能两个接口版本一致，已确认当前版本",
   "previous_stable": "0.28.0.9",
-  "resource_version": "0.28.0.9",
-  "stable_version": "0.28.0.9",
+  "resource_version": "0.28.0.12",
+  "stable_version": "0.28.0.12",
   "sync_status": "aligned",
-  "updated_at": "2026-12-17 21:13:56",
+  "updated_at": "2026-12-18 02:29:22",
   "versions": {
     "collections": {
-      "observed_at": "2026-12-16 14:36:39",
-      "version": "0.28.0.9"
+      "observed_at": "2026-12-18 02:29:22",
+      "version": "0.28.0.12"
     },
     "skills": {
-      "observed_at": "2026-12-16 14:36:39",
-      "version": "0.28.0.9"
+      "observed_at": "2026-12-18 02:29:22",
+      "version": "0.28.0.12"
     }
   }
 }
