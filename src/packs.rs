@@ -357,19 +357,36 @@ pub fn load_texts_cache(data_dir: &std::path::Path) -> Value {
     load_json(&texts_path(data_dir)).unwrap_or_else(|| json!({}))
 }
 
+fn is_skyblock_change(change: &Map<String, Value>) -> bool {
+    change
+        .get("pack_id")
+        .and_then(Value::as_str)
+        .map(|id| id.eq_ignore_ascii_case("SkyBlock"))
+        .unwrap_or(false)
+}
+
+/// 读取变更记录时只保留 SkyBlock，清理修复前误选 Ravengard 留下的历史条目。
 pub fn load_pack_changes(data_dir: &std::path::Path) -> Vec<Map<String, Value>> {
     match load_json(&pack_changes_path(data_dir)) {
-        Some(Value::Array(items)) => {
-            items.into_iter().filter_map(|v| v.as_object().cloned()).collect()
-        }
+        Some(Value::Array(items)) => items
+            .into_iter()
+            .filter_map(|v| v.as_object().cloned())
+            .filter(is_skyblock_change)
+            .collect(),
         _ => Vec::new(),
     }
 }
 
+/// 保存时同样过滤，避免非 SkyBlock 记录再次落盘。
 pub fn save_pack_changes(data_dir: &std::path::Path, changes: &[Map<String, Value>]) {
+    let filtered: Vec<Map<String, Value>> = changes
+        .iter()
+        .filter(|change| is_skyblock_change(change))
+        .cloned()
+        .collect();
     let _ = write_json(
         &pack_changes_path(data_dir),
-        &Value::Array(changes.iter().cloned().map(Value::Object).collect()),
+        &Value::Array(filtered.into_iter().map(Value::Object).collect()),
     );
 }
 
@@ -818,5 +835,43 @@ mod tests {
         });
         assert!(collect_pack_versions(&payload).is_empty());
         assert!(select_pack(&payload).is_none());
+    }
+
+    #[test]
+    fn pack_changes_drop_non_skyblock_history_on_load_and_save() {
+        let dir = std::env::temp_dir().join(format!(
+            "hypixel-pack-changes-test-{}",
+            std::process::id()
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+
+        let mixed = json!([
+            {"pack_id": "SkyBlock", "pack_hash": "sb", "time": "2026-12-01 00:00:00"},
+            {"pack_id": "Ravengard", "pack_hash": "rv", "time": "2026-12-18 00:00:00"}
+        ]);
+        write_json(
+            &pack_changes_path(&dir),
+            &Value::Array(mixed.as_array().unwrap().clone()),
+        )
+        .unwrap();
+
+        let loaded = load_pack_changes(&dir);
+        assert_eq!(loaded.len(), 1);
+        assert_eq!(loaded[0].get("pack_id").and_then(Value::as_str), Some("SkyBlock"));
+
+        // 直接保存混合列表也只能留下 SkyBlock
+        let mixed_vec: Vec<Map<String, Value>> = mixed
+            .as_array()
+            .unwrap()
+            .iter()
+            .map(|v| v.as_object().unwrap().clone())
+            .collect();
+        save_pack_changes(&dir, &mixed_vec);
+        let saved = load_json(&pack_changes_path(&dir)).unwrap();
+        assert_eq!(saved.as_array().unwrap().len(), 1);
+        assert_eq!(saved[0].get("pack_id").and_then(Value::as_str), Some("SkyBlock"));
+
+        let _ = std::fs::remove_dir_all(&dir);
     }
 }

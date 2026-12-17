@@ -237,6 +237,9 @@ fn run() -> i32 {
                 let _ = write_json(&data_dir.join("firesales.json"), &firesales_data);
             }
             pack_changes = load_pack_changes(&data_dir);
+            // load 已过滤非 SkyBlock 记录；这里写回，清掉修复前遗留在磁盘上的
+            // Ravengard 条目（即便本次没有过期记录需要清理）。
+            save_pack_changes(&data_dir, &pack_changes);
             let (kept, expired) =
                 hypixel_tracker::retention::prune_list(pack_changes.clone(), "time");
             if expired > 0 {
