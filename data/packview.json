@@ -3091,6 +3091,120 @@
       "type": "text"
     },
     {
+      "hash": "ff0c69f215329ad0",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/gift_square1.json",
+      "size": 96,
+      "type": "text"
+    },
+    {
+      "hash": "d3a6d3f2daba6767",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/gift_square10.json",
+      "size": 97,
+      "type": "text"
+    },
+    {
+      "hash": "ba4b70d6bbe7a38f",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/gift_square11.json",
+      "size": 97,
+      "type": "text"
+    },
+    {
+      "hash": "f79fcad5aa092cd1",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/gift_square2.json",
+      "size": 96,
+      "type": "text"
+    },
+    {
+      "hash": "57e5500d0a3dd8c2",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/gift_square3.json",
+      "size": 96,
+      "type": "text"
+    },
+    {
+      "hash": "e9896f62b56a3c8e",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/gift_square4.json",
+      "size": 96,
+      "type": "text"
+    },
+    {
+      "hash": "0d148e3f2ca2537c",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/gift_square5.json",
+      "size": 96,
+      "type": "text"
+    },
+    {
+      "hash": "f333b3bed0dc6ccc",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/gift_square6.json",
+      "size": 96,
+      "type": "text"
+    },
+    {
+      "hash": "a5f5f5eff404050f",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/gift_square7.json",
+      "size": 96,
+      "type": "text"
+    },
+    {
+      "hash": "1996a9c624abe1b6",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/gift_square8.json",
+      "size": 96,
+      "type": "text"
+    },
+    {
+      "hash": "b0422e4be7c7212a",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/gift_square9.json",
+      "size": 96,
+      "type": "text"
+    },
+    {
+      "hash": "d3a40b0cc96d5776",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/ornament_bauble_tintable.json",
+      "size": 146,
+      "type": "text"
+    },
+    {
+      "hash": "1230252f5d9c4851",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/ornament_star1.json",
+      "size": 98,
+      "type": "text"
+    },
+    {
+      "hash": "5dfb61cd8d67fb15",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/ornament_star2.json",
+      "size": 98,
+      "type": "text"
+    },
+    {
+      "hash": "535340a20ba5bd35",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/ornament_star3.json",
+      "size": 98,
+      "type": "text"
+    },
+    {
+      "hash": "a590ad36a3881bbd",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/ornament_star4.json",
+      "size": 98,
+      "type": "text"
+    },
+    {
+      "hash": "78b0e354410b7fcf",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/snowflake_large1.json",
+      "size": 100,
+      "type": "text"
+    },
+    {
+      "hash": "c5e0932290b827dc",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/snowflake_large2.json",
+      "size": 100,
+      "type": "text"
+    },
+    {
+      "hash": "d1d40692d94a20e0",
+      "path": "assets/hypixel_skyblock/items/item/cosmetic/taylor/winter26/snowflake_large3.json",
+      "size": 100,
+      "type": "text"
+    },
+    {
       "hash": "036040839c2b4019",
       "path": "assets/hypixel_skyblock/items/item/decoration/dwarven_mines/crystal_chunk_1.json",
       "size": 99,
@@ -7888,6 +8002,108 @@
       "hash": "6ab1c7783d455b01",
       "path": "assets/hypixel_skyblock/items/item/reforge_stones/wither_blood.json",
       "size": 86,
+      "type": "text"
+    },
+    {
+      "hash": "8201516bff1f68be",
+      "path": "assets/hypixel_skyblock/items/item/reticles/reticle_.5x.5_center.json",
+      "size": 126,
+      "type": "text"
+    },
+    {
+      "hash": "959e04aa6f4ee716",
+      "path": "assets/hypixel_skyblock/items/item/reticles/reticle_.5x.5_circle.json",
+      "size": 126,
+      "type": "text"
+    },
+    {
+      "hash": "408fe34304317e29",
+      "path": "assets/hypixel_skyblock/items/item/reticles/reticle_.5x.5_corners.json",
+      "size": 127,
+      "type": "text"
+    },
+    {
+      "hash": "61a629facbdeccc4",
+      "path": "assets/hypixel_skyblock/items/item/reticles/reticle_.5x.5_fill.json",
+      "size": 124,
+      "type": "text"
+    },
+    {
+      "hash": "977353b2d7e9ad1b",
+      "path": "assets/hypixel_skyblock/items/item/reticles/reticle_1x1_circle.json",
+      "size": 124,
+      "type": "text"
+    },
+    {
+      "hash": "26a437d6a98907b6",
+      "path": "assets/hypixel_skyblock/items/item/reticles/reticle_1x1_corners.json",
+      "size": 125,
+      "type": "text"
+    },
+    {
+      "hash": "521a004a388ce855",
+      "path": "assets/hypixel_skyblock/items/item/reticles/reticle_1x1_fill.json",
+      "size": 122,
+      "type": "text"
+    },
+    {
+      "hash": "86aadccbeac0105e",
+      "path": "assets/hypixel_skyblock/items/item/reticles/reticle_2x2_circle.json",
+      "size": 124,
+      "type": "text"
+    },
+    {
+      "hash": "9e2dd52fe801f0e8",
+      "path": "assets/hypixel_skyblock/items/item/reticles/reticle_2x2_corners.json",
+      "size": 125,
+      "type": "text"
+    },
+    {
+      "hash": "210e107acf449101",
+      "path": "assets/hypixel_skyblock/items/item/reticles/reticle_2x2_fill.json",
+      "size": 122,
+      "type": "text"
+    },
+    {
+      "hash": "9aba9ae3391c30be",
+      "path": "assets/hypixel_skyblock/items/item/reticles/reticle_3x3_circle.json",
+      "size": 124,
+      "type": "text"
+    },
+    {
+      "hash": "d5ec77433efaad17",
+      "path": "assets/hypixel_skyblock/items/item/reticles/reticle_3x3_corners.json",
+      "size": 125,
+      "type": "text"
+    },
+    {
+      "hash": "47781673692d8478",
+      "path": "assets/hypixel_skyblock/items/item/reticles/reticle_3x3_fill.json",
+      "size": 122,
+      "type": "text"
+    },
+    {
+      "hash": "a65a8e56c5dd6812",
+      "path": "assets/hypixel_skyblock/items/item/reticles/reticle_6x6_circle.json",
+      "size": 124,
+      "type": "text"
+    },
+    {
+      "hash": "bd3a3c4117d3346c",
+      "path": "assets/hypixel_skyblock/items/item/reticles/reticle_6x6_corners.json",
+      "size": 125,
+      "type": "text"
+    },
+    {
+      "hash": "b29b377a795ff638",
+      "path": "assets/hypixel_skyblock/items/item/reticles/reticle_6x6_fill.json",
+      "size": 122,
+      "type": "text"
+    },
+    {
+      "hash": "f7888828cd67ae27",
+      "path": "assets/hypixel_skyblock/items/item/reticles/reticle_center.json",
+      "size": 120,
       "type": "text"
     },
     {
@@ -14569,6 +14785,132 @@
       "type": "text"
     },
     {
+      "hash": "555646660b5a8946",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/gift_square1.json",
+      "size": 164,
+      "type": "text"
+    },
+    {
+      "hash": "b306c0b2e7ed670d",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/gift_square10.json",
+      "size": 165,
+      "type": "text"
+    },
+    {
+      "hash": "93b660c30431200c",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/gift_square11.json",
+      "size": 165,
+      "type": "text"
+    },
+    {
+      "hash": "e77dd22cea7afaac",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/gift_square2.json",
+      "size": 164,
+      "type": "text"
+    },
+    {
+      "hash": "e4011a2acfb218b2",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/gift_square3.json",
+      "size": 164,
+      "type": "text"
+    },
+    {
+      "hash": "707d85f66c555ca5",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/gift_square4.json",
+      "size": 164,
+      "type": "text"
+    },
+    {
+      "hash": "87b58049b690365e",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/gift_square5.json",
+      "size": 164,
+      "type": "text"
+    },
+    {
+      "hash": "1d9040d940aad782",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/gift_square6.json",
+      "size": 164,
+      "type": "text"
+    },
+    {
+      "hash": "5d8e7733e9987707",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/gift_square7.json",
+      "size": 164,
+      "type": "text"
+    },
+    {
+      "hash": "edb5e607c46e897d",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/gift_square8.json",
+      "size": 164,
+      "type": "text"
+    },
+    {
+      "hash": "31085bfa3da7a502",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/gift_square9.json",
+      "size": 164,
+      "type": "text"
+    },
+    {
+      "hash": "e7a0668b41e08ee1",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/ornament_bauble_tintable.json",
+      "size": 1152,
+      "type": "text"
+    },
+    {
+      "hash": "9fd0e1adc61f3938",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/ornament_star1.json",
+      "size": 168,
+      "type": "text"
+    },
+    {
+      "hash": "986c9a043fd82cf5",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/ornament_star2.json",
+      "size": 168,
+      "type": "text"
+    },
+    {
+      "hash": "c43bcf71a41af4ae",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/ornament_star3.json",
+      "size": 168,
+      "type": "text"
+    },
+    {
+      "hash": "213610c11f2e5227",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/ornament_star4.json",
+      "size": 168,
+      "type": "text"
+    },
+    {
+      "hash": "8c75110ed6dd8806",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/parent_models/gift_square.json",
+      "size": 1007,
+      "type": "text"
+    },
+    {
+      "hash": "86f1ff75fbc32b51",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/parent_models/ornament_star.json",
+      "size": 255,
+      "type": "text"
+    },
+    {
+      "hash": "c4a0e0a482e01692",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/snowflake_large1.json",
+      "size": 450,
+      "type": "text"
+    },
+    {
+      "hash": "626b7f4cca29d2cf",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/snowflake_large2.json",
+      "size": 373,
+      "type": "text"
+    },
+    {
+      "hash": "c8a5ae000dabe2df",
+      "path": "assets/hypixel_skyblock/models/item/cosmetic/taylor/winter26/snowflake_large3.json",
+      "size": 338,
+      "type": "text"
+    },
+    {
       "hash": "641a5f382a068977",
       "path": "assets/hypixel_skyblock/models/item/decoration/dwarven_mines/crystal_chunk_1.json",
       "size": 1940,
@@ -19672,6 +20014,108 @@
       "hash": "0f7c476c608afc74",
       "path": "assets/hypixel_skyblock/models/item/reforge_stones/wither_blood.json",
       "size": 101,
+      "type": "text"
+    },
+    {
+      "hash": "ea2da729b35f3ccd",
+      "path": "assets/hypixel_skyblock/models/item/reticles/reticle_.5x.5_center.json",
+      "size": 363,
+      "type": "text"
+    },
+    {
+      "hash": "c0c240799c4e9f1e",
+      "path": "assets/hypixel_skyblock/models/item/reticles/reticle_.5x.5_circle.json",
+      "size": 388,
+      "type": "text"
+    },
+    {
+      "hash": "d2eee0f4ce52529c",
+      "path": "assets/hypixel_skyblock/models/item/reticles/reticle_.5x.5_corners.json",
+      "size": 1153,
+      "type": "text"
+    },
+    {
+      "hash": "b43be29266e4b7a5",
+      "path": "assets/hypixel_skyblock/models/item/reticles/reticle_.5x.5_fill.json",
+      "size": 386,
+      "type": "text"
+    },
+    {
+      "hash": "0a95da6263096174",
+      "path": "assets/hypixel_skyblock/models/item/reticles/reticle_1x1_circle.json",
+      "size": 415,
+      "type": "text"
+    },
+    {
+      "hash": "a05f1c93f8ccd156",
+      "path": "assets/hypixel_skyblock/models/item/reticles/reticle_1x1_corners.json",
+      "size": 1182,
+      "type": "text"
+    },
+    {
+      "hash": "169f9136461f8937",
+      "path": "assets/hypixel_skyblock/models/item/reticles/reticle_1x1_fill.json",
+      "size": 413,
+      "type": "text"
+    },
+    {
+      "hash": "4fda775ce80f58f6",
+      "path": "assets/hypixel_skyblock/models/item/reticles/reticle_2x2_circle.json",
+      "size": 423,
+      "type": "text"
+    },
+    {
+      "hash": "8762d1f6d782a39e",
+      "path": "assets/hypixel_skyblock/models/item/reticles/reticle_2x2_corners.json",
+      "size": 1184,
+      "type": "text"
+    },
+    {
+      "hash": "7980ea26bfb11651",
+      "path": "assets/hypixel_skyblock/models/item/reticles/reticle_2x2_fill.json",
+      "size": 421,
+      "type": "text"
+    },
+    {
+      "hash": "8f5343d46e0ae738",
+      "path": "assets/hypixel_skyblock/models/item/reticles/reticle_3x3_circle.json",
+      "size": 409,
+      "type": "text"
+    },
+    {
+      "hash": "77de95de0b8bbaee",
+      "path": "assets/hypixel_skyblock/models/item/reticles/reticle_3x3_corners.json",
+      "size": 1160,
+      "type": "text"
+    },
+    {
+      "hash": "1643407c5277df59",
+      "path": "assets/hypixel_skyblock/models/item/reticles/reticle_3x3_fill.json",
+      "size": 407,
+      "type": "text"
+    },
+    {
+      "hash": "7f47587a92cba770",
+      "path": "assets/hypixel_skyblock/models/item/reticles/reticle_6x6_circle.json",
+      "size": 1204,
+      "type": "text"
+    },
+    {
+      "hash": "017bea7e6f33158d",
+      "path": "assets/hypixel_skyblock/models/item/reticles/reticle_6x6_corners.json",
+      "size": 1176,
+      "type": "text"
+    },
+    {
+      "hash": "1270168f374f671a",
+      "path": "assets/hypixel_skyblock/models/item/reticles/reticle_6x6_fill.json",
+      "size": 1202,
+      "type": "text"
+    },
+    {
+      "hash": "20331a0f492ba0ce",
+      "path": "assets/hypixel_skyblock/models/item/reticles/reticle_center.json",
+      "size": 361,
       "type": "text"
     },
     {
@@ -26648,6 +27092,177 @@
       "size": 381,
       "type": "image",
       "w": 32
+    },
+    {
+      "file": "eeed6b1701d497db.png",
+      "h": 16,
+      "hash": "eeed6b1701d497db",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/gift_square1.png",
+      "size": 512,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "919592266a424291.png",
+      "h": 16,
+      "hash": "919592266a424291",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/gift_square10.png",
+      "size": 499,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "46cfb245b5f1886d.png",
+      "h": 16,
+      "hash": "46cfb245b5f1886d",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/gift_square11.png",
+      "size": 484,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "4a91eebf2e06f34e.png",
+      "h": 16,
+      "hash": "4a91eebf2e06f34e",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/gift_square2.png",
+      "size": 471,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "70355da04bd93881.png",
+      "h": 16,
+      "hash": "70355da04bd93881",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/gift_square3.png",
+      "size": 478,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "48ac7e2505dd90aa.png",
+      "h": 16,
+      "hash": "48ac7e2505dd90aa",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/gift_square4.png",
+      "size": 511,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "2d4944334243c7b0.png",
+      "h": 16,
+      "hash": "2d4944334243c7b0",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/gift_square5.png",
+      "size": 507,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "d9fda702714e28db.png",
+      "h": 16,
+      "hash": "d9fda702714e28db",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/gift_square6.png",
+      "size": 513,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "f8237d33188ba1b8.png",
+      "h": 16,
+      "hash": "f8237d33188ba1b8",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/gift_square7.png",
+      "size": 507,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "3ffce226fc5a0cb7.png",
+      "h": 16,
+      "hash": "3ffce226fc5a0cb7",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/gift_square8.png",
+      "size": 507,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "ab3c1f83be62d4c6.png",
+      "h": 16,
+      "hash": "ab3c1f83be62d4c6",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/gift_square9.png",
+      "size": 492,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "bf61531909aa1349.png",
+      "h": 16,
+      "hash": "bf61531909aa1349",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/ornament_bauble_tintable.png",
+      "size": 210,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "9ca0cf6285d17864.png",
+      "h": 16,
+      "hash": "9ca0cf6285d17864",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/ornament_star1.png",
+      "size": 270,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "848c206d75b1b375.png",
+      "h": 16,
+      "hash": "848c206d75b1b375",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/ornament_star2.png",
+      "size": 267,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "7628c3a89c7807fe.png",
+      "h": 16,
+      "hash": "7628c3a89c7807fe",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/ornament_star3.png",
+      "size": 243,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "6b240192e3b70a2a.png",
+      "h": 16,
+      "hash": "6b240192e3b70a2a",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/ornament_star4.png",
+      "size": 241,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "7ba72aba1226f704.png",
+      "h": 32,
+      "hash": "7ba72aba1226f704",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/snowflake_large1.png",
+      "size": 1107,
+      "type": "image",
+      "w": 32
+    },
+    {
+      "file": "a7e52a364106d422.png",
+      "h": 32,
+      "hash": "a7e52a364106d422",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/snowflake_large2.png",
+      "size": 677,
+      "type": "image",
+      "w": 32
+    },
+    {
+      "file": "855d4e130c358b0a.png",
+      "h": 16,
+      "hash": "855d4e130c358b0a",
+      "path": "assets/hypixel_skyblock/textures/item/cosmetic/taylor/winter26/snowflake_large3.png",
+      "size": 267,
+      "type": "image",
+      "w": 16
     },
     {
       "file": "662f32855928a8cb.png",
@@ -34282,6 +34897,126 @@
       "w": 16
     },
     {
+      "file": "ba85882ff5615fd5.png",
+      "h": 16,
+      "hash": "ba85882ff5615fd5",
+      "path": "assets/hypixel_skyblock/textures/item/reticles/reticle_.5x.5_circle.png",
+      "size": 199,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "891c7c1429cca855.png",
+      "h": 16,
+      "hash": "891c7c1429cca855",
+      "path": "assets/hypixel_skyblock/textures/item/reticles/reticle_.5x.5_fill.png",
+      "size": 170,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "749e4a2f130c6046.png",
+      "h": 16,
+      "hash": "749e4a2f130c6046",
+      "path": "assets/hypixel_skyblock/textures/item/reticles/reticle_1x1_circle.png",
+      "size": 256,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "6832d11058032cad.png",
+      "h": 16,
+      "hash": "6832d11058032cad",
+      "path": "assets/hypixel_skyblock/textures/item/reticles/reticle_1x1_fill.png",
+      "size": 190,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "file": "10dfe97d5c5285de.png",
+      "h": 64,
+      "hash": "10dfe97d5c5285de",
+      "path": "assets/hypixel_skyblock/textures/item/reticles/reticle_2x2_circle.png",
+      "size": 689,
+      "type": "image",
+      "w": 64
+    },
+    {
+      "file": "56c9a9147dc5d546.png",
+      "h": 64,
+      "hash": "56c9a9147dc5d546",
+      "path": "assets/hypixel_skyblock/textures/item/reticles/reticle_2x2_fill.png",
+      "size": 486,
+      "type": "image",
+      "w": 64
+    },
+    {
+      "file": "427c4e4d37c5e1a0.png",
+      "h": 64,
+      "hash": "427c4e4d37c5e1a0",
+      "path": "assets/hypixel_skyblock/textures/item/reticles/reticle_3x3_circle.png",
+      "size": 842,
+      "type": "image",
+      "w": 64
+    },
+    {
+      "file": "a4fff2d4de486e5e.png",
+      "h": 64,
+      "hash": "a4fff2d4de486e5e",
+      "path": "assets/hypixel_skyblock/textures/item/reticles/reticle_3x3_fill.png",
+      "size": 556,
+      "type": "image",
+      "w": 64
+    },
+    {
+      "file": "23eb52915ef21efa.png",
+      "h": 64,
+      "hash": "23eb52915ef21efa",
+      "path": "assets/hypixel_skyblock/textures/item/reticles/reticle_6x6_circle.png",
+      "size": 563,
+      "type": "image",
+      "w": 64
+    },
+    {
+      "file": "9ef7bc0acb80d82a.png",
+      "h": 64,
+      "hash": "9ef7bc0acb80d82a",
+      "path": "assets/hypixel_skyblock/textures/item/reticles/reticle_6x6_fill.png",
+      "size": 534,
+      "type": "image",
+      "w": 64
+    },
+    {
+      "file": "bbc769ef85a54070.png",
+      "h": 32,
+      "hash": "bbc769ef85a54070",
+      "path": "assets/hypixel_skyblock/textures/item/reticles/reticle_center.png",
+      "size": 267,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "hash": "3493a391afbedee3",
+      "path": "assets/hypixel_skyblock/textures/item/reticles/reticle_center.png.mcmeta",
+      "size": 30,
+      "type": "text"
+    },
+    {
+      "file": "68341d8eead37e40.png",
+      "h": 32,
+      "hash": "68341d8eead37e40",
+      "path": "assets/hypixel_skyblock/textures/item/reticles/reticle_corners.png",
+      "size": 220,
+      "type": "image",
+      "w": 16
+    },
+    {
+      "hash": "3493a391afbedee3",
+      "path": "assets/hypixel_skyblock/textures/item/reticles/reticle_corners.png.mcmeta",
+      "size": 30,
+      "type": "text"
+    },
+    {
       "file": "5f31e5fa183ea27b.png",
       "h": 16,
       "hash": "5f31e5fa183ea27b",
@@ -41269,6 +42004,6 @@
       "w": 64
     }
   ],
-  "generated_at": "2026-12-18 06:24:40",
-  "pack_hash": "cd0a6e68cf174b5c15aa4d6dc4fce8d14ef93b5f"
+  "generated_at": "2026-12-19 08:34:04",
+  "pack_hash": "ef062242c13e87234885880eefe23501af49b00c"
 }

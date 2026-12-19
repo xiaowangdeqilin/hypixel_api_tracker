@@ -1,33 +1,28 @@
 {
-  "checksum": "0e9aca6d71ecd3524d28f4702ff4e061d6d5042f89fe4677630efa795c998553",
+  "checksum": "57ef43284b043e715db7fdf7435464e5300989461902b92a89a204eaab00d664",
   "endpoint": "packs",
-  "fetched_at": "2026-12-19 05:10:13",
+  "fetched_at": "2026-12-19 08:34:02",
   "payload": {
     "packs": [
       {
-        "deployId": "7eb928fa-e9ce-4b23-a5d4-cdeceb32c694",
+        "deployId": "aab88e79-2cb6-4636-951e-57962f18f90f",
         "id": "SkyBlock",
-        "lastUpdated": 1796739717498,
+        "lastUpdated": 1797633631213,
         "versions": [
           {
-            "hash": "b6489496d6566c7dd14a4eb5afe6b996347f7aee",
+            "hash": "a4ce9986302cbfdcc2be73c05392a3643b76f3b7",
             "packFormat": 97,
-            "url": "https://resourcepacks.hypixel.net/SkyBlock/7eb928fa-e9ce-4b23-a5d4-cdeceb32c694/97.zip"
+            "url": "https://resourcepacks.hypixel.net/SkyBlock/aab88e79-2cb6-4636-951e-57962f18f90f/97.zip"
           },
           {
-            "hash": "2558b7f16803df2cdb00ab6174fbbc618ff41862",
-            "packFormat": 84,
-            "url": "https://resourcepacks.hypixel.net/SkyBlock/7eb928fa-e9ce-4b23-a5d4-cdeceb32c694/84.zip"
-          },
-          {
-            "hash": "cd0a6e68cf174b5c15aa4d6dc4fce8d14ef93b5f",
+            "hash": "ef062242c13e87234885880eefe23501af49b00c",
             "packFormat": 104,
-            "url": "https://resourcepacks.hypixel.net/SkyBlock/7eb928fa-e9ce-4b23-a5d4-cdeceb32c694/104.zip"
+            "url": "https://resourcepacks.hypixel.net/SkyBlock/aab88e79-2cb6-4636-951e-57962f18f90f/104.zip"
           },
           {
-            "hash": "07e77a74ee332e65c08ccc1603bb366089abdee0",
+            "hash": "c36ec7a1d7554216757ce24ffb7d7f10c3959e62",
             "packFormat": 88,
-            "url": "https://resourcepacks.hypixel.net/SkyBlock/7eb928fa-e9ce-4b23-a5d4-cdeceb32c694/88.zip"
+            "url": "https://resourcepacks.hypixel.net/SkyBlock/aab88e79-2cb6-4636-951e-57962f18f90f/88.zip"
           }
         ]
       },
@@ -57,9 +52,9 @@
   },
   "status_code": 200,
   "summary": {
-    "deploy_id": "7eb928fa-e9ce-4b23-a5d4-cdeceb32c694",
+    "deploy_id": "aab88e79-2cb6-4636-951e-57962f18f90f",
     "pack_count": 1,
-    "pack_format_count": 4,
+    "pack_format_count": 3,
     "selected_pack_format": 104
   }
 }
