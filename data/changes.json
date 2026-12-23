@@ -1,6 +1,26 @@
 [
   {
     "endpoint": "firesales",
+    "new": "新增特卖：PET SKIN WOLF TACTICAL CANINE ×2,500 @ 950 宝石（- → -）",
+    "new_full": "{\"amount\":2500,\"end\":\"-\",\"end_ms\":1798563600000,\"item_id\":\"PET_SKIN_WOLF_TACTICAL_CANINE\",\"name\":\"PET SKIN WOLF TACTICAL CANINE\",\"price\":950,\"start\":\"-\",\"start_ms\":1798218000000}",
+    "old": null,
+    "old_full": null,
+    "path": "sales.PET_SKIN_WOLF_TACTICAL_CANINE@1798218000000",
+    "time": "2026-12-24 07:02:33",
+    "type": "added"
+  },
+  {
+    "endpoint": "firesales",
+    "new": "新增特卖：WOLFHOUND TACTICAL ×7,500 @ 1,800 宝石（- → -）",
+    "new_full": "{\"amount\":7500,\"end\":\"-\",\"end_ms\":1798563600000,\"item_id\":\"WOLFHOUND_TACTICAL\",\"name\":\"WOLFHOUND TACTICAL\",\"price\":1800,\"start\":\"-\",\"start_ms\":1798218000000}",
+    "old": null,
+    "old_full": null,
+    "path": "sales.WOLFHOUND_TACTICAL@1798218000000",
+    "time": "2026-12-24 07:02:33",
+    "type": "added"
+  },
+  {
+    "endpoint": "firesales",
     "new": null,
     "new_full": null,
     "old": "移除特卖：SHADOW ASSASSIN HOT HEAD ×3,000 @ 950 宝石（- → -）",

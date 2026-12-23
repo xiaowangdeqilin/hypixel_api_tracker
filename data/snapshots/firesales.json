@@ -1,14 +1,33 @@
 {
-  "checksum": "68e13fd9a650a16e5d0d3427cd32e95e93c6951dfb2a4507eb451e318cd94fab",
+  "checksum": "f0e42578462098cb09fa4e92b4fa66ff4057f04dc6225f56e126e81269ba7ca2",
   "endpoint": "firesales",
-  "fetched_at": "2026-12-24 01:23:52",
+  "fetched_at": "2026-12-24 07:02:33",
   "payload": {
-    "sales": []
+    "sales": [
+      {
+        "amount": 2500,
+        "end": "2026-12-30 01:00:00",
+        "end_ms": 1798563600000,
+        "item_id": "PET_SKIN_WOLF_TACTICAL_CANINE",
+        "price": 950,
+        "start": "2026-12-26 01:00:00",
+        "start_ms": 1798218000000
+      },
+      {
+        "amount": 7500,
+        "end": "2026-12-30 01:00:00",
+        "end_ms": 1798563600000,
+        "item_id": "WOLFHOUND_TACTICAL",
+        "price": 1800,
+        "start": "2026-12-26 01:00:00",
+        "start_ms": 1798218000000
+      }
+    ]
   },
   "status_code": 200,
   "summary": {
     "firesale_active": 0,
-    "firesale_total": 0,
-    "firesale_upcoming": 0
+    "firesale_total": 2,
+    "firesale_upcoming": 2
   }
 }
