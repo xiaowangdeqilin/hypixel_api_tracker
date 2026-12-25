@@ -1,7 +1,7 @@
 {
-  "active_count": 0,
+  "active_count": 2,
   "ended_count": 0,
-  "generated_at": "2026-12-25 21:55:19",
+  "generated_at": "2026-12-26 03:53:32",
   "sales": [
     {
       "amount": 2500,
@@ -13,8 +13,8 @@
       "price": 950,
       "start": "2026-12-26 01:00:00",
       "start_ms": 1798218000000,
-      "state": "upcoming",
-      "state_label": "即将开始"
+      "state": "active",
+      "state_label": "进行中"
     },
     {
       "amount": 7500,
@@ -26,10 +26,10 @@
       "price": 1800,
       "start": "2026-12-26 01:00:00",
       "start_ms": 1798218000000,
-      "state": "upcoming",
-      "state_label": "即将开始"
+      "state": "active",
+      "state_label": "进行中"
     }
   ],
   "total": 2,
-  "upcoming_count": 2
+  "upcoming_count": 0
 }
