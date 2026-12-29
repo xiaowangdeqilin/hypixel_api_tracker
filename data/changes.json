@@ -1,5 +1,15 @@
 [
   {
+    "endpoint": "bingo",
+    "new": "第 61 期 January 2027",
+    "new_full": "{\"end\":\"2027-01-08 13:00:00\",\"goals\":{},\"id\":61,\"modifier\":\"NORMAL\",\"name\":\"January 2027\",\"start\":\"2027-01-01 13:00:00\"}",
+    "old": "第 60 期 December 2026",
+    "old_full": "{\"end\":\"2026-12-08 13:00:00\",\"goals\":{},\"id\":60,\"modifier\":\"NORMAL\",\"name\":\"December 2026\",\"start\":\"2026-12-01 13:00:00\"}",
+    "path": "id",
+    "time": "2026-12-29 19:08:05",
+    "type": "modified"
+  },
+  {
     "endpoint": "firesales",
     "new": "新增特卖：PET SKIN WOLF TACTICAL CANINE ×2,500 @ 950 宝石（- → -）",
     "new_full": "{\"amount\":2500,\"end\":\"-\",\"end_ms\":1798563600000,\"item_id\":\"PET_SKIN_WOLF_TACTICAL_CANINE\",\"name\":\"PET SKIN WOLF TACTICAL CANINE\",\"price\":950,\"start\":\"-\",\"start_ms\":1798218000000}",

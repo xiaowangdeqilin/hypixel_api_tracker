@@ -1,8 +1,8 @@
 {
-  "end": "2026-12-08 13:00:00",
-  "end_ms": 1796706000000,
-  "first_seen": "2026-11-28 14:02:01",
-  "generated_at": "2026-12-29 10:30:34",
+  "end": "2027-01-08 13:00:00",
+  "end_ms": 1799384400000,
+  "first_seen": "2026-12-29 19:08:05",
+  "generated_at": "2026-12-29 19:08:05",
   "goal_count": 25,
   "goals": [
     {
@@ -16,14 +16,14 @@
         "§7Kill §a2M Goblins§7."
       ],
       "name": "Goblin Slayer",
-      "progress": 2203359,
+      "progress": 0,
       "progress_info": {
-        "is_maxed": true,
-        "percent": 100.0,
-        "progress": 2203359.0,
-        "progress_text": "2M",
-        "ratio": 1.0,
-        "reached": 5,
+        "is_maxed": false,
+        "percent": 0.0,
+        "progress": 0.0,
+        "progress_text": "0",
+        "ratio": 0.0,
+        "reached": 0,
         "top": 2000000.0,
         "top_text": "2M",
         "total": 5
@@ -36,346 +36,6 @@
         1600000,
         2000000
       ]
-    },
-    {
-      "fullLore": [
-        "§7Complete §6Puzzler§7's quest"
-      ],
-      "id": "SOLVE_PUZZLER",
-      "is_community": false,
-      "lore": "§7Complete §6Puzzler§7's quest",
-      "lore_lines": [
-        "§7Complete §6Puzzler§7's quest"
-      ],
-      "name": "A Real Head Scratcher",
-      "requirement_text": ""
-    },
-    {
-      "fullLore": [
-        "§7Reach §a60,000 §7Bone Collection."
-      ],
-      "id": "collection_bone",
-      "is_community": false,
-      "lore": "§7Reach §a60,000 §7Bone Collection.",
-      "lore_lines": [
-        "§7Reach §a60,000 §7Bone Collection."
-      ],
-      "name": "Bone Collector",
-      "requiredAmount": 60000,
-      "requirement_text": "60K"
-    },
-    {
-      "fullLore": [
-        "§7Obtain a §cBronze§7 or higher §cMedal§7 in Jacob's Farming Contest."
-      ],
-      "id": "OBTAIN_JACOB_BRONZE",
-      "is_community": false,
-      "lore": "§7Obtain a §cBronze§7 or higher §cMedal§7 in Jacob's Farming Contest.",
-      "lore_lines": [
-        "§7Obtain a §cBronze§7 or higher §cMedal§7 in Jacob's Farming Contest."
-      ],
-      "name": "Podium Position",
-      "requirement_text": ""
-    },
-    {
-      "fullLore": [
-        "§7Wear §e18 §7unique Armor Sets."
-      ],
-      "id": "wear_unique_armor_18",
-      "is_community": false,
-      "lore": "§7Wear §e18 §7unique Armor Sets.",
-      "lore_lines": [
-        "§7Wear §e18 §7unique Armor Sets."
-      ],
-      "name": "Fashionable",
-      "requiredAmount": 18,
-      "requirement_text": "18"
-    },
-    {
-      "fullLore": [
-        "§7Obtain §a25 §7unique Minions."
-      ],
-      "id": "craft_minions",
-      "is_community": false,
-      "lore": "§7Obtain §a25 §7unique Minions.",
-      "lore_lines": [
-        "§7Obtain §a25 §7unique Minions."
-      ],
-      "name": "Minion Machine",
-      "requiredAmount": 25,
-      "requirement_text": "25"
-    },
-    {
-      "fullLore": [
-        "§7Loot §e250k §7drops with a chance of §e1% §7or lower"
-      ],
-      "id": "loot_drop",
-      "is_community": true,
-      "lore": "§7Loot §e250k §7drops with a chance of §e1% §7or lower",
-      "lore_lines": [
-        "§7Loot §e250k §7drops with a chance of §e1% §7or lower"
-      ],
-      "name": "Lucky Looter",
-      "progress": 363025,
-      "progress_info": {
-        "is_maxed": true,
-        "percent": 100.0,
-        "progress": 363025.0,
-        "progress_text": "250K",
-        "ratio": 1.0,
-        "reached": 5,
-        "top": 250000.0,
-        "top_text": "250K",
-        "total": 5
-      },
-      "requirement_text": "50K / 100K / 150K / 200K / 250K",
-      "tiers": [
-        50000,
-        100000,
-        150000,
-        200000,
-        250000
-      ]
-    },
-    {
-      "fullLore": [
-        "§7Reach §f250 §f Speed§7."
-      ],
-      "id": "stat_walk_speed",
-      "is_community": false,
-      "lore": "§7Reach §f250 §f Speed§7.",
-      "lore_lines": [
-        "§7Reach §f250 §f Speed§7."
-      ],
-      "name": "I Am Speed",
-      "requiredAmount": 250,
-      "requirement_text": "250"
-    },
-    {
-      "fullLore": [
-        "§7Equip a §fCommon §7or higher tiered §fDolphin Pet§7."
-      ],
-      "id": "EQUIP_DOLPHIN_COMMON",
-      "is_community": false,
-      "lore": "§7Equip a §fCommon §7or higher tiered §fDolphin Pet§7.",
-      "lore_lines": [
-        "§7Equip a §fCommon §7or higher tiered §fDolphin Pet§7."
-      ],
-      "name": "Friend Of The Seas",
-      "requirement_text": ""
-    },
-    {
-      "fullLore": [
-        "§7Reach §a40,000 §7Diamond Collection."
-      ],
-      "id": "collection_diamond",
-      "is_community": false,
-      "lore": "§7Reach §a40,000 §7Diamond Collection.",
-      "lore_lines": [
-        "§7Reach §a40,000 §7Diamond Collection."
-      ],
-      "name": "Diamond Collector",
-      "requiredAmount": 40000,
-      "requirement_text": "40K"
-    },
-    {
-      "fullLore": [
-        "§7Obtain a §5Cheetah Talisman§7."
-      ],
-      "id": "obtain_item_cheetah_talisman",
-      "is_community": false,
-      "lore": "§7Obtain a §5Cheetah Talisman§7.",
-      "lore_lines": [
-        "§7Obtain a §5Cheetah Talisman§7."
-      ],
-      "name": "Cheetah",
-      "requirement_text": ""
-    },
-    {
-      "fullLore": [
-        "§7§7Upgrade a pet with §a§bKat§7."
-      ],
-      "id": "upgrade_pet",
-      "is_community": false,
-      "lore": "§7§7Upgrade a pet with §a§bKat§7.",
-      "lore_lines": [
-        "§7§7Upgrade a pet with §a§bKat§7."
-      ],
-      "name": "Petsitter",
-      "requirement_text": ""
-    },
-    {
-      "fullLore": [
-        "§7Defeat §cScarf §a4,000 §7times."
-      ],
-      "id": "kill_dungeon_boss_catacombs_2",
-      "is_community": true,
-      "lore": "§7Defeat §cScarf §a4,000 §7times.",
-      "lore_lines": [
-        "§7Defeat §cScarf §a4,000 §7times."
-      ],
-      "name": "Scarf Offensive",
-      "progress": 18194,
-      "progress_info": {
-        "is_maxed": true,
-        "percent": 100.0,
-        "progress": 18194.0,
-        "progress_text": "4K",
-        "ratio": 1.0,
-        "reached": 5,
-        "top": 4000.0,
-        "top_text": "4K",
-        "total": 5
-      },
-      "requirement_text": "800 / 1.6K / 2.4K / 3.2K / 4K",
-      "tiers": [
-        800,
-        1600,
-        2400,
-        3200,
-        4000
-      ]
-    },
-    {
-      "fullLore": [
-        "§7Obtain an §6Amber Crystal §7in the §7 §5Crystal Hollows§7."
-      ],
-      "id": "obtain_crystal",
-      "is_community": false,
-      "lore": "§7Obtain an §6Amber Crystal §7in the §7 §5Crystal Hollows§7.",
-      "lore_lines": [
-        "§7Obtain an §6Amber Crystal §7in the §7 §5Crystal Hollows§7."
-      ],
-      "name": "Amber Crystal",
-      "requirement_text": ""
-    },
-    {
-      "fullLore": [
-        "§7Obtain level §e5§7 in the §6Mining §7Skill."
-      ],
-      "id": "GET_SKILL_mining_5",
-      "is_community": false,
-      "lore": "§7Obtain level §e5§7 in the §6Mining §7Skill.",
-      "lore_lines": [
-        "§7Obtain level §e5§7 in the §6Mining §7Skill."
-      ],
-      "name": "Miner",
-      "requirement_text": ""
-    },
-    {
-      "fullLore": [
-        "§7Reach §c500 §c Health§7."
-      ],
-      "id": "stat_health",
-      "is_community": false,
-      "lore": "§7Reach §c500 §c Health§7.",
-      "lore_lines": [
-        "§7Reach §c500 §c Health§7."
-      ],
-      "name": "Healthy",
-      "requiredAmount": 500,
-      "requirement_text": "500"
-    },
-    {
-      "fullLore": [
-        "§7Reach a non-cosmetic Skill Average of §a14§7."
-      ],
-      "id": "skill_average",
-      "is_community": false,
-      "lore": "§7Reach a non-cosmetic Skill Average of §a14§7.",
-      "lore_lines": [
-        "§7Reach a non-cosmetic Skill Average of §a14§7."
-      ],
-      "name": "Skill Average",
-      "requiredAmount": 14,
-      "requirement_text": "14"
-    },
-    {
-      "fullLore": [
-        "§7Complete §e8 Commissions§7 in the §7 §2Dwarven Mines§7, §7 §5Crystal Hollows§7, or §7 §bGlacite Tunnels§7."
-      ],
-      "id": "complete_commissions",
-      "is_community": false,
-      "lore": "§7Complete §e8 Commissions§7 in the §7 §2Dwarven Mines§7, §7 §5Crystal Hollows§7, or §7 §bGlacite Tunnels§7.",
-      "lore_lines": [
-        "§7Complete §e8 Commissions§7 in the §7 §2Dwarven Mines§7, §7 §5Crystal Hollows§7, or §7 §bGlacite Tunnels§7."
-      ],
-      "name": "Commission Master",
-      "requiredAmount": 8,
-      "requirement_text": "8"
-    },
-    {
-      "fullLore": [
-        "§7Kill §a2.5M Endermen§7."
-      ],
-      "id": "kill_endermen",
-      "is_community": true,
-      "lore": "§7Kill §a2.5M Endermen§7.",
-      "lore_lines": [
-        "§7Kill §a2.5M Endermen§7."
-      ],
-      "name": "Enderman Slayer",
-      "progress": 3123167,
-      "progress_info": {
-        "is_maxed": true,
-        "percent": 100.0,
-        "progress": 3123167.0,
-        "progress_text": "2.5M",
-        "ratio": 1.0,
-        "reached": 5,
-        "top": 2500000.0,
-        "top_text": "2.5M",
-        "total": 5
-      },
-      "requirement_text": "500K / 1M / 1.5M / 2M / 2.5M",
-      "tiers": [
-        500000,
-        1000000,
-        1500000,
-        2000000,
-        2500000
-      ]
-    },
-    {
-      "fullLore": [
-        "§7Apply the §9Dirty §7reforge to an item."
-      ],
-      "id": "reforge_dirty",
-      "is_community": false,
-      "lore": "§7Apply the §9Dirty §7reforge to an item.",
-      "lore_lines": [
-        "§7Apply the §9Dirty §7reforge to an item."
-      ],
-      "name": "Dirty Reforger",
-      "requirement_text": ""
-    },
-    {
-      "fullLore": [
-        "§7Equip §a17 §7unique Accessories."
-      ],
-      "id": "wear_accessories",
-      "is_community": false,
-      "lore": "§7Equip §a17 §7unique Accessories.",
-      "lore_lines": [
-        "§7Equip §a17 §7unique Accessories."
-      ],
-      "name": "Bedazzled",
-      "requiredAmount": 17,
-      "requirement_text": "17"
-    },
-    {
-      "fullLore": [
-        "§7Reach §a40,000 §7Mushroom Collection."
-      ],
-      "id": "collection_mushroom_collection",
-      "is_community": false,
-      "lore": "§7Reach §a40,000 §7Mushroom Collection.",
-      "lore_lines": [
-        "§7Reach §a40,000 §7Mushroom Collection."
-      ],
-      "name": "Mushroom Collector",
-      "requiredAmount": 40000,
-      "requirement_text": "40K"
     },
     {
       "fullLore": [
@@ -393,36 +53,78 @@
     },
     {
       "fullLore": [
-        "§7Place all 5 crystals in the Nucleus in the §dCrystal Hollows§7."
+        "§7Reach §a60,000 §7Rotten Flesh Collection."
       ],
-      "id": "complete_nucleus",
+      "id": "collection_rotten_flesh",
       "is_community": false,
-      "lore": "§7Place all 5 crystals in the Nucleus in the §dCrystal Hollows§7.",
+      "lore": "§7Reach §a60,000 §7Rotten Flesh Collection.",
       "lore_lines": [
-        "§7Place all 5 crystals in the Nucleus in the §dCrystal Hollows§7."
+        "§7Reach §a60,000 §7Rotten Flesh Collection."
       ],
-      "name": "Divan's Chance",
+      "name": "Rotten Flesh Collector",
+      "requiredAmount": 60000,
+      "requirement_text": "60K"
+    },
+    {
+      "fullLore": [
+        "§7Obtain level §e5§7 in the §6Mining §7Skill."
+      ],
+      "id": "GET_SKILL_mining_5",
+      "is_community": false,
+      "lore": "§7Obtain level §e5§7 in the §6Mining §7Skill.",
+      "lore_lines": [
+        "§7Obtain level §e5§7 in the §6Mining §7Skill."
+      ],
+      "name": "Miner",
       "requirement_text": ""
     },
     {
       "fullLore": [
-        "§7Collect §6100k Pelts§7."
+        "§7Obtain §a100 §7unique Minions."
       ],
-      "id": "collect_pelts",
-      "is_community": true,
-      "lore": "§7Collect §6100k Pelts§7.",
+      "id": "craft_minions",
+      "is_community": false,
+      "lore": "§7Obtain §a100 §7unique Minions.",
       "lore_lines": [
-        "§7Collect §6100k Pelts§7."
+        "§7Obtain §a100 §7unique Minions."
       ],
-      "name": "Hunter",
-      "progress": 458556,
+      "name": "Minion Machine",
+      "requiredAmount": 100,
+      "requirement_text": "100"
+    },
+    {
+      "fullLore": [
+        "§7Reach §a130,000 §7Potato Collection."
+      ],
+      "id": "collection_potato_item",
+      "is_community": false,
+      "lore": "§7Reach §a130,000 §7Potato Collection.",
+      "lore_lines": [
+        "§7Reach §a130,000 §7Potato Collection."
+      ],
+      "name": "Potato Collector",
+      "requiredAmount": 130000,
+      "requirement_text": "130K"
+    },
+    {
+      "fullLore": [
+        "§7Collect §a100k §aJacob's Tickets§7 from Farming Events!"
+      ],
+      "id": "COLLECT_JACOB_TICKETS",
+      "is_community": true,
+      "lore": "§7Collect §a100k §aJacob's Tickets§7 from Farming Events!",
+      "lore_lines": [
+        "§7Collect §a100k §aJacob's Tickets§7 from Farming Events!"
+      ],
+      "name": "A Hard Day's Work",
+      "progress": 0,
       "progress_info": {
-        "is_maxed": true,
-        "percent": 100.0,
-        "progress": 458556.0,
-        "progress_text": "100K",
-        "ratio": 1.0,
-        "reached": 5,
+        "is_maxed": false,
+        "percent": 0.0,
+        "progress": 0.0,
+        "progress_text": "0",
+        "ratio": 0.0,
+        "reached": 0,
         "top": 100000.0,
         "top_text": "100K",
         "total": 5
@@ -435,15 +137,312 @@
         80000,
         100000
       ]
+    },
+    {
+      "fullLore": [
+        "§7Reach §c160 §c Strength§7."
+      ],
+      "id": "stat_strength",
+      "is_community": false,
+      "lore": "§7Reach §c160 §c Strength§7.",
+      "lore_lines": [
+        "§7Reach §c160 §c Strength§7."
+      ],
+      "name": "Strongman",
+      "requiredAmount": 160,
+      "requirement_text": "160"
+    },
+    {
+      "fullLore": [
+        "§7Kill a §cLost Adventurer§7."
+      ],
+      "id": "KILL_LOST_ADVENTURER",
+      "is_community": false,
+      "lore": "§7Kill a §cLost Adventurer§7.",
+      "lore_lines": [
+        "§7Kill a §cLost Adventurer§7."
+      ],
+      "name": "A Lost Cause",
+      "requirement_text": ""
+    },
+    {
+      "fullLore": [
+        "§7Reach §a185,000 §7Cocoa Beans Collection."
+      ],
+      "id": "collection_ink_sack:3",
+      "is_community": false,
+      "lore": "§7Reach §a185,000 §7Cocoa Beans Collection.",
+      "lore_lines": [
+        "§7Reach §a185,000 §7Cocoa Beans Collection."
+      ],
+      "name": "Cocoa Beans Collector",
+      "requiredAmount": 185000,
+      "requirement_text": "185K"
+    },
+    {
+      "fullLore": [
+        "§7Obtain a §9Campfire Cultist Badge I§7."
+      ],
+      "id": "obtain_item_campfire_talisman_8",
+      "is_community": false,
+      "lore": "§7Obtain a §9Campfire Cultist Badge I§7.",
+      "lore_lines": [
+        "§7Obtain a §9Campfire Cultist Badge I§7."
+      ],
+      "name": "Hot Trails",
+      "requirement_text": ""
+    },
+    {
+      "fullLore": [
+        "§7Obtain §d25 Fairy Souls§7."
+      ],
+      "id": "fairy_souls",
+      "is_community": false,
+      "lore": "§7Obtain §d25 Fairy Souls§7.",
+      "lore_lines": [
+        "§7Obtain §d25 Fairy Souls§7."
+      ],
+      "name": "Fairy Finder",
+      "requiredAmount": 25,
+      "requirement_text": "25"
+    },
+    {
+      "fullLore": [
+        "§7Kill §a10,000 Revenant Horror §7of tier II §7or higher."
+      ],
+      "id": "kill_slayer_zombie",
+      "is_community": true,
+      "lore": "§7Kill §a10,000 Revenant Horror §7of tier II §7or higher.",
+      "lore_lines": [
+        "§7Kill §a10,000 Revenant Horror §7of tier II §7or higher."
+      ],
+      "name": "Revenant Horror",
+      "progress": 0,
+      "progress_info": {
+        "is_maxed": false,
+        "percent": 0.0,
+        "progress": 0.0,
+        "progress_text": "0",
+        "ratio": 0.0,
+        "reached": 0,
+        "top": 10000.0,
+        "top_text": "10K",
+        "total": 5
+      },
+      "requirement_text": "2K / 4K / 6K / 8K / 10K",
+      "tiers": [
+        2000,
+        4000,
+        6000,
+        8000,
+        10000
+      ]
+    },
+    {
+      "fullLore": [
+        "§7Kill §e25 Goblins §7during a §eGoblin Raid §7in the §7 §2Dwarven Mines§7."
+      ],
+      "id": "KILL_GOBLINS_RAID",
+      "is_community": false,
+      "lore": "§7Kill §e25 Goblins §7during a §eGoblin Raid §7in the §7 §2Dwarven Mines§7.",
+      "lore_lines": [
+        "§7Kill §e25 Goblins §7during a §eGoblin Raid §7in the §7 §2Dwarven Mines§7."
+      ],
+      "name": "Dwarves Defender",
+      "requirement_text": ""
+    },
+    {
+      "fullLore": [
+        "§7Reach §c3 §c Ferocity§7."
+      ],
+      "id": "stat_ferocity",
+      "is_community": false,
+      "lore": "§7Reach §c3 §c Ferocity§7.",
+      "lore_lines": [
+        "§7Reach §c3 §c Ferocity§7."
+      ],
+      "name": "Ferocious",
+      "requiredAmount": 3,
+      "requirement_text": "3"
+    },
+    {
+      "fullLore": [
+        "§7Equip an §aUncommon §7or higher tiered §aRock Pet§7."
+      ],
+      "id": "EQUIP_ROCK_UNCOMMON",
+      "is_community": false,
+      "lore": "§7Equip an §aUncommon §7or higher tiered §aRock Pet§7.",
+      "lore_lines": [
+        "§7Equip an §aUncommon §7or higher tiered §aRock Pet§7."
+      ],
+      "name": "Rock Solid",
+      "requirement_text": ""
+    },
+    {
+      "fullLore": [
+        "§7Wear §a4 pieces §7of the §aGlacite Armor Set§7."
+      ],
+      "id": "wear_armor_glacite",
+      "is_community": false,
+      "lore": "§7Wear §a4 pieces §7of the §aGlacite Armor Set§7.",
+      "lore_lines": [
+        "§7Wear §a4 pieces §7of the §aGlacite Armor Set§7."
+      ],
+      "name": "I've got Chills!",
+      "requiredAmount": 4,
+      "requirement_text": "4"
+    },
+    {
+      "fullLore": [
+        "§7Craft a §9Large Storage§7."
+      ],
+      "id": "craft_item_large_enchanted_chest",
+      "is_community": false,
+      "lore": "§7Craft a §9Large Storage§7.",
+      "lore_lines": [
+        "§7Craft a §9Large Storage§7."
+      ],
+      "name": "Extra Storage",
+      "requirement_text": ""
+    },
+    {
+      "fullLore": [
+        "§7Blow up §e75k§7 Crypts in The Catacombs."
+      ],
+      "id": "BLOW_CRYPTS",
+      "is_community": true,
+      "lore": "§7Blow up §e75k§7 Crypts in The Catacombs.",
+      "lore_lines": [
+        "§7Blow up §e75k§7 Crypts in The Catacombs."
+      ],
+      "name": "KABOOM!",
+      "progress": 0,
+      "progress_info": {
+        "is_maxed": false,
+        "percent": 0.0,
+        "progress": 0.0,
+        "progress_text": "0",
+        "ratio": 0.0,
+        "reached": 0,
+        "top": 75000.0,
+        "top_text": "75K",
+        "total": 5
+      },
+      "requirement_text": "15K / 30K / 45K / 60K / 75K",
+      "tiers": [
+        15000,
+        30000,
+        45000,
+        60000,
+        75000
+      ]
+    },
+    {
+      "fullLore": [
+        "§7Craft a §9Diamond Spreading§7."
+      ],
+      "id": "craft_item_diamond_spreading",
+      "is_community": false,
+      "lore": "§7Craft a §9Diamond Spreading§7.",
+      "lore_lines": [
+        "§7Craft a §9Diamond Spreading§7."
+      ],
+      "name": "Now We're In Business",
+      "requirement_text": ""
+    },
+    {
+      "fullLore": [
+        "§7Consume a §bMagical Mushroom Soup§7."
+      ],
+      "id": "consume_mushroomsoup_regular",
+      "is_community": false,
+      "lore": "§7Consume a §bMagical Mushroom Soup§7.",
+      "lore_lines": [
+        "§7Consume a §bMagical Mushroom Soup§7."
+      ],
+      "name": "Taking Flight",
+      "requirement_text": ""
+    },
+    {
+      "fullLore": [
+        "§7Complete §e15 Commissions§7 in the §7 §2Dwarven Mines§7, §7 §5Crystal Hollows§7, or §7 §bGlacite Tunnels§7."
+      ],
+      "id": "complete_commissions",
+      "is_community": false,
+      "lore": "§7Complete §e15 Commissions§7 in the §7 §2Dwarven Mines§7, §7 §5Crystal Hollows§7, or §7 §bGlacite Tunnels§7.",
+      "lore_lines": [
+        "§7Complete §e15 Commissions§7 in the §7 §2Dwarven Mines§7, §7 §5Crystal Hollows§7, or §7 §bGlacite Tunnels§7."
+      ],
+      "name": "Commission Master",
+      "requiredAmount": 15,
+      "requirement_text": "15"
+    },
+    {
+      "fullLore": [
+        "§7Help §6Fetchur§7 find his item."
+      ],
+      "id": "SOLVE_FETCHUR",
+      "is_community": false,
+      "lore": "§7Help §6Fetchur§7 find his item.",
+      "lore_lines": [
+        "§7Help §6Fetchur§7 find his item."
+      ],
+      "name": "Search And Rescue",
+      "requirement_text": ""
+    },
+    {
+      "fullLore": [
+        "§7Consume a §bMystical Mushroom Soup§7."
+      ],
+      "id": "consume_mushroomsoup_mystical",
+      "is_community": false,
+      "lore": "§7Consume a §bMystical Mushroom Soup§7.",
+      "lore_lines": [
+        "§7Consume a §bMystical Mushroom Soup§7."
+      ],
+      "name": "Taking Flight",
+      "requirement_text": ""
+    },
+    {
+      "fullLore": [
+        "§7Deposit Chum in Chum Buckets."
+      ],
+      "id": "deposit_chum",
+      "is_community": true,
+      "lore": "§7Deposit Chum in Chum Buckets.",
+      "lore_lines": [
+        "§7Deposit Chum in Chum Buckets."
+      ],
+      "name": "Bait",
+      "progress": 0,
+      "progress_info": {
+        "is_maxed": false,
+        "percent": 0.0,
+        "progress": 0.0,
+        "progress_text": "0",
+        "ratio": 0.0,
+        "reached": 0,
+        "top": 1000000.0,
+        "top_text": "1M",
+        "total": 5
+      },
+      "requirement_text": "200K / 400K / 600K / 800K / 1M",
+      "tiers": [
+        200000,
+        400000,
+        600000,
+        800000,
+        1000000
+      ]
     }
   ],
-  "id": 60,
+  "id": 61,
   "modifier": "NORMAL",
-  "name": "December 2026",
-  "published_at": "2026-12-11 12:55:18",
-  "remaining": "-",
-  "start": "2026-12-01 13:00:00",
-  "start_ms": 1796101200000,
-  "state": "ended",
-  "state_label": "已结束"
+  "name": "January 2027",
+  "published_at": "2026-12-29 19:07:19",
+  "remaining": "距开始还有 2 天 17 小时",
+  "start": "2027-01-01 13:00:00",
+  "start_ms": 1798779600000,
+  "state": "upcoming",
+  "state_label": "未开始"
 }

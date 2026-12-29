@@ -1,136 +1,135 @@
 {
-  "checksum": "3b440928e022461d53e79e0f1196b9b8c7997c6ecc51af3285748398a515c268",
+  "checksum": "f9b4c6ce21ddf9033c2f3ff583d49c9bcac2d2ae8116a07b17c99eb230c47add",
   "endpoint": "bingo",
-  "fetched_at": "2026-12-29 10:30:34",
+  "fetched_at": "2026-12-29 19:08:05",
   "payload": {
-    "end": "2026-12-08 13:00:00",
+    "end": "2027-01-08 13:00:00",
     "goals": {
-      "EQUIP_DOLPHIN_COMMON": {
-        "lore": "Equip a Common or higher tiered Dolphin Pet.",
-        "name": "Friend Of The Seas"
+      "BLOW_CRYPTS": {
+        "lore": "Blow up 75k Crypts in The Catacombs.",
+        "name": "KABOOM!",
+        "tiers": "15K / 30K / 45K / 60K / 75K"
+      },
+      "COLLECT_JACOB_TICKETS": {
+        "lore": "Collect 100k Jacob's Tickets from Farming Events!",
+        "name": "A Hard Day's Work",
+        "tiers": "20K / 40K / 60K / 80K / 100K"
+      },
+      "EQUIP_ROCK_UNCOMMON": {
+        "lore": "Equip an Uncommon or higher tiered Rock Pet.",
+        "name": "Rock Solid"
       },
       "GET_SKILL_mining_5": {
         "lore": "Obtain level 5 in the Mining Skill.",
         "name": "Miner"
       },
-      "OBTAIN_JACOB_BRONZE": {
-        "lore": "Obtain a Bronze or higher Medal in Jacob's Farming Contest.",
-        "name": "Podium Position"
+      "KILL_GOBLINS_RAID": {
+        "lore": "Kill 25 Goblins during a Goblin Raid in the  Dwarven Mines.",
+        "name": "Dwarves Defender"
       },
-      "SOLVE_PUZZLER": {
-        "lore": "Complete Puzzler's quest",
-        "name": "A Real Head Scratcher"
+      "KILL_LOST_ADVENTURER": {
+        "lore": "Kill a Lost Adventurer.",
+        "name": "A Lost Cause"
       },
-      "collect_pelts": {
-        "lore": "Collect 100k Pelts.",
-        "name": "Hunter",
-        "tiers": "20K / 40K / 60K / 80K / 100K"
+      "SOLVE_FETCHUR": {
+        "lore": "Help Fetchur find his item.",
+        "name": "Search And Rescue"
       },
-      "collection_bone": {
-        "lore": "Reach 60,000 Bone Collection.",
-        "name": "Bone Collector",
+      "collection_ink_sack:3": {
+        "lore": "Reach 185,000 Cocoa Beans Collection.",
+        "name": "Cocoa Beans Collector",
+        "required_amount": 185000
+      },
+      "collection_potato_item": {
+        "lore": "Reach 130,000 Potato Collection.",
+        "name": "Potato Collector",
+        "required_amount": 130000
+      },
+      "collection_rotten_flesh": {
+        "lore": "Reach 60,000 Rotten Flesh Collection.",
+        "name": "Rotten Flesh Collector",
         "required_amount": 60000
       },
-      "collection_diamond": {
-        "lore": "Reach 40,000 Diamond Collection.",
-        "name": "Diamond Collector",
-        "required_amount": 40000
-      },
-      "collection_mushroom_collection": {
-        "lore": "Reach 40,000 Mushroom Collection.",
-        "name": "Mushroom Collector",
-        "required_amount": 40000
-      },
       "complete_commissions": {
-        "lore": "Complete 8 Commissions in the  Dwarven Mines,  Crystal Hollows, or  Glacite Tunnels.",
+        "lore": "Complete 15 Commissions in the  Dwarven Mines,  Crystal Hollows, or  Glacite Tunnels.",
         "name": "Commission Master",
-        "required_amount": 8
+        "required_amount": 15
       },
-      "complete_nucleus": {
-        "lore": "Place all 5 crystals in the Nucleus in the Crystal Hollows.",
-        "name": "Divan's Chance"
+      "consume_mushroomsoup_mystical": {
+        "lore": "Consume a Mystical Mushroom Soup.",
+        "name": "Taking Flight"
+      },
+      "consume_mushroomsoup_regular": {
+        "lore": "Consume a Magical Mushroom Soup.",
+        "name": "Taking Flight"
+      },
+      "craft_item_diamond_spreading": {
+        "lore": "Craft a Diamond Spreading.",
+        "name": "Now We're In Business"
+      },
+      "craft_item_large_enchanted_chest": {
+        "lore": "Craft a Large Storage.",
+        "name": "Extra Storage"
       },
       "craft_minions": {
-        "lore": "Obtain 25 unique Minions.",
+        "lore": "Obtain 100 unique Minions.",
         "name": "Minion Machine",
+        "required_amount": 100
+      },
+      "deposit_chum": {
+        "lore": "Deposit Chum in Chum Buckets.",
+        "name": "Bait",
+        "tiers": "200K / 400K / 600K / 800K / 1M"
+      },
+      "fairy_souls": {
+        "lore": "Obtain 25 Fairy Souls.",
+        "name": "Fairy Finder",
         "required_amount": 25
-      },
-      "kill_dungeon_boss_catacombs_2": {
-        "lore": "Defeat Scarf 4,000 times.",
-        "name": "Scarf Offensive",
-        "tiers": "800 / 1.6K / 2.4K / 3.2K / 4K"
-      },
-      "kill_endermen": {
-        "lore": "Kill 2.5M Endermen.",
-        "name": "Enderman Slayer",
-        "tiers": "500K / 1M / 1.5M / 2M / 2.5M"
       },
       "kill_goblins": {
         "lore": "Kill 2M Goblins.",
         "name": "Goblin Slayer",
         "tiers": "400K / 800K / 1.2M / 1.6M / 2M"
       },
-      "loot_drop": {
-        "lore": "Loot 250k drops with a chance of 1% or lower",
-        "name": "Lucky Looter",
-        "tiers": "50K / 100K / 150K / 200K / 250K"
+      "kill_slayer_zombie": {
+        "lore": "Kill 10,000 Revenant Horror of tier II or higher.",
+        "name": "Revenant Horror",
+        "tiers": "2K / 4K / 6K / 8K / 10K"
       },
-      "obtain_crystal": {
-        "lore": "Obtain an Amber Crystal in the  Crystal Hollows.",
-        "name": "Amber Crystal"
+      "obtain_item_campfire_talisman_8": {
+        "lore": "Obtain a Campfire Cultist Badge I.",
+        "name": "Hot Trails"
       },
-      "obtain_item_cheetah_talisman": {
-        "lore": "Obtain a Cheetah Talisman.",
-        "name": "Cheetah"
+      "stat_ferocity": {
+        "lore": "Reach 3  Ferocity.",
+        "name": "Ferocious",
+        "required_amount": 3
       },
-      "reforge_dirty": {
-        "lore": "Apply the Dirty reforge to an item.",
-        "name": "Dirty Reforger"
-      },
-      "skill_average": {
-        "lore": "Reach a non-cosmetic Skill Average of 14.",
-        "name": "Skill Average",
-        "required_amount": 14
-      },
-      "stat_health": {
-        "lore": "Reach 500  Health.",
-        "name": "Healthy",
-        "required_amount": 500
-      },
-      "stat_walk_speed": {
-        "lore": "Reach 250  Speed.",
-        "name": "I Am Speed",
-        "required_amount": 250
-      },
-      "upgrade_pet": {
-        "lore": "Upgrade a pet with Kat.",
-        "name": "Petsitter"
-      },
-      "wear_accessories": {
-        "lore": "Equip 17 unique Accessories.",
-        "name": "Bedazzled",
-        "required_amount": 17
+      "stat_strength": {
+        "lore": "Reach 160  Strength.",
+        "name": "Strongman",
+        "required_amount": 160
       },
       "wear_armor_angler": {
         "lore": "Wear 4 pieces of the Angler Armor Set.",
         "name": "Fisherman",
         "required_amount": 4
       },
-      "wear_unique_armor_18": {
-        "lore": "Wear 18 unique Armor Sets.",
-        "name": "Fashionable",
-        "required_amount": 18
+      "wear_armor_glacite": {
+        "lore": "Wear 4 pieces of the Glacite Armor Set.",
+        "name": "I've got Chills!",
+        "required_amount": 4
       }
     },
-    "id": 60,
+    "id": 61,
     "modifier": "NORMAL",
-    "name": "December 2026",
-    "start": "2026-12-01 13:00:00"
+    "name": "January 2027",
+    "start": "2027-01-01 13:00:00"
   },
   "status_code": 200,
   "summary": {
     "bingo_goal_count": 25,
-    "bingo_name": "December 2026",
-    "bingo_state": "已结束"
+    "bingo_name": "January 2027",
+    "bingo_state": "未开始"
   }
 }
