@@ -1,35 +1,8 @@
 {
-  "active_count": 2,
+  "active_count": 0,
   "ended_count": 0,
-  "generated_at": "2026-12-29 19:08:05",
-  "sales": [
-    {
-      "amount": 2500,
-      "end": "2026-12-30 01:00:00",
-      "end_ms": 1798563600000,
-      "item_id": "PET_SKIN_WOLF_TACTICAL_CANINE",
-      "key": "PET_SKIN_WOLF_TACTICAL_CANINE@1798218000000",
-      "name": "PET SKIN WOLF TACTICAL CANINE",
-      "price": 950,
-      "start": "2026-12-26 01:00:00",
-      "start_ms": 1798218000000,
-      "state": "active",
-      "state_label": "进行中"
-    },
-    {
-      "amount": 7500,
-      "end": "2026-12-30 01:00:00",
-      "end_ms": 1798563600000,
-      "item_id": "WOLFHOUND_TACTICAL",
-      "key": "WOLFHOUND_TACTICAL@1798218000000",
-      "name": "WOLFHOUND TACTICAL",
-      "price": 1800,
-      "start": "2026-12-26 01:00:00",
-      "start_ms": 1798218000000,
-      "state": "active",
-      "state_label": "进行中"
-    }
-  ],
-  "total": 2,
+  "generated_at": "2026-12-30 02:53:30",
+  "sales": [],
+  "total": 0,
   "upcoming_count": 0
 }
