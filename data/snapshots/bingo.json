@@ -1,7 +1,7 @@
 {
   "checksum": "f9b4c6ce21ddf9033c2f3ff583d49c9bcac2d2ae8116a07b17c99eb230c47add",
   "endpoint": "bingo",
-  "fetched_at": "2027-01-01 08:43:50",
+  "fetched_at": "2027-01-01 16:27:19",
   "payload": {
     "end": "2027-01-08 13:00:00",
     "goals": {
@@ -130,6 +130,6 @@
   "summary": {
     "bingo_goal_count": 25,
     "bingo_name": "January 2027",
-    "bingo_state": "未开始"
+    "bingo_state": "进行中"
   }
 }
