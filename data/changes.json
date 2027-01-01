@@ -1,6 +1,16 @@
 [
   {
     "endpoint": "firesales",
+    "new": "新增特卖：UNIQUE RUNE ×5,000 @ 950 宝石（- → -）",
+    "new_full": "{\"amount\":5000,\"end\":\"-\",\"end_ms\":1799254800000,\"item_id\":\"UNIQUE_RUNE\",\"name\":\"UNIQUE RUNE\",\"price\":950,\"start\":\"-\",\"start_ms\":1798909200000}",
+    "old": null,
+    "old_full": null,
+    "path": "sales.UNIQUE_RUNE@1798909200000",
+    "time": "2027-01-01 08:43:50",
+    "type": "added"
+  },
+  {
+    "endpoint": "firesales",
     "new": null,
     "new_full": null,
     "old": "移除特卖：PET SKIN WOLF TACTICAL CANINE ×2,500 @ 950 宝石（- → -）",
