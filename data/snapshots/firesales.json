@@ -1,7 +1,7 @@
 {
   "checksum": "ddfe6d39d7384190db426f4f491da5f14837fd4ef976e8d6ed97c9740f7665a0",
   "endpoint": "firesales",
-  "fetched_at": "2027-01-02 22:35:05",
+  "fetched_at": "2027-01-03 04:05:09",
   "payload": {
     "sales": [
       {
@@ -17,8 +17,8 @@
   },
   "status_code": 200,
   "summary": {
-    "firesale_active": 0,
+    "firesale_active": 1,
     "firesale_total": 1,
-    "firesale_upcoming": 1
+    "firesale_upcoming": 0
   }
 }
